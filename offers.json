@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T06:57:30+00:00",
+ "updated": "2026-11-28T19:42:52+00:00",
  "offers": [
   {
    "id": "562ee1fbe1d330b0",
@@ -63,7 +63,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -76,7 +76,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -89,7 +89,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -102,7 +102,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -115,7 +115,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -128,7 +128,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -141,7 +141,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -245,7 +245,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -258,7 +258,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -366,6 +366,19 @@
    "active": true
   },
   {
+   "id": "7ffb6d991f505669",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Graduate in Training - Mechanical Engineering Internship 1",
+   "url": "https://careers.mahle.com/job/Durban%2C-KwaZulu-Natal-Graduate-in-Training-Mechanical-Engineering-Internship-1/1457563033/",
+   "location": "",
+   "description": "",
+   "score": 3,
+   "first_seen": "2026-11-17T15:42:05+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
+   "active": true
+  },
+  {
    "id": "dde22bf7622c4c99",
    "source": "IAV",
    "company": "IAV",
@@ -375,7 +388,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -388,7 +401,7 @@
    "description": "",
    "score": 3,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -401,7 +414,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -414,7 +427,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -427,7 +440,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -440,7 +453,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -453,7 +466,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -466,7 +479,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -479,7 +492,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -492,7 +505,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -505,7 +518,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -518,7 +531,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -531,7 +544,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -544,7 +557,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -557,7 +570,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -570,7 +583,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -583,7 +596,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -596,7 +609,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -609,7 +622,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -622,7 +635,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -635,7 +648,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -648,7 +661,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -661,7 +674,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -674,7 +687,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -687,7 +700,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -700,7 +713,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -713,7 +726,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -726,7 +739,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -739,7 +752,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -752,7 +765,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -765,7 +778,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -778,7 +791,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -791,7 +804,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -804,7 +817,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -817,7 +830,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -830,46 +843,20 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
-   "active": true
-  },
-  {
-   "id": "556dd2f856a5c03c",
-   "source": "HORIBA",
-   "company": "HORIBA",
-   "title": "Readout No. E14 - Masao HORIBA Awards\"Measurement of Bioparticles\" and \"Measurement of Internal Combustion\"",
-   "url": "https://www.horiba.com/int/company/about-horiba/technical-journal-readout/readout-no-e14-masao-horiba-awardsmeasurement-of-bioparticles-and-measurement-of-internal-combustion/",
-   "location": "",
-   "description": "",
-   "score": 0,
-   "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
-   "active": true
-  },
-  {
-   "id": "a3d379900f11940e",
-   "source": "HORIBA",
-   "company": "HORIBA",
-   "title": "Internal Controls",
-   "url": "https://www.horiba.com/int/company/social-responsibility/governance/internal-controls/",
-   "location": "",
-   "description": "",
-   "score": 0,
-   "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
    "id": "cce2813c366e16d8",
    "source": "HORIBA",
    "company": "HORIBA",
-   "title": "Chef de zone international – spécialiste produits (H/F) France, Montpellier",
+   "title": "View Job Details",
    "url": "https://www.horiba.com/int/company/career/job-specification/action/show/Job/chef-de-zone-international-specialiste-produits-h-f-1484/",
    "location": "",
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -882,7 +869,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -895,7 +882,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -908,7 +895,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -921,7 +908,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -934,7 +921,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -947,7 +934,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -960,7 +947,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -973,7 +960,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -986,20 +973,20 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
    "id": "645d659165fb73ea",
    "source": "HORIBA",
    "company": "HORIBA",
-   "title": "Ingénieur support technique international hématologie (H/F) France, Montpellier",
+   "title": "View Job Details",
    "url": "https://www.horiba.com/int/company/career/job-specification/action/show/Job/ingenieur-support-technique-international-hematologie-h-f-2-1487/",
    "location": "",
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1012,7 +999,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1025,7 +1012,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1038,7 +1025,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1051,7 +1038,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1064,7 +1051,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1077,7 +1064,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1090,7 +1077,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1103,7 +1090,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1116,7 +1103,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1129,7 +1116,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1142,7 +1129,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1155,7 +1142,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1168,7 +1155,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1181,7 +1168,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1194,7 +1181,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1207,7 +1194,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1220,7 +1207,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1233,7 +1220,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1246,7 +1233,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1259,7 +1246,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1272,7 +1259,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1285,7 +1272,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1298,7 +1285,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1311,7 +1298,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1324,7 +1311,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1337,7 +1324,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1350,7 +1337,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1363,7 +1350,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1376,7 +1363,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1389,7 +1376,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1402,7 +1389,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1415,7 +1402,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1428,7 +1415,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1441,7 +1428,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1454,7 +1441,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1467,7 +1454,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1480,7 +1467,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1493,7 +1480,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -1506,7 +1493,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -2507,7 +2494,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-10T06:36:36+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -2559,7 +2546,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-10T19:28:12+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -2572,7 +2559,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -2585,7 +2572,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -2598,7 +2585,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3716,7 +3703,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3729,7 +3716,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3742,7 +3729,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3755,7 +3742,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3807,7 +3794,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3820,7 +3807,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3833,7 +3820,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3846,7 +3833,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -3859,7 +3846,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4197,7 +4184,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-13T14:12:52+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4210,7 +4197,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-13T15:43:58+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4279,6 +4266,19 @@
    "active": true
   },
   {
+   "id": "ee53539bcfe1e3d9",
+   "source": "Capgemini",
+   "company": "Capgemini",
+   "title": "Ingénieure / Ingénieur tests technico-fonctionnels IA - STAGE Niort, Lyon Ingénierie test et qualité Stage Etudiants/ Jeunes diplômés",
+   "url": "https://www.capgemini.com/fr-fr/jobs/547991-fr_FR+sap_btp",
+   "location": "",
+   "description": "",
+   "score": 0,
+   "first_seen": "2026-11-13T15:43:58+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
+   "active": true
+  },
+  {
    "id": "cd50047b2a361102",
    "source": "Valeo",
    "company": "Valeo",
@@ -4327,7 +4327,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-13T23:23:25+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4340,7 +4340,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4353,7 +4353,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4366,7 +4366,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4379,7 +4379,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4392,7 +4392,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-17T15:42:05+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4405,7 +4405,20 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-18T00:44:51+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
+   "active": true
+  },
+  {
+   "id": "6d85bddb0aadcfff",
+   "source": "Capgemini",
+   "company": "Capgemini",
+   "title": "Consultante / Consultant Innovation & Souveraineté Numérique - Stage Lyon, Toulouse, Cesson-Sévigné, Lille, Nantes + 1 Data et intelligence artificielle Stage Etudiants/ Jeunes diplômés",
+   "url": "https://www.capgemini.com/fr-fr/jobs/594403-fr_FR+sap_btp",
+   "location": "",
+   "description": "",
+   "score": 0,
+   "first_seen": "2026-11-18T00:44:51+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4418,7 +4431,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4431,7 +4444,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4444,7 +4457,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-19T15:27:14+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4457,7 +4470,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-20T00:27:01+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4470,7 +4483,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4483,7 +4496,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4496,7 +4509,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-20T23:47:40+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4509,7 +4522,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-20T23:47:40+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4522,7 +4535,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-20T23:47:40+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4535,7 +4548,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-21T06:13:24+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4548,7 +4561,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-24T09:02:32+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4561,7 +4574,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-25T07:40:16+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4574,7 +4587,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-25T21:20:59+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4587,7 +4600,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-25T21:20:59+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4600,7 +4613,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-26T07:30:23+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4613,7 +4626,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-26T07:30:23+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4626,7 +4639,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-26T21:07:59+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4639,7 +4652,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-26T21:07:59+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4652,7 +4665,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4665,7 +4678,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4678,7 +4691,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4691,7 +4704,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4704,7 +4717,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4717,7 +4730,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4730,7 +4743,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4743,20 +4756,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
-   "active": true
-  },
-  {
-   "id": "2c7f78a947887156",
-   "source": "Škoda Auto",
-   "company": "Škoda Auto",
-   "title": "Business trainee program EN Economics and Corporate Finance, Procurement, Product Management, Sales and Marketing Mladá Boleslav View",
-   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=833bd76b-8a56-4f58-b262-9958edb4066e",
-   "location": "",
-   "description": "",
-   "score": 0,
-   "first_seen": "2026-11-28T06:57:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4769,7 +4769,7 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-28T06:57:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -4782,7 +4782,33 @@
    "description": "",
    "score": 0,
    "first_seen": "2026-11-28T06:57:30+00:00",
-   "last_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
+   "active": true
+  },
+  {
+   "id": "d21c446b366edb4e",
+   "source": "Škoda Auto",
+   "company": "Škoda Auto",
+   "title": "Business trainee program EN Economics and Corporate Finance, Procurement, Product Management, Sales and Marketing Mladá Boleslav View",
+   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=c14fb385-22f8-4a8d-b0f0-67e6212f3dde",
+   "location": "",
+   "description": "",
+   "score": 0,
+   "first_seen": "2026-11-28T19:42:52+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
+   "active": true
+  },
+  {
+   "id": "571e962fde1cbc2c",
+   "source": "HORIBA",
+   "company": "HORIBA",
+   "title": "International",
+   "url": "https://www.horiba.com/int/",
+   "location": "",
+   "description": "",
+   "score": 0,
+   "first_seen": "2026-11-28T19:42:52+00:00",
+   "last_seen": "2026-11-28T19:42:52+00:00",
    "active": true
   },
   {
@@ -5031,19 +5057,6 @@
    "active": false
   },
   {
-   "id": "7ffb6d991f505669",
-   "source": "MAHLE (stages)",
-   "company": "MAHLE (stages)",
-   "title": "Graduate in Training - Mechanical Engineering Internship 1",
-   "url": "https://careers.mahle.com/job/Durban%2C-KwaZulu-Natal-Graduate-in-Training-Mechanical-Engineering-Internship-1/1457563033/",
-   "location": "",
-   "description": "",
-   "score": 3,
-   "first_seen": "2026-11-17T15:42:05+00:00",
-   "last_seen": "2026-11-27T20:52:20+00:00",
-   "active": false
-  },
-  {
    "id": "eacc4f8b3b2629e6",
    "source": "SEGULA Technologies",
    "company": "SEGULA Technologies",
@@ -5054,6 +5067,32 @@
    "score": 3,
    "first_seen": "2026-11-17T15:42:05+00:00",
    "last_seen": "2026-11-17T15:42:05+00:00",
+   "active": false
+  },
+  {
+   "id": "556dd2f856a5c03c",
+   "source": "HORIBA",
+   "company": "HORIBA",
+   "title": "Readout No. E14 - Masao HORIBA Awards\"Measurement of Bioparticles\" and \"Measurement of Internal Combustion\"",
+   "url": "https://www.horiba.com/int/company/about-horiba/technical-journal-readout/readout-no-e14-masao-horiba-awardsmeasurement-of-bioparticles-and-measurement-of-internal-combustion/",
+   "location": "",
+   "description": "",
+   "score": 0,
+   "first_seen": "2026-11-09T13:53:47+00:00",
+   "last_seen": "2026-11-28T06:57:30+00:00",
+   "active": false
+  },
+  {
+   "id": "a3d379900f11940e",
+   "source": "HORIBA",
+   "company": "HORIBA",
+   "title": "Internal Controls",
+   "url": "https://www.horiba.com/int/company/social-responsibility/governance/internal-controls/",
+   "location": "",
+   "description": "",
+   "score": 0,
+   "first_seen": "2026-11-09T13:53:47+00:00",
+   "last_seen": "2026-11-28T06:57:30+00:00",
    "active": false
   },
   {
@@ -6875,19 +6914,6 @@
    "active": false
   },
   {
-   "id": "ee53539bcfe1e3d9",
-   "source": "Capgemini",
-   "company": "Capgemini",
-   "title": "Ingénieure / Ingénieur tests technico-fonctionnels IA - STAGE Lyon Ingénierie test et qualité Stage Etudiants/ Jeunes diplômés",
-   "url": "https://www.capgemini.com/fr-fr/jobs/547991-fr_FR+sap_btp",
-   "location": "",
-   "description": "",
-   "score": 0,
-   "first_seen": "2026-11-13T15:43:58+00:00",
-   "last_seen": "2026-11-13T15:43:58+00:00",
-   "active": false
-  },
-  {
    "id": "2d367cbc7bb36c9a",
    "source": "Dassault Aviation",
    "company": "Dassault Aviation",
@@ -7509,19 +7535,6 @@
    "score": 0,
    "first_seen": "2026-11-17T15:42:05+00:00",
    "last_seen": "2026-11-17T15:42:05+00:00",
-   "active": false
-  },
-  {
-   "id": "6d85bddb0aadcfff",
-   "source": "Capgemini",
-   "company": "Capgemini",
-   "title": "Consultante / Consultant Innovation & Souveraineté Numérique - Stage Cesson-Sévigné, Lille, Nantes, Lyon, Toulouse + 1 Data et intelligence artificielle Stage Etudiants/ Jeunes diplômés",
-   "url": "https://www.capgemini.com/fr-fr/jobs/594403-fr_FR+sap_btp",
-   "location": "",
-   "description": "",
-   "score": 0,
-   "first_seen": "2026-11-18T00:44:51+00:00",
-   "last_seen": "2026-11-26T07:30:23+00:00",
    "active": false
   },
   {
@@ -8212,6 +8225,19 @@
    "first_seen": "2026-11-27T20:52:20+00:00",
    "last_seen": "2026-11-27T20:52:20+00:00",
    "active": false
+  },
+  {
+   "id": "2c7f78a947887156",
+   "source": "Škoda Auto",
+   "company": "Škoda Auto",
+   "title": "Business trainee program EN Economics and Corporate Finance, Procurement, Product Management, Sales and Marketing Mladá Boleslav View",
+   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=833bd76b-8a56-4f58-b262-9958edb4066e",
+   "location": "",
+   "description": "",
+   "score": 0,
+   "first_seen": "2026-11-28T06:57:30+00:00",
+   "last_seen": "2026-11-28T06:57:30+00:00",
+   "active": false
   }
  ],
  "runs": [
@@ -8220,399 +8246,399 @@
    "ok": false,
    "message": "clés Adzuna manquantes (secrets ADZUNA_APP_ID et ADZUNA_APP_KEY)",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "AP Racing",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Team WRT",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "United Autosports",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Iron Lynx",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Pankl Racing (Allemagne)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Pankl Racing (Autriche)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Prodrive",
    "ok": true,
    "message": "4 annonces lues",
    "found": 4,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "X-raid",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Manthey Racing",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "KW automotive",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "HORSE Powertrain",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Cosworth",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Hankook (Europe)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Toyota Gazoo Racing Europe",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Alpine Racing (Workday)",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://alliancewd.wd3.myworkdayjobs.com/wday/cxs/alliancewd/alpine-racing-careers/jobs",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Hendrick Motorsports",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Multimatic (Workday)",
    "ok": true,
    "message": "47 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Dana (étudiants)",
    "ok": true,
    "message": "14 annonces lues",
    "found": 14,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "KTM (stages)",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Ducati",
    "ok": true,
    "message": "6 annonces lues",
    "found": 6,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Ferrari",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Škoda Auto",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "AVL (stages et thèses)",
    "ok": true,
    "message": "9 annonces lues",
    "found": 9,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "MAHLE (stages)",
    "ok": true,
-   "message": "34 annonces lues",
-   "found": 34,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "message": "35 annonces lues",
+   "found": 35,
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Garrett Motion",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Marelli",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "BorgWarner",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Stratasys",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Sandvik",
    "ok": true,
    "message": "2 annonces lues",
    "found": 2,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Syensqo",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Applus+ IDIADA",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "HORIBA",
    "ok": true,
-   "message": "4 annonces lues",
-   "found": 4,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "message": "3 annonces lues",
+   "found": 3,
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "FEV",
    "ok": true,
    "message": "11 annonces lues",
    "found": 11,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Akkodis",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Bertrandt",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Expleo",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "ALTEN",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Rheinmetall",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Schaeffler",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Valeo",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Airbus",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "ATR",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Michelin",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Safran",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Dassault Aviation",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Stellantis",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Forvia",
    "ok": false,
    "message": "accès refusé par le robots.txt du site",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "MBDA",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "KNDS",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Hexcel",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "UTAC",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "SEGULA Technologies",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Capgemini",
    "ok": true,
-   "message": "0 annonces lues",
-   "found": 0,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "message": "2 annonces lues",
+   "found": 2,
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "IAV",
    "ok": true,
    "message": "2 annonces lues",
    "found": 2,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "BWI Group",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   },
   {
    "company": "Bombardier (ingénierie)",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-11-28T06:57:30+00:00"
+   "last_run": "2026-11-28T19:42:52+00:00"
   }
  ]
 }
