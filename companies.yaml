@@ -9,6 +9,8 @@
 #   workday    : entreprise qui utilise Workday (adresse en ...myworkdayjobs.com/...). Mettez l'adresse
 #                de la page de recherche d'offres dans url. Le robot y cherche les mots de stage.
 #   adzuna     : recherches sur l'agrégateur Adzuna (voir l'entrée en tête de liste)
+#   capgemini  : moteur de recherche du site Capgemini (country_code, contract_type)
+#   eightfold  : sites carrières Eightfold comme Forvia (url, domain, location)
 #   lever      : entreprise qui utilise Lever. token = identifiant dans
 #                https://jobs.lever.co/<token>
 #
@@ -50,10 +52,10 @@ companies:
       es:
         - prácticas ingeniería mecánica
 
-  # 4 stages 2027/2028 dont mécatronique (vérifié)
+  # offres d'ingénierie (stages « Placement » publiés en général à l'automne)
   - name: "AP Racing"
     type: generic
-    url: "https://careers.apracing.com/vacancies"
+    url: "https://careers.apracing.com/vacancies?category=Engineering"
 
   # vérifié
   - name: "Team WRT"
@@ -61,34 +63,22 @@ companies:
     url: "https://www.w-racingteam.com/manufacturing/careers"
 
   # vérifié
-  - name: "United Autosports"
-    type: generic
-    url: "https://unitedautosports.com/careers"
-
-  # vérifié
-  - name: "Iron Lynx"
-    type: generic
-    url: "https://www.ironlynx.com/work-with-us/"
-
-  # vérifié
   - name: "Pankl Racing (Allemagne)"
     type: generic
     url: "https://pankl.com/en/career/jobs-germany/"
 
-  # non vérifié
   - name: "Pankl Racing (Autriche)"
     type: generic
-    url: "https://pankl.com/racing/en/career/jobs"
+    url: "https://pankl.com/en/career/jobs/"
 
   # liste non ouverte
   - name: "Prodrive"
     type: generic
     url: "https://careers.prodrive.com/vacancies"
 
-  # non vérifié
   - name: "X-raid"
     type: generic
-    url: "https://www.x-raid.de/en/about-us/jobs/"
+    url: "https://www.x-raid.de/ueber-uns/jobs/"
 
   # Personio
   - name: "Manthey Racing"
@@ -120,10 +110,9 @@ companies:
     url: "https://hankooktire.onlyfy.jobs/"
     render: js
 
-  # non vérifié
   - name: "Toyota Gazoo Racing Europe"
     type: generic
-    url: "https://careers.toyota-racing.com"
+    url: "https://careers.toyota-racing.com/search/"
     render: js
 
   # Workday
@@ -131,11 +120,10 @@ companies:
     type: workday
     url: "https://alliancewd.wd3.myworkdayjobs.com/en-GB/alpine-racing-careers"
 
-  # page stages et emplois
+  # stages d'ingénierie à Charlotte (États-Unis)
   - name: "Hendrick Motorsports"
-    type: generic
-    url: "https://www.hendrickmotorsports.com/about/careers"
-    render: js
+    type: workday
+    url: "https://hendrick.wd5.myworkdayjobs.com/HMSCareers"
 
   # Workday
   - name: "Multimatic (Workday)"
@@ -160,10 +148,9 @@ companies:
     url: "https://careers.ducati.com/jobs.php"
     render: js
 
-  # non vérifié
   - name: "Ferrari"
     type: generic
-    url: "https://jobs.ferrari.com/"
+    url: "https://jobs.ferrari.com/search/?q=internship"
     render: js
 
   # pas spécifique à Škoda Motorsport
@@ -190,10 +177,9 @@ companies:
     url: "https://ehth.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001"
     render: js
 
-  # non vérifié
   - name: "Marelli"
     type: generic
-    url: "https://jobs.marelli.com/"
+    url: "https://jobs.marelli.com/search/?q=internship"
     render: js
 
   # pas de filtre stage
@@ -202,10 +188,9 @@ companies:
     url: "https://www.borgwarner.com/careers/job-search"
     render: js
 
-  # surtout des stages aux États-Unis
   - name: "Stratasys"
     type: generic
-    url: "https://careers.stratasys.com/viewalljobs/"
+    url: "https://careers.stratasys.com/search/?q=internship"
     render: js
 
   # non vérifié
@@ -214,11 +199,13 @@ companies:
     url: "https://www.home.sandvik/en/careers/job-search/"
     render: js
 
-  # non vérifié
+  # filtre « Internship » (surtout chimie et matériaux)
   - name: "Syensqo"
     type: generic
-    url: "https://careers.solvay.com"
+    url: "https://careers.syensqo.com/search/?q=&optionsFacetsDD_facility=Internship"
     render: js
+    link_pattern: "/job/"
+    all_are_internships: true
 
   # SmartRecruiters
   - name: "Applus+ IDIADA"
@@ -237,22 +224,18 @@ companies:
     url: "https://career.fev.com/en/jobs/"
     render: js
 
-  # page France non trouvée
+  # filtre « Internship » (première page seulement)
   - name: "Akkodis"
     type: generic
-    url: "https://www.akkodis.com/en/job-search"
+    url: "https://akka-cand.talent-soft.com/offre-de-emploi/liste-toutes-offres.aspx?changefacet=1&facet_Contract=5801"
     render: js
+    link_pattern: "/job/job-"
+    all_are_internships: true
 
   # SuccessFactors
   - name: "Bertrandt"
     type: generic
     url: "https://bertrandt.jobs.hr.cloud.sap/search/?q=Praktikum&locale=de_DE"
-    render: js
-
-  # iCIMS
-  - name: "Expleo"
-    type: generic
-    url: "https://careers-expleo-jobs.icims.com/jobs/search"
     render: js
 
   # Talentsoft
@@ -267,10 +250,14 @@ companies:
     url: "https://www.rheinmetall.com/en/career/vacancies"
     render: js
 
-  # SAP
-  - name: "Schaeffler"
+  - name: "Schaeffler (Praktikum)"
     type: generic
-    url: "https://jobs.schaeffler.com/"
+    url: "https://jobs.schaeffler.com/search/?q=Praktikum"
+    render: js
+
+  - name: "Schaeffler (Internship)"
+    type: generic
+    url: "https://jobs.schaeffler.com/search/?q=internship"
     render: js
 
   # Workday
@@ -293,13 +280,13 @@ companies:
     type: workday
     url: "https://michelinhr.wd3.myworkdayjobs.com/fr-FR/Michelin?Location_Country=54c5b6971ffb4bf0b116fe7651ec789a&jobPostingEmployeeContractType=cae294f2796f01c0ad3f12aaa917b121&jobPostingEmployeeContractType=cae294f2796f01df790a1faaa917b621"
 
-  # page déjà filtrée sur les stages (première page de résultats seulement)
+  # page déjà filtrée sur les stages (première page de résultats : 12 offres)
   - name: "Safran"
     type: generic
-    url: "https://www.safran-group.com/fr/offres?contracts%5B0%5D=42-stage&sort=relevance&page=1"
+    url: "https://www.safran-group.com/fr/offres?contracts%5B0%5D=42-stage&sort=relevance&page=0"
     render: js
     all_are_internships: true
-    link_pattern: "/fr/offres/[^/?]+"
+    link_pattern: "/fr/offres/[^/?#]+/[^/?#]+/[^/?#]+-[0-9]+"
 
   # page déjà filtrée sur les stages (première page de résultats seulement)
   - name: "Dassault Aviation"
@@ -308,45 +295,70 @@ companies:
     all_are_internships: true
     link_pattern: "offre-de-emploi/emploi-"
 
+  # site emploi Stellantis France, filtre « Stage » (première page : 10 offres)
   - name: "Stellantis"
     type: generic
-    url: "https://careers.stellantis.com/fr-ca/"
-    render: js
+    url: "https://jobs.groupe-psa.com/offre-de-emploi/liste-toutes-offres.aspx?changefacet=1&facet_Contract=579"
+    all_are_internships: true
+    link_pattern: "offre-de-emploi/emploi-"
 
+  # API publique du site carrières Forvia (Eightfold) : recherche « stage » en France
   - name: "Forvia"
-    type: generic
-    url: "https://jobs.faurecia.com/careers?pid=563087396829609&Employment%20Type=apprentice&Employment%20Type=trainee&Employment%20Type=vie&domain=faurecia.com&sort_by=relevance&hl=en&triggerGoButton=false"
-    render: js
+    type: eightfold
+    url: "https://jobs.faurecia.com/careers"
+    domain: faurecia.com
+    location: France
 
+  # filtre « Stage » (20 plus récents) + secteurs mécanique et automatique (lus en entier)
   - name: "MBDA"
     type: generic
-    url: "https://www.mbda-systems.com/country-fr/careers/job-vacancies?advanced_filters=1"
+    url: "https://www.mbda-systems.com/country-fr/careers/job-vacancies?advanced_filters=1&f%5B0%5D=jv_type%3A201"
     render: js
+    all_are_internships: true
+    link_pattern: "/country-fr/careers/stage-"
 
+  - name: "MBDA (stages mécanique)"
+    type: generic
+    url: "https://www.mbda-systems.com/country-fr/careers/job-vacancies?advanced_filters=1&f%5B0%5D=jv_sector_types%3A185&f%5B1%5D=jv_type%3A201"
+    render: js
+    all_are_internships: true
+    link_pattern: "/country-fr/careers/stage-"
+
+  - name: "MBDA (stages automatique)"
+    type: generic
+    url: "https://www.mbda-systems.com/country-fr/careers/job-vacancies?advanced_filters=1&f%5B0%5D=jv_sector_types%3A229&f%5B1%5D=jv_type%3A201"
+    render: js
+    all_are_internships: true
+    link_pattern: "/country-fr/careers/stage-"
+
+  # filtre « Stage » (première page : 10 offres)
   - name: "KNDS"
     type: generic
-    url: "https://recrutement.knds.fr/"
-    render: js
+    url: "https://knds-recrutement.profils.org/offre-de-emploi/liste-toutes-offres.aspx?changefacet=1&facet_Contract=2962"
+    all_are_internships: true
+    link_pattern: "offre-de-emploi/emploi-"
 
   - name: "Hexcel"
-    type: generic
-    url: "https://www.hexcel.com/careers/"
-    render: js
+    type: workday
+    url: "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/jobs"
 
+  # liens « Discover more » : le titre est lu dans la carte de chaque offre
   - name: "UTAC"
     type: generic
     url: "https://www.utac.com/fr-fr/carriere/postes-vacants"
     render: js
+    link_pattern: "/poste-vacant/"
 
   - name: "SEGULA Technologies"
     type: generic
     url: "https://careers.segulatechnologies.com/fr/annonces"
     render: js
 
+  # moteur de recherche public du site Capgemini : tous les stages en France
   - name: "Capgemini"
-    type: generic
-    url: "https://www.capgemini.com/fr-fr/carrieres/rejoignez-nous/nos-offres-demploi/?page=1&size=11&country_code=fr-fr"
-    render: js
+    type: capgemini
+    country_code: fr-fr
+    contract_type: Stage
 
   - name: "IAV"
     type: generic
