@@ -29,6 +29,8 @@
   .title { font-weight:600; margin:0 0 4px; }
   .meta { color:var(--muted); font-size:13px; }
   .badge { display:inline-block; font-size:12px; padding:1px 8px; border-radius:99px; border:1px solid var(--line); margin-right:6px; }
+  .badge.new { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .badge.late { color:#fff; background:var(--warn); border-color:var(--warn); }
   .badge.hi { color:var(--good); border-color:var(--good); } .badge.mid { color:var(--warn); border-color:var(--warn); } .badge.off { color:var(--bad); border-color:var(--bad); }
   .actions { display:flex; flex-direction:column; gap:8px; margin-top:10px; }
   a.apply { display:block; text-align:center; text-decoration:none; background:var(--accent); color:#fff; padding:11px; border-radius:10px; font-weight:600; }
@@ -59,9 +61,12 @@
     <input type="search" id="q" placeholder="Rechercher (titre, entreprise, lieu…)">
     <select id="company"><option value="">Toutes les entreprises</option></select>
     <select id="status"><option value="">Tous les statuts</option></select>
+    <select id="country"><option value="">Tous les pays</option></select>
+    <select id="sort"><option value="score">Trier : plus pertinentes</option><option value="date">Trier : plus récentes</option></select>
     <div class="chks">
       <label><input type="checkbox" id="relevant" checked> Pertinentes seulement</label>
       <label><input type="checkbox" id="activeOnly" checked> Encore en ligne</label>
+      <label><input type="checkbox" id="newOnly"> Nouvelles depuis ma visite</label>
     </div>
   </div>
   <div id="list"></div>
@@ -73,7 +78,7 @@
     </details>
     <details id="profileBox">
       <summary>Mon CV (pour les lettres de motivation)</summary>
-      <p class="meta">Importez votre CV une fois (PDF ou Word) : son texte sert ensuite à rédiger chaque lettre. Il reste sur cet appareil et n'est jamais envoyé sur GitHub.</p>
+      <p class="meta">Importez votre CV une fois (PDF ou Word) : son texte sert ensuite à rédiger chaque lettre. Il reste sur cet appareil (ou chiffré dans GitHub si vous activez la synchronisation).</p>
       <input type="file" id="cvFile" accept=".pdf,.docx,.txt" hidden>
       <button id="cvPick">Importer mon CV</button>
       <div class="meta" id="cvMsg"></div>
@@ -106,11 +111,21 @@
     </details>
     <details id="xlBox">
       <summary>Mon Excel de candidatures</summary>
-      <p class="meta">Chaque offre passée en « Candidature envoyée » est ajoutée à votre tableau Excel (entreprise, intitulé, lien, lieu, date d'envoi, notes). Choisissez une fois votre fichier, puis téléchargez la version à jour quand vous voulez. Le fichier reste sur cet appareil : il n'est jamais envoyé sur GitHub.</p>
+      <p class="meta">Chaque offre passée en « Candidature envoyée » est ajoutée à votre tableau Excel (entreprise, intitulé, lien, lieu, date d'envoi, notes). Choisissez une fois votre fichier, puis téléchargez la version à jour quand vous voulez. Le fichier reste sur cet appareil (ou chiffré dans GitHub si vous activez la synchronisation).</p>
       <input type="file" id="xlFile" accept=".xlsx" hidden>
       <button id="xlPick">Choisir mon fichier Excel</button>
       <button id="xlMake">Télécharger l'Excel à jour</button>
       <div class="meta" id="xlMsg"></div>
+    </details>
+    <details id="syncBox">
+      <summary>Synchroniser téléphone et ordinateur</summary>
+      <p class="meta">Retrouvez vos statuts, notes, CV, modèles d'email, contacts et votre Excel sur tous vos appareils. Les données sont chiffrées avec votre phrase secrète avant d'être rangées dans votre dépôt GitHub (branche « suivi ») : sans la phrase, personne ne peut les lire. Saisissez le même jeton et la même phrase sur chaque appareil.</p>
+      <input type="password" id="syncToken" placeholder="Jeton GitHub (github_pat_…)" autocomplete="off">
+      <input type="password" id="syncPass" placeholder="Phrase secrète (au moins 12 caractères)" autocomplete="new-password">
+      <button id="syncOn">Activer sur cet appareil</button>
+      <button id="syncNow">Synchroniser maintenant</button>
+      <button id="syncOff">Désactiver sur cet appareil</button>
+      <div class="meta" id="syncMsg"></div>
     </details>
     <details>
       <summary>Sauvegarde de mon suivi (statuts et notes)</summary>
@@ -132,11 +147,37 @@ const esc = s => (s ?? "").toString().replace(/[&<>"']/g, c => ({"&":"&amp;","<"
 // Suivi local (tolère l'absence de stockage)
 let track = {};
 try { track = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { track = {}; }
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(track)); } catch (e) {} };
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(track)); } catch (e) {} if (window.scheduleSync) scheduleSync(); };
+// horodatage des données synchronisées (CV, modèles, contacts, envois spontanés, Excel)
+const MKEY = "stagefinder-sync-meta-v1";
+function touch(name) {
+  let m = {}; try { m = JSON.parse(localStorage.getItem(MKEY) || "{}"); } catch (e) {}
+  m[name] = Date.now(); try { localStorage.setItem(MKEY, JSON.stringify(m)); } catch (e) {}
+  if (window.scheduleSync) scheduleSync();
+}
 const t = id => track[id] || { status:"nouvelle", notes:"" };
 
 let data = { offers: [], runs: [], updated: null };
 for (const [k, v] of Object.entries(STATUS)) $("status").insertAdjacentHTML("beforeend", `<option value="${k}">${v}</option>`);
+$("status").insertAdjacentHTML("beforeend", `<option value="a_relancer">À relancer</option>`);
+const RELANCE_DAYS = 10;
+function toRelance(tr) {
+  if (tr.status !== "candidature_envoyee" || !tr.applied_at) return false;
+  const since = new Date(tr.relance_at || tr.applied_at).getTime();
+  return Date.now() - since > RELANCE_DAYS * 864e5;
+}
+// « Nouveau » : offres apparues depuis la mise à jour que vous aviez vue à votre visite précédente
+const VKEY = "stagefinder-visit-v1";
+let visit = { current: "", previous: "" };
+try { visit = JSON.parse(localStorage.getItem(VKEY) || "null") || visit; } catch (e) {}
+const isNew = o => !!visit.previous && (o.first_seen || "") > visit.previous;
+// filtres mémorisés
+const FKEY = "stagefinder-filters-v1", FILTERS = ["company", "status", "country", "sort", "relevant", "activeOnly", "newOnly"];
+function saveFilters() { const f = {}; FILTERS.forEach(id => f[id] = $(id).type === "checkbox" ? $(id).checked : $(id).value); try { localStorage.setItem(FKEY, JSON.stringify(f)); } catch (e) {} }
+function restoreFilters() {
+  let f = {}; try { f = JSON.parse(localStorage.getItem(FKEY) || "{}"); } catch (e) {}
+  FILTERS.forEach(id => { if (!(id in f)) return; if ($(id).type === "checkbox") $(id).checked = f[id]; else if ([...$(id).options].some(o => o.value === f[id])) $(id).value = f[id]; });
+}
 
 async function load() {
   try {
@@ -149,42 +190,56 @@ async function load() {
   $("info").textContent = data.updated
     ? "Dernière mise à jour : " + new Date(data.updated).toLocaleString("fr-FR", { dateStyle:"medium", timeStyle:"short" })
     : "Aucune donnée pour l'instant : lancez le robot depuis GitHub (voir le guide).";
+  if (data.updated && data.updated !== visit.current) {
+    visit = { previous: visit.current || "", current: data.updated };
+    try { localStorage.setItem(VKEY, JSON.stringify(visit)); } catch (e) {}
+  }
   const companies = [...new Set(data.offers.map(o => o.company))].sort();
   $("company").innerHTML = '<option value="">Toutes les entreprises</option>' + companies.map(c => `<option>${esc(c)}</option>`).join("");
+  const countries = [...new Set(data.offers.filter(o => o.active).map(o => o.country || ""))].filter(Boolean).sort((a, b) => a === "France" ? -1 : b === "France" ? 1 : a.localeCompare(b));
+  $("country").innerHTML = '<option value="">Tous les pays</option>' + countries.map(c => `<option>${esc(c)}</option>`).join("") + '<option value="?">Lieu non précisé</option>';
+  restoreFilters();
   $("runs").innerHTML = data.runs.length
-    ? `<table><tr><th>Entreprise</th><th>Résultat</th></tr>` + data.runs.map(r => `<tr><td>${esc(r.company)}</td><td class="${r.ok ? "ok" : "ko"}">${esc(r.ok ? r.found + " offre(s) de stage" : "Erreur : " + r.message)}</td></tr>`).join("") + "</table>"
+    ? `<table><tr><th>Entreprise</th><th>Résultat</th></tr>` + data.runs.map(r => `<tr><td>${esc(r.company)}</td><td class="${r.skipped ? "meta" : r.ok ? "ok" : "ko"}">${esc(r.skipped ? r.message : r.ok ? r.found + " offre(s) de stage" : "Erreur : " + r.message)}</td></tr>`).join("") + "</table>"
     : '<p class="meta">Aucun passage enregistré.</p>';
   render();
 }
 
 function render() {
   const q = $("q").value.toLowerCase();
+  const st = $("status").value, ctry = $("country").value;
   const list = data.offers.filter(o => {
-    const s = t(o.id).status;
+    const tr = t(o.id);
     return (!$("company").value || o.company === $("company").value)
-      && (!$("status").value || s === $("status").value)
-      && (!$("relevant").checked || o.score > 0)
+      && (!st || (st === "a_relancer" ? toRelance(tr) : tr.status === st))
+      && (!ctry || (ctry === "?" ? !o.country : o.country === ctry))
+      && (!$("relevant").checked || o.score > 0 || tr.status !== "nouvelle")
       && (!$("activeOnly").checked || o.active)
+      && (!$("newOnly").checked || isNew(o))
       && (!q || (o.title + " " + o.company + " " + o.location + " " + o.description).toLowerCase().includes(q));
   });
-  const n = s => data.offers.filter(o => o.active && t(o.id).status === s).length;
-  $("stats").innerHTML = [["Offres", data.offers.filter(o => o.active).length], ["Nouvelles", n("nouvelle")], ["Intéressantes", n("interessee")], ["Envoyées", n("candidature_envoyee")], ["Entretiens", n("entretien")]]
-    .map(([l, v]) => `<div class="stat"><b>${v}</b>${l}</div>`).join("");
+  if ($("sort").value === "date") list.sort((a, b) => (b.first_seen || "").localeCompare(a.first_seen || "") || b.score - a.score);
+  else list.sort((a, b) => (b.active - a.active) || (b.score - a.score) || (b.first_seen || "").localeCompare(a.first_seen || ""));
+  const act = data.offers.filter(o => o.active), n = s => act.filter(o => t(o.id).status === s).length;
+  const relance = data.offers.filter(o => toRelance(t(o.id))).length;
+  $("stats").innerHTML = [["Offres", act.length, ""], ["Nouvelles", act.filter(isNew).length, "new"], ["Intéressantes", n("interessee"), "interessee"], ["Envoyées", n("candidature_envoyee"), "candidature_envoyee"], ["À relancer", relance, "a_relancer"], ["Entretiens", n("entretien"), "entretien"]]
+    .map(([l, v, k]) => `<div class="stat" data-k="${k}" style="cursor:pointer"><b>${v}</b>${l}</div>`).join("");
 
   if (!list.length) {
     $("list").innerHTML = `<div class="empty">Aucune offre à afficher.</div>`;
     return;
   }
   $("list").innerHTML = list.map(o => {
-    const tr = t(o.id), cls = o.score >= 6 ? "hi" : o.score >= 2 ? "mid" : "";
+    const tr = t(o.id), cls = o.score >= 6 ? "hi" : o.score >= 2 ? "mid" : "", late = toRelance(tr);
     return `<div class="offer ${o.active ? "" : "inactive"}" data-id="${esc(o.id)}">
       <p class="title">${esc(o.title)}</p>
-      <div class="meta"><span class="badge ${cls}">pertinence ${o.score}</span>${esc(o.company)}${o.location ? " · " + esc(o.location) : ""}${o.source && o.source !== o.company ? " · via " + esc(o.source) : ""}
+      <div class="meta">${isNew(o) ? '<span class="badge new">Nouveau</span>' : ""}${late ? '<span class="badge late">À relancer</span>' : ""}<span class="badge ${cls}">pertinence ${o.score}</span>${esc(o.company)}${o.location ? " · " + esc(o.location) : ""}${o.country && !(o.location || "").includes(o.country) ? " · " + esc(o.country) : ""}${o.source && o.source !== o.company ? " · via " + esc(o.source) : ""}${o.first_seen ? " · vue le " + new Date(o.first_seen).toLocaleDateString("fr-FR") : ""}${tr.applied_at ? " · envoyée le " + new Date(tr.applied_at).toLocaleDateString("fr-FR") : ""}${tr.relance_at ? " · relancée le " + new Date(tr.relance_at).toLocaleDateString("fr-FR") : ""}
         ${o.active ? "" : '<span class="badge off">retirée du site</span>'}</div>
       <div class="actions">
         <a class="apply" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Voir l'offre et postuler ↗</a>
         <button class="letter" type="button">Lettre de motivation ✍</button>
         ${emailIn(tr.notes) ? `<button class="mail offer-mail" type="button">Email à ${esc(emailIn(tr.notes))} ✉</button>` : ""}
+        ${tr.status === "candidature_envoyee" ? `<button class="mail relance" type="button">${late ? "J'ai relancé ✔" : "Noter une relance"}</button>` : ""}
         <select class="st">${Object.entries(STATUS).map(([k, v]) => `<option value="${k}" ${k === tr.status ? "selected" : ""}>${v}</option>`).join("")}</select>
       </div>
       <details><summary>Notes${o.description ? " et description" : ""}</summary>
@@ -197,7 +252,7 @@ function render() {
 $("list").addEventListener("change", e => {
   if (!e.target.classList.contains("st")) return;
   const id = e.target.closest(".offer").dataset.id;
-  track[id] = { ...t(id), status: e.target.value };
+  track[id] = { ...t(id), status: e.target.value, t: Date.now() };
   if (e.target.value === "candidature_envoyee" && !track[id].applied_at) {
     track[id].applied_at = new Date().toISOString();
     setTimeout(() => toast("Candidature notée. Pour l'ajouter à votre Excel : en bas du site, « Mon Excel de candidatures »."), 50);
@@ -207,7 +262,7 @@ $("list").addEventListener("change", e => {
 $("list").addEventListener("input", e => {
   if (!e.target.classList.contains("notes")) return;
   const id = e.target.closest(".offer").dataset.id;
-  track[id] = { ...t(id), notes: e.target.value };
+  track[id] = { ...t(id), notes: e.target.value, t: Date.now() };
   save();
 });
 $("list").addEventListener("focusout", e => {
@@ -215,12 +270,24 @@ $("list").addEventListener("focusout", e => {
   const card = e.target.closest(".offer");
   if (!!emailIn(e.target.value) !== !!card.querySelector(".offer-mail")) render();
 });
-["q", "company", "status", "relevant", "activeOnly"].forEach(id => $(id).addEventListener("input", render));
+["q", ...FILTERS].forEach(id => $(id).addEventListener("input", () => { saveFilters(); render(); }));
+$("list").addEventListener("click", e => {
+  if (!e.target.classList.contains("relance")) return;
+  const id = e.target.closest(".offer").dataset.id;
+  track[id] = { ...t(id), relance_at: new Date().toISOString(), t: Date.now() };
+  save(); render(); toast("Relance notée. Prochain rappel dans " + RELANCE_DAYS + " jours.");
+});
+$("stats").addEventListener("click", e => {
+  const k = (e.target.closest(".stat") || {}).dataset?.k; if (k === undefined) return;
+  $("newOnly").checked = k === "new"; $("status").value = k === "new" ? "" : k;
+  if (k && k !== "new") $("relevant").checked = false;
+  saveFilters(); render(); $("list").scrollIntoView({ behavior: "smooth" });
+});
 
 // ---- Lettre de motivation : prépare une demande complète pour Claude (offre + profil)
 const PKEY = "stagefinder-profile-v1";
 try { $("profile").value = localStorage.getItem(PKEY) || ""; } catch (e) {}
-$("profile").addEventListener("input", () => { try { localStorage.setItem(PKEY, $("profile").value); } catch (e) {} });
+$("profile").addEventListener("input", () => { try { localStorage.setItem(PKEY, $("profile").value); } catch (e) {} touch("cv"); });
 
 // Import du CV : le texte est extrait dans le navigateur (PDF, Word ou texte)
 const addScript = src => new Promise((res, rej) => {
@@ -265,6 +332,7 @@ $("cvFile").addEventListener("change", async e => {
     if (text.length < 200) return msg("Je n'ai presque pas trouvé de texte dans ce fichier : c'est sans doute un CV enregistré comme image. Exportez-le en PDF depuis Word ou Canva, ou collez le texte ci-dessous.");
     $("profile").value = text;
     try { localStorage.setItem(PKEY, text); } catch (err) {}
+    touch("cv");
     msg("CV importé (" + file.name + ", " + text.length + " caractères). Vérifiez le texte ci-dessous.");
   } catch (err) {
     msg(err.message === "format" ? "Format non reconnu : utilisez un fichier PDF, Word (.docx) ou texte."
@@ -347,8 +415,8 @@ let contacts = load_(CKEY, DEFAULT_CONTACTS);
 const tplFields = { tplSubjFr: "subjFr", tplBodyFr: "bodyFr", tplSubjEn: "subjEn", tplBodyEn: "bodyEn" };
 const showTpl = () => { for (const [id, k] of Object.entries(tplFields)) $(id).value = tpl[k]; };
 showTpl();
-for (const [id, k] of Object.entries(tplFields)) $(id).addEventListener("input", () => { tpl[k] = $(id).value; store(TKEY, tpl); });
-$("tplReset").addEventListener("click", () => { tpl = { ...DEFAULT_TPL }; store(TKEY, tpl); showTpl(); });
+for (const [id, k] of Object.entries(tplFields)) $(id).addEventListener("input", () => { tpl[k] = $(id).value; store(TKEY, tpl); touch("tpl"); });
+$("tplReset").addEventListener("click", () => { tpl = { ...DEFAULT_TPL }; store(TKEY, tpl); showTpl(); touch("tpl"); });
 
 function fill(txt, company, poste, en) {
   return txt.replace(/\{entreprise\}/g, company).replace(/\{poste\}/g, poste || (en ? "internship" : "stage"));
@@ -404,16 +472,16 @@ $("contacts").addEventListener("click", e => {
   else if (e.target.classList.contains("c-sent")) {
     const sent = load_("stagefinder-spont-sent-v1", {});
     if (sent[c.email]) delete sent[c.email]; else sent[c.email] = new Date().toISOString();
-    store("stagefinder-spont-sent-v1", sent); renderContacts();
+    store("stagefinder-spont-sent-v1", sent); renderContacts(); touch("spont");
   } else if (e.target.classList.contains("c-del")) {
     if (!confirm("Retirer " + c.name + " de la liste ?")) return;
-    contacts.splice(i, 1); store(CKEY, contacts); renderContacts();
+    contacts.splice(i, 1); store(CKEY, contacts); renderContacts(); touch("contacts");
   }
 });
 $("cAdd").addEventListener("click", () => {
   const name = $("cName").value.trim(), email = $("cMail").value.trim();
   if (!name || !EMAIL_RE.test(email)) return toast("Indiquez le nom de l'entreprise et un email valide.");
-  contacts.push({ name, email, lang: $("cLang").value }); store(CKEY, contacts); renderContacts();
+  contacts.push({ name, email, lang: $("cLang").value }); store(CKEY, contacts); renderContacts(); touch("contacts");
   $("cName").value = ""; $("cMail").value = "";
 });
 $("list").addEventListener("click", e => {
@@ -478,7 +546,7 @@ xlGet().then(f => { if (f) xlMsg("Fichier mémorisé : " + f.name); });
 $("xlPick").addEventListener("click", () => $("xlFile").click());
 $("xlFile").addEventListener("change", async e => {
   const file = e.target.files[0]; if (!file) return;
-  await xlPut({ name: file.name, buf: await file.arrayBuffer() });
+  await xlPut({ name: file.name, buf: await file.arrayBuffer() }); touch("xlsx");
   xlMsg("Fichier mémorisé : " + file.name + ". Touchez « Télécharger l'Excel à jour ».");
 });
 
@@ -499,10 +567,11 @@ $("xlMake").addEventListener("click", async () => {
       if (k.startsWith("entreprise")) col.company = n; else if (k.startsWith("intitule")) col.title = n;
       else if (k === "lien") col.link = n; else if (k === "lieu") col.place = n; else if (k.startsWith("contact")) col.contact = n;
       else if (k.includes("envoi")) col.sent = n; else if (k.startsWith("commentaire")) col.notes = n;
+      else if (k.includes("relance")) col.relance = n;
     });
     if (!col.company || !col.title) return xlMsg("Je ne trouve pas les colonnes « entreprise » et « intitulé de l'offre » en première ligne du dernier onglet.");
     // lignes déjà présentes : par lien, ou par entreprise + intitulé
-    const seen = new Set(); let last = 1;
+    const seen = new Set(), rowOf = new Map(); let last = 1;
     ws.eachRow((row, n) => {
       if (n === 1) return;
       const link = col.link ? row.getCell(col.link).value : null;
@@ -510,19 +579,26 @@ $("xlMake").addEventListener("click", async () => {
       const a = key(row.getCell(col.company).value), b = key(row.getCell(col.title).value);
       if (!a && !b && !plain(link)) return;
       last = n;
-      if (href && /^https?:/.test(href)) seen.add(href.split("#")[0]);
-      if (a && b) seen.add(a + "|" + b);
+      if (href && /^(https?|mailto):/.test(href)) { seen.add(href.split("#")[0]); rowOf.set(href.split("#")[0], n); }
+      if (a && b) { seen.add(a + "|" + b); rowOf.set(a + "|" + b, n); }
     });
+    const xlDate = iso => { const d = new Date(iso); return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); };
     const sentSpont = load_("stagefinder-spont-sent-v1", {});
     const spont = contacts.filter(c => sentSpont[c.email]).map(c => ({ id: "spont:" + c.email, company: c.name, title: "Spontanée", url: "mailto:" + c.email, location: "" }));
     const trk = { ...track };
     spont.forEach(s => { trk[s.id] = { applied_at: sentSpont[s.url.slice(7)], notes: "", status: "candidature_envoyee" }; });
     const applied = data.offers.concat(spont).filter(o => trk[o.id] && trk[o.id].applied_at)
       .sort((x, y) => trk[x.id].applied_at.localeCompare(trk[y.id].applied_at));
-    let added = 0;
+    let added = 0, relUpd = 0;
     for (const o of applied) {
       const k2 = key(o.company) + "|" + key(o.title);
-      if (seen.has(o.url.split("#")[0]) || seen.has(k2)) continue;
+      if (seen.has(o.url.split("#")[0]) || seen.has(k2)) {
+        const r = rowOf.get(o.url.split("#")[0]) || rowOf.get(k2), rel = trk[o.id].relance_at;
+        if (r && rel && col.relance && !ws.getRow(r).getCell(col.relance).value) {
+          const c = ws.getRow(r).getCell(col.relance); c.value = xlDate(rel); c.numFmt = "mm-dd-yy"; relUpd++;
+        }
+        continue;
+      }
       const tr = trk[o.id], d = new Date(tr.applied_at), row = ws.getRow(++last);
       row.getCell(col.company).value = o.company;
       row.getCell(col.title).value = o.title;
@@ -532,16 +608,17 @@ $("xlMake").addEventListener("click", async () => {
       if (col.sent) { const c = row.getCell(col.sent); c.value = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); c.numFmt = "mm-dd-yy"; }
       const note = [tr.status === "entretien" ? "Entretien" : tr.status === "refusee" ? "Refusée" : "", tr.notes || ""].filter(Boolean).join(" - ");
       if (col.notes && note) row.getCell(col.notes).value = note;
+      if (col.relance && tr.relance_at) { const c = row.getCell(col.relance); c.value = xlDate(tr.relance_at); c.numFmt = "mm-dd-yy"; }
       row.commit(); seen.add(k2); added++;
     }
     const buf = await wb.xlsx.writeBuffer();
     const name = stored ? stored.name : "offres_de_stage.xlsx";
-    await xlPut({ name, buf });
+    await xlPut({ name, buf }); touch("xlsx");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([buf], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
     a.download = name; document.body.appendChild(a); a.click(); a.remove();
-    xlMsg(added ? added + " candidature(s) ajoutée(s) dans l'onglet « " + ws.name + " ». Fichier téléchargé : " + name
-                : "Aucune nouvelle candidature à ajouter. Fichier téléchargé : " + name);
+    xlMsg((added ? added + " candidature(s) ajoutée(s) dans l'onglet « " + ws.name + " »" : "Aucune nouvelle candidature à ajouter")
+          + (relUpd ? ", " + relUpd + " date(s) de relance complétée(s)" : "") + ". Fichier téléchargé : " + name);
   } catch (err) { xlMsg("Erreur pendant la création du fichier : " + (err && err.message || err)); }
 });
 
@@ -557,7 +634,141 @@ $("import").addEventListener("click", async () => {
   } catch (e) { $("toolmsg").textContent = "Le presse-papiers ne contient pas une sauvegarde valide."; }
 });
 
-load();
+// ---- Synchronisation chiffrée via le dépôt GitHub (branche « suivi », fichier suivi.json)
+(function () {
+  const SKEY = "stagefinder-sync-v1", FILE = "suivi.json", BRANCH = "suivi";
+  const API = localStorage.getItem("stagefinder-sync-api") || "https://api.github.com";
+  let cfg = null; try { cfg = JSON.parse(localStorage.getItem(SKEY) || "null"); } catch (e) {}
+  const msg = m => { $("syncMsg").textContent = m; };
+  function repo() {
+    const o = localStorage.getItem("stagefinder-sync-repo"); if (o) return o;
+    const owner = location.hostname.split(".")[0], name = location.pathname.split("/").filter(Boolean)[0];
+    return location.hostname.endsWith(".github.io") && name ? owner + "/" + name : "";
+  }
+  const b64 = bytes => { let s = ""; const a = new Uint8Array(bytes); for (let i = 0; i < a.length; i += 0x8000) s += String.fromCharCode.apply(null, a.subarray(i, i + 0x8000)); return btoa(s); };
+  const unb64 = str => Uint8Array.from(atob(str.replace(/\s/g, "")), c => c.charCodeAt(0));
+  const keys = {};
+  async function key(pass, salt) {
+    const id = pass + "|" + b64(salt); if (keys[id]) return keys[id];
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+    return keys[id] = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt, iterations: 250000 }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  }
+  async function seal(obj, pass, salt) {
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const data = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, await key(pass, salt), new TextEncoder().encode(JSON.stringify(obj)));
+    return JSON.stringify({ v: 1, kdf: "PBKDF2-SHA256-250000", alg: "AES-GCM", salt: b64(salt), iv: b64(iv), data: b64(data) });
+  }
+  async function open_(txt, pass) {
+    const f = JSON.parse(txt), salt = unb64(f.salt);
+    try {
+      const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(f.iv) }, await key(pass, salt), unb64(f.data));
+      return { obj: JSON.parse(new TextDecoder().decode(plain)), salt };
+    } catch (e) { throw new Error("phrase"); }
+  }
+  async function gh(path, opt = {}) {
+    const r = await fetch(API + "/repos/" + repo() + path, { ...opt, headers: { "Authorization": "Bearer " + cfg.token, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(opt.body ? { "Content-Type": "application/json" } : {}) } });
+    if (r.status === 404) return null;
+    if (r.status === 401 || r.status === 403) throw new Error("jeton");
+    if (!r.ok) { const e = new Error("http " + r.status); e.status = r.status; throw e; }
+    return r.status === 204 ? {} : r.json();
+  }
+  async function ensureBranch() {
+    if (await gh("/branches/" + BRANCH)) return;
+    const info = await gh(""); if (!info) throw new Error("depot");
+    const ref = await gh("/git/ref/heads/" + info.default_branch);
+    await gh("/git/refs", { method: "POST", body: JSON.stringify({ ref: "refs/heads/" + BRANCH, sha: ref.object.sha }) });
+  }
+  // état local à partager
+  const meta = () => { try { return JSON.parse(localStorage.getItem(MKEY) || "{}"); } catch (e) { return {}; } };
+  async function localState() {
+    const m = meta(), x = await xlGet();
+    // données créées avant l'activation (sans date) : date minimale, pour qu'elles partent sans écraser une modification réelle
+    const has = { cv: !!$("profile").value.trim(), tpl: JSON.stringify(tpl) !== JSON.stringify(DEFAULT_TPL),
+      contacts: JSON.stringify(contacts) !== JSON.stringify(DEFAULT_CONTACTS), spont: Object.keys(load_("stagefinder-spont-sent-v1", {})).length > 0, xlsx: !!x };
+    let fixed = false;
+    for (const k in has) if (has[k] && !m[k]) { m[k] = 1; fixed = true; }
+    if (fixed) try { localStorage.setItem(MKEY, JSON.stringify(m)); } catch (e) {}
+    for (const e of Object.values(track)) if (!e.t) e.t = 1;
+    return {
+      track,
+      kv: {
+        cv: { v: $("profile").value, t: m.cv || 0 },
+        tpl: { v: tpl, t: m.tpl || 0 },
+        contacts: { v: contacts, t: m.contacts || 0 },
+        spont: { v: load_("stagefinder-spont-sent-v1", {}), t: m.spont || 0 },
+        xlsx: { v: x ? { name: x.name, b64: b64(x.buf) } : null, t: m.xlsx || 0 },
+      },
+    };
+  }
+  async function apply(k, v) {  // une donnée plus récente venue d'un autre appareil
+    if (k === "cv") { $("profile").value = v || ""; try { localStorage.setItem(PKEY, v || ""); } catch (e) {} }
+    if (k === "tpl" && v) { tpl = { ...DEFAULT_TPL, ...v }; store(TKEY, tpl); showTpl(); }
+    if (k === "contacts" && Array.isArray(v)) { contacts = v; store(CKEY, contacts); renderContacts(); }
+    if (k === "spont" && v) { store("stagefinder-spont-sent-v1", v); renderContacts(); }
+    if (k === "xlsx" && v) { await xlPut({ name: v.name, buf: unb64(v.b64).buffer }); xlMsg("Fichier mémorisé : " + v.name); }
+  }
+  let running = false, again = false, timer = null;
+  async function sync(reason) {
+    if (!cfg || !repo()) return;
+    if (running) { again = true; return; }
+    running = true;
+    try {
+      for (let attempt = 0; attempt < 3; attempt++) {
+        await ensureBranch();
+        const file = await gh("/contents/" + FILE + "?ref=" + BRANCH);
+        let remote = { track: {}, kv: {} }, salt = null;
+        if (file && file.content) { const o = await open_(new TextDecoder().decode(unb64(file.content)), cfg.pass); remote = o.obj; salt = o.salt; }
+        const local = await localState();
+        // fusion : pour chaque offre et chaque donnée, la version modifiée le plus récemment gagne
+        const merged = { v: 1, track: { ...remote.track }, kv: { ...remote.kv } };
+        for (const [id, e] of Object.entries(local.track)) if (!merged.track[id] || (e.t || 0) >= (merged.track[id].t || 0)) merged.track[id] = e;
+        const m = meta(); let fromRemote = 0;
+        for (const [k, e] of Object.entries(local.kv)) {
+          const r = merged.kv[k];
+          if (r && (r.t || 0) > (e.t || 0)) { await apply(k, r.v); m[k] = r.t; fromRemote++; }
+          else if (e.t || !r) merged.kv[k] = e;
+        }
+        try { localStorage.setItem(MKEY, JSON.stringify(m)); } catch (e) {}
+        const changedLocal = JSON.stringify(merged.track) !== JSON.stringify(track);
+        track = merged.track; try { localStorage.setItem(KEY, JSON.stringify(track)); } catch (e) {}
+        if (changedLocal || fromRemote) render();
+        const before = JSON.stringify({ track: remote.track, kv: remote.kv }), after = JSON.stringify({ track: merged.track, kv: merged.kv });
+        if (before !== after) {
+          const content = b64(new TextEncoder().encode(await seal(merged, cfg.pass, salt || crypto.getRandomValues(new Uint8Array(16)))));
+          try {
+            await gh("/contents/" + FILE, { method: "PUT", body: JSON.stringify({ message: "Synchronisation du suivi", content, branch: BRANCH, ...(file ? { sha: file.sha } : {}) }) });
+          } catch (e) { if (e.status === 409 || e.status === 422) continue; throw e; }  // modifié entre-temps ailleurs : on recommence
+        }
+        msg("Synchronisé le " + new Date().toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }) + (fromRemote ? " (données reçues d'un autre appareil)" : ""));
+        break;
+      }
+    } catch (e) {
+      msg(e.message === "phrase" ? "Impossible de déchiffrer : la phrase secrète n'est pas la même que sur l'autre appareil."
+        : e.message === "jeton" ? "Jeton GitHub refusé : vérifiez qu'il est valide, pas expiré, et qu'il a l'accès « Contents : Read and write » sur ce dépôt."
+        : e.message === "depot" ? "Dépôt introuvable avec ce jeton : vérifiez que le jeton donne accès au dépôt " + repo() + "."
+        : "Synchronisation impossible pour l'instant (" + e.message + "). Nouvel essai au prochain changement.");
+    } finally {
+      running = false;
+      if (again) { again = false; sync("again"); }
+    }
+  }
+  window.scheduleSync = () => { if (!cfg) return; clearTimeout(timer); timer = setTimeout(() => sync("change"), 4000); };
+  window.syncNow = sync;
+  if (cfg) { $("syncToken").value = cfg.token; $("syncPass").value = cfg.pass; msg("Synchronisation active."); }
+  else if (!repo()) msg("La synchronisation fonctionne une fois le site ouvert à son adresse github.io.");
+  $("syncOn").addEventListener("click", () => {
+    const token = $("syncToken").value.trim(), pass = $("syncPass").value;
+    if (!/^(github_pat_|ghp_)/.test(token)) return msg("Collez un jeton GitHub (il commence par github_pat_).");
+    if (pass.length < 12) return msg("Choisissez une phrase secrète d'au moins 12 caractères.");
+    cfg = { token, pass }; try { localStorage.setItem(SKEY, JSON.stringify(cfg)); } catch (e) {}
+    msg("Synchronisation…"); sync("on");
+  });
+  $("syncNow").addEventListener("click", () => { if (!cfg) return msg("Activez d'abord la synchronisation."); msg("Synchronisation…"); sync("manual"); });
+  $("syncOff").addEventListener("click", () => { cfg = null; try { localStorage.removeItem(SKEY); } catch (e) {} $("syncToken").value = ""; $("syncPass").value = ""; msg("Synchronisation désactivée sur cet appareil (vos données restent ici et dans GitHub)."); });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && cfg) sync("visible"); });
+})();
+
+load().then(() => { if (window.syncNow) syncNow("load"); });
 </script>
 </body>
 </html>
