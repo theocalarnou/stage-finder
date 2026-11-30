@@ -48,6 +48,8 @@ class Profile:
     def __init__(self, cfg):
         self.internship = [norm(t) for t in cfg.get("internship_terms", [])]
         self.field = [norm(t) for t in cfg.get("field_keywords", [])]
+        self.related = [norm(t) for t in cfg.get("related_keywords", [])]
+        self.penalty = [norm(t) for t in cfg.get("penalty_keywords", [])]
         self.exclude = [norm(t) for t in cfg.get("exclude_terms", [])]
 
     @staticmethod
@@ -65,13 +67,25 @@ class Profile:
         return any(k in t for k in self.exclude)
 
     def score(self, title, description=""):
+        """Mots-clés du domaine : +3 dans le titre, +1 dans la description.
+        Mots-clés proches (conception, essais, composites...) : +2 dans le titre, +1 dans la description (3 au plus).
+        Mots qui signalent un autre métier (achats, commercial...) : -4 s'ils sont dans le titre."""
         t, d = norm(title), norm(description)
-        total = 0
+        total, desc_related = 0, 0
         for k in self.field:
             if self._has(k, t):
                 total += 3
             elif self._has(k, d):
                 total += 1
+        for k in self.related:
+            if self._has(k, t):
+                total += 2
+            elif desc_related < 3 and self._has(k, d):
+                total += 1
+                desc_related += 1
+        for k in self.penalty:
+            if self._has(k, t):
+                total -= 4
         return total
 
 
@@ -82,14 +96,21 @@ def allowed_by_robots(url, respect=True):
     base = f"{parts.scheme}://{parts.netloc}"
     rp = _robots_cache.get(base)
     if rp is None:
-        rp = RobotFileParser()
         try:
             resp = requests.get(base + "/robots.txt", headers=HEADERS, timeout=10)
-            rp.parse(resp.text.splitlines() if resp.status_code == 200 else [])
+            txt = resp.text if resp.status_code == 200 else ""
         except requests.RequestException:
-            rp.parse([])
+            txt = ""
+        try:  # protego suit la norme : la règle la plus précise gagne ("Allow: /careers" malgré "Disallow: /")
+            from protego import Protego
+            p = Protego.parse(txt)
+            rp = lambda u: p.can_fetch(u, HEADERS["User-Agent"])
+        except ImportError:
+            std = RobotFileParser()
+            std.parse(txt.splitlines())
+            rp = lambda u: std.can_fetch(HEADERS["User-Agent"], u)
         _robots_cache[base] = rp
-    return rp.can_fetch(HEADERS["User-Agent"], url)
+    return rp(url)
 
 
 _pw = {}  # navigateur Playwright, démarré à la demande et réutilisé
@@ -217,7 +238,16 @@ graduate graduates jeune jeunes diplome diplomes young programme programmes prog
 les l et en nos vos notre votre toutes tous tout voir our your all see view and for the with us nous rejoindre
 rejoignez join recrutement recruitment postuler apply here ici plus more savoir learn about decouvrir discover
 search recherche rechercher find trouver annee year summer ete fin d etudes end of studies spontaneous
-candidature spontanee application
+candidature spontanee application tell me read lire suite details detail click cliquez open current actuelles
+position positions vacancy vacancies international projects project now info infos information informations
+dual duales studies study studium
+""".split())
+# Menus de choix de langue ("English (United States)", "Slovencina (Slovensko)", "Deutsch"...)
+LANG_NAMES = set("""
+english deutsch german francais french espanol spanish italiano italian portugues portuguese nederlands dutch
+polski polish cestina czech slovencina slovak slovenscina slovenian magyar hungarian romana romanian svenska
+swedish dansk danish norsk norwegian suomi finnish turkce turkish russian chinese japanese korean hrvatski
+croatian srpski serbian bulgarian greek latviesu lietuviu eesti catala
 """.split())
 
 
@@ -225,7 +255,24 @@ def is_navigation(text, link, base):
     if link.rstrip("/") == base.rstrip("/"):
         return True
     words = re.findall(r"[a-z0-9]+", norm(text))
+    if words and words[0] in LANG_NAMES and len(words) <= 4:
+        return True
     return all(w in GENERIC_WORDS or w.isdigit() for w in words)
+
+
+def card_title(a):
+    """Titre de l'offre dans le bloc qui entoure un lien sans texte utile (ex. « Discover more »)."""
+    node = a
+    for _ in range(5):
+        node = node.parent
+        if node is None:
+            return ""
+        h = node.find(["h1", "h2", "h3", "h4", "h5"]) or node.find(class_=re.compile(r"title|titre", re.I))
+        if h:
+            t = re.sub(r"\s+", " ", h.get_text(" ", strip=True))
+            if 6 <= len(t) <= 250:
+                return t
+    return ""
 
 
 def scrape_generic(company, profile, settings):
@@ -243,11 +290,13 @@ def scrape_generic(company, profile, settings):
             continue
         link = urljoin(base, href).split("#")[0]
         text = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        by_pattern = bool(pattern and pattern.search(link))
+        if by_pattern and (len(text) < 6 or is_navigation(text, link, base)):
+            text = card_title(a) or text  # lien « En savoir plus » : le titre est à côté, dans la carte
         if link in seen or len(text) < 6 or len(text) > 250:
             continue
         if is_navigation(text, link, base):
             continue
-        by_pattern = bool(pattern and pattern.search(link))
         if pattern and company.get("link_selector") and not by_pattern:
             continue
         if company.get("link_selector") or by_pattern or profile.is_internship(text) or profile.is_internship(link):
@@ -283,17 +332,58 @@ def _workday_post(api, headers, settings, body, tries=4):
         time.sleep(wait)
 
 
+def _workday_parts(company):
+    u = urlparse(company["url"])
+    parts = [p for p in u.path.split("/") if p and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]
+    if not parts:
+        raise ValueError("adresse Workday incomplète : il manque le nom du site après le domaine")
+    tenant = company.get("tenant") or u.netloc.split(".")[0]
+    return f"{u.scheme}://{u.netloc}", tenant, parts[0]
+
+
+def _get_retry(url, headers, settings, tries=3, min_delay=2):
+    for attempt in range(1, tries + 1):
+        time.sleep(max(min_delay, settings.get("request_delay_seconds", 2)))
+        resp = requests.get(url, headers=headers, timeout=TIMEOUT)
+        if resp.status_code not in (429, 503) or attempt == tries:
+            resp.raise_for_status()
+            return resp
+        time.sleep(20 * attempt)
+
+
+def details_workday(company, offer, settings):
+    root, tenant, site = _workday_parts(company)
+    prefix = f"{root}/{site}"
+    if not offer["url"].startswith(prefix):
+        return {}
+    api = f"{root}/wday/cxs/{tenant}/{site}{offer['url'][len(prefix):]}"
+    if not allowed_by_robots(api, settings.get("respect_robots_txt", True)):
+        return {}
+    headers = {**HEADERS, "Accept": "application/json"}
+    info = _get_retry(api, headers, settings, min_delay=4).json().get("jobPostingInfo") or {}
+    country = info.get("country")
+    return {"description": clean_text(info.get("jobDescription", ""), 1000),
+            "location": info.get("location") or "",
+            "country": country.get("descriptor", "") if isinstance(country, dict) else ""}
+
+
+def details_page(company, offer, settings):
+    html = fetch(offer["url"], settings, render_js=company.get("render") == "js")
+    soup = BeautifulSoup(html, "html.parser")
+    jobs = _jsonld_jobs(soup, offer["url"])
+    if jobs and jobs[0].get("description"):
+        return {"description": jobs[0]["description"][:1000], "location": jobs[0].get("location", "")}
+    for tag in soup(["script", "style", "nav", "header", "footer", "noscript", "form"]):
+        tag.decompose()
+    main_part = soup.find("main") or soup.find("article") or soup.body or soup
+    return {"description": clean_text(str(main_part), 1000), "location": ""}
+
+
 def scrape_workday(company, profile, settings):
     """Sites Workday (xxx.wdN.myworkdayjobs.com) : on interroge leur moteur de recherche public
     avec des mots-clés de stage, au lieu de lire la page (100 % JavaScript)."""
     u = urlparse(company["url"])
-    host = u.netloc
-    tenant = company.get("tenant") or host.split(".")[0]
-    parts = [p for p in u.path.split("/") if p and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]
-    if not parts:
-        raise ValueError("adresse Workday incomplète : il manque le nom du site après le domaine")
-    site = parts[0]
-    root = f"{u.scheme}://{host}"
+    root, tenant, site = _workday_parts(company)
     api = f"{root}/wday/cxs/{tenant}/{site}/jobs"
     if not allowed_by_robots(api, settings.get("respect_robots_txt", True)):
         raise RuntimeError("accès refusé par le robots.txt du site")
@@ -334,6 +424,61 @@ def scrape_workday(company, profile, settings):
     return results
 
 
+def scrape_capgemini(company, profile, settings):
+    """Moteur de recherche public du site carrières Capgemini (filtre pays et type de contrat)."""
+    api = company.get("url") or "https://cg-job-search-microservices.azurewebsites.net/api/job-search"
+    if not allowed_by_robots(api, settings.get("respect_robots_txt", True)):
+        raise RuntimeError("accès refusé par le robots.txt du site")
+    results, page = [], 1
+    while len(results) < MAX_OFFERS_PER_COMPANY and page <= 5:
+        time.sleep(settings.get("request_delay_seconds", 2))
+        resp = requests.get(api, headers=HEADERS, timeout=TIMEOUT, params={
+            "page": page, "size": 100, "country_code": company.get("country_code", "fr-fr"),
+            "contract_type": company.get("contract_type", "Stage")})
+        resp.raise_for_status()
+        d = resp.json()
+        items = d.get("data") or []
+        for j in items:
+            if j.get("apply_job_url"):
+                results.append({"title": (j.get("title") or "").strip(), "url": j["apply_job_url"],
+                                "location": j.get("location") or "", "description": clean_text(j.get("description_stripped", ""), 1000)})
+        if not items or page * 100 >= (d.get("total") or 0):
+            break
+        page += 1
+    return results
+
+
+def scrape_eightfold(company, profile, settings):
+    """Sites carrières Eightfold (ex. Forvia : jobs.faurecia.com) : API publique /api/apply/v2/jobs."""
+    u = urlparse(company["url"])
+    api = f"{u.scheme}://{u.netloc}/api/apply/v2/jobs"
+    if not allowed_by_robots(api, settings.get("respect_robots_txt", True)):
+        raise RuntimeError("accès refusé par le robots.txt du site")
+    domain = company.get("domain") or u.netloc.split(".", 1)[-1]
+    results, seen = [], set()
+    for term in company.get("search_terms") or ["stage"]:
+        start = 0
+        while start < MAX_OFFERS_PER_COMPANY:
+            time.sleep(settings.get("request_delay_seconds", 2))
+            params = {"domain": domain, "query": term, "start": start, "num": 10}
+            if company.get("location", "France"):
+                params["location"] = company.get("location", "France")
+            resp = requests.get(api, headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT, params=params)
+            resp.raise_for_status()
+            d = resp.json()
+            pos = d.get("positions") or []
+            for j in pos:
+                link = j.get("canonicalPositionUrl") or ""
+                if link and link not in seen:
+                    seen.add(link)
+                    results.append({"title": (j.get("name") or "").strip(), "url": link,
+                                    "location": j.get("location") or "", "description": ""})
+            start += len(pos)
+            if not pos or start >= (d.get("count") or 0):
+                break
+    return results
+
+
 ADZUNA_API = os.environ.get("ADZUNA_API", "https://api.adzuna.com/v1/api")
 
 
@@ -342,7 +487,7 @@ def scrape_adzuna(company, profile, settings):
     Les clés sont lues dans les secrets GitHub ADZUNA_APP_ID et ADZUNA_APP_KEY."""
     app_id, app_key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
     if not app_id or not app_key:
-        raise RuntimeError("clés Adzuna manquantes (secrets ADZUNA_APP_ID et ADZUNA_APP_KEY)")
+        raise SourceSkipped("non configuré : ajoutez les clés Adzuna dans les secrets GitHub (ADZUNA_APP_ID et ADZUNA_APP_KEY)")
     pages = int(company.get("pages", 1))
     results, seen, errors, ok = [], set(), [], 0
     for country, queries in (company.get("searches") or {}).items():
@@ -385,7 +530,8 @@ def scrape_adzuna(company, profile, settings):
 
 
 SOURCES = {"generic": scrape_generic, "greenhouse": scrape_greenhouse, "lever": scrape_lever,
-           "workday": scrape_workday, "adzuna": scrape_adzuna}
+           "workday": scrape_workday, "adzuna": scrape_adzuna,
+           "capgemini": scrape_capgemini, "eightfold": scrape_eightfold}
 
 
 def filter_and_score(raw, profile, trust_internship=False):
@@ -400,6 +546,93 @@ def filter_and_score(raw, profile, trust_internship=False):
         r["score"] = profile.score(r["title"], r.get("description", ""))
         out.append(r)
     return out
+
+
+COUNTRIES = [  # (pays affiché, mots ou villes qui le signalent) : comparaison sans accents ni majuscules
+    ("France", "france paris lyon marseille toulouse nantes bordeaux lille strasbourg grenoble rennes clermont massy velizy "
+               "guyancourt creteil bobigny cergy saclay versailles poissy sochaux montbeliard belchamp magny-cours nevers "
+               "le mans rouen colombes gennevilliers meaulte blagnac colomiers marignane merignac istres bourges ile-de-france "
+               "saint-nazaire vernon chatellerault villaroche montlucon cernay compiegne roissy elancourt trappes vierzon"),
+    ("Allemagne", "germany deutschland allemagne munich munchen stuttgart berlin hamburg wolfsburg ingolstadt frankfurt "
+                  "cologne koln aachen hannover weissach bietigheim friedrichshafen nurnberg nuremberg dusseldorf bremen"),
+    ("Royaume-Uni", "united kingdom uk gb royaume-uni england scotland wales london banbury northampton coventry oxford "
+                    "silverstone milton keynes leamington brackley woking cambridge derby bristol"),
+    ("Italie", "italy italia italie maranello modena bologna torino turin milano milan parma varano borgo panigale"),
+    ("Espagne", "spain espana espagne madrid barcelona valladolid valencia sevilla tarragona zaragoza martorell"),
+    ("Autriche", "austria osterreich autriche graz steyr wien vienna kapfenberg mattighofen linz"),
+    ("Suisse", "switzerland suisse schweiz zurich geneve geneva lausanne bern"),
+    ("Belgique", "belgium belgique belgie bruxelles brussels liege antwerpen gent"),
+    ("Pays-Bas", "netherlands nederland pays-bas eindhoven amsterdam delft rotterdam helmond"),
+    ("Tchéquie", "czech cesko tchequie mlada boleslav praha prague brno"),
+    ("Slovaquie", "slovakia slovensko slovaquie bratislava trnava"),
+    ("Pologne", "poland polska pologne wroclaw krakow warsaw warszawa lodz katowice"),
+    ("Hongrie", "hungary magyarorszag hongrie budapest gyor"),
+    ("Roumanie", "romania roumanie iasi timisoara bucharest bucuresti cluj craiova"),
+    ("Portugal", "portugal lisboa lisbon porto braga"),
+    ("Suède", "sweden sverige suede gothenburg goteborg stockholm"),
+    ("États-Unis", "united states usa etats-unis michigan ohio indiana california texas north carolina detroit"),
+    ("Canada", "canada ontario quebec montreal toronto"),
+    ("Mexique", "mexico mexique queretaro rio bravo san luis potosi monterrey juarez chihuahua puebla toluca celaya guanajuato"),
+    ("Brésil", "brazil brasil bresil sao paulo"),
+    ("Inde", "india inde chennai pune bangalore bengaluru mumbai delhi hyderabad"),
+    ("Chine", "china chine shanghai wuhan beijing shenzhen guangzhou nanjing changshu tianjin"),
+    ("Japon", "japan japon tokyo osaka"),
+    ("Corée du Sud", "korea coree seoul"),
+    ("Maroc", "morocco maroc tanger tangier casablanca rabat kenitra"),
+    ("Tunisie", "tunisia tunisie tunis"),
+    ("Turquie", "turkey turkiye turquie bursa istanbul"),
+]
+US_STATES = set("AL AK AZ AR CA CO CT DE FL GA IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK "
+                "OR PA RI SC SD TN TX UT VA VT WA WI WV WY".split())
+_COUNTRY_RE = [(name, re.compile(r"(?<![a-z])(" + "|".join(re.escape(w) for w in sorted(
+    (x.replace("_", " ") for x in words.replace("milton keynes", "milton_keynes").replace("mlada boleslav", "mlada_boleslav")
+     .replace("borgo panigale", "borgo_panigale").replace("san luis potosi", "san_luis_potosi").replace("rio bravo", "rio_bravo")
+     .replace("sao paulo", "sao_paulo").replace("united kingdom", "united_kingdom").replace("united states", "united_states")
+     .replace("north carolina", "north_carolina").replace("le mans", "le_mans").split()), key=len, reverse=True)) + r")(?![a-z])"))
+    for name, words in COUNTRIES]
+
+
+def guess_country(location):
+    if not location:
+        return ""
+    if re.search(r"\((0[1-9]|[1-8]\d|9[0-5]|2[ab])\)", location.lower()):  # "Doubs (25)"
+        return "France"
+    m = re.search(r",\s*([A-Z]{2})\b", location)
+    if m and m.group(1) in US_STATES:
+        return "États-Unis"
+    t = norm(location)
+    for name, rx in _COUNTRY_RE:
+        if rx.search(t):
+            return name
+    return ""
+
+
+def enrich(offers, companies, settings, limit):
+    """Ouvre les nouvelles offres pour récupérer leur description (et leur lieu s'il manque)."""
+    by_name = {c["name"]: c for c in companies}
+    todo = [o for o in offers.values()
+            if o["active"] and not o.get("details") and o.get("details_tries", 0) < 2
+            and o.get("source", o["company"]) in by_name
+            and by_name[o.get("source", o["company"])].get("type", "generic") in ("generic", "workday")]
+    todo.sort(key=lambda o: o.get("first_seen", ""), reverse=True)
+    done = 0
+    for o in todo[:limit]:
+        c = by_name[o.get("source", o["company"])]
+        o["details_tries"] = o.get("details_tries", 0) + 1
+        try:
+            info = details_workday(c, o, settings) if c.get("type") == "workday" else details_page(c, o, settings)
+        except Exception as e:
+            print(f"    détails non lus ({o['company']}) : {str(e)[:80]}", file=sys.stderr)
+            continue
+        if info.get("description"):
+            o["description"], o["details"] = info["description"], True
+            done += 1
+        if info.get("location") and (not o.get("location") or re.match(r"^\d+\s+\w+$", o["location"])):  # "2 Locations"
+            o["location"] = info["location"]
+        if info.get("country"):
+            o["country_hint"] = info["country"]
+    if todo:
+        print(f"Détails lus pour {done} offre(s) ({max(0, len(todo) - limit)} en attente pour les prochains passages)")
 
 
 def site_url():
@@ -446,6 +679,10 @@ def notify(fresh):
     print(f"{len(msgs)} alerte(s) envoyée(s) pour {len(fresh)} nouvelle(s) offre(s)")
 
 
+class SourceSkipped(Exception):
+    """Source volontairement ignorée (pas configurée) : ce n'est pas une erreur."""
+
+
 def offer_id(company, url):
     return hashlib.sha1(f"{company}|{url}".encode()).hexdigest()[:16]
 
@@ -486,8 +723,11 @@ def main(config_path="config.yaml", companies_path="companies.yaml"):
                 offers[oid] = {
                     "id": oid, "source": name, "company": o.get("employer") or name,
                     "title": o["title"], "url": o["url"],
-                    "location": o.get("location", ""),
-                    "description": o.get("description", "")[:600],
+                    "location": o.get("location") or old.get("location", ""),
+                    "description": (o.get("description") or old.get("description", ""))[:1000],
+                    "details": old.get("details", False) if not o.get("description") else True,
+                    "details_tries": old.get("details_tries", 0),
+                    "country_hint": old.get("country_hint", ""),
                     "score": o["score"],
                     "first_seen": old.get("first_seen", ts), "last_seen": ts, "active": True,
                 }
@@ -500,11 +740,37 @@ def main(config_path="config.yaml", companies_path="companies.yaml"):
                     o["active"] = False
             runs.append({"company": name, "ok": True, "message": f"{len(raw)} annonces lues", "found": len(found), "last_run": ts})
             print(f"OK  {name}: {len(found)} offres de stage sur {len(raw)} annonces")
+        except SourceSkipped as e:
+            runs.append({"company": name, "ok": True, "skipped": True, "message": str(e), "found": 0, "last_run": ts})
+            print(f"--  {name}: {e}")
         except Exception as e:  # une entreprise en échec ne bloque pas les autres (ses anciennes offres sont conservées)
             runs.append({"company": name, "ok": False, "message": str(e)[:300], "found": 0, "last_run": ts})
             print(f"ERR {name}: {e}", file=sys.stderr)
 
+    # offres d'une source retirée ou renommée dans companies.yaml : plus mises à jour, donc marquées retirées
+    names = {c["name"] for c in companies}
+    for o in offers.values():
+        if o.get("source", o["company"]) not in names:
+            o["active"] = False
+    # faux résultats (menus de langue, "Tell me more"...) enregistrés par d'anciennes versions : on les retire
+    offers = {k: o for k, o in offers.items() if not is_navigation(o["title"], o["url"], "")}
+    by_url, dups = {}, []
+    for k, o in sorted(offers.items(), key=lambda kv: (kv[1].get("first_seen", ""), kv[1].get("source", ""))):
+        if o["active"] and o["url"] in by_url:
+            dups.append(k)
+        elif o["active"]:
+            by_url[o["url"]] = k
+    for k in dups:
+        del offers[k]
+    # description et lieu des nouvelles offres (quelques dizaines par passage, pour rester rapide et poli)
+    enrich(offers, companies, settings, int(settings.get("details_per_run", 40)))
     close_browser()
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=90)).isoformat(timespec="seconds")
+    for k in [k for k, o in offers.items() if not o["active"] and o.get("last_seen", "") < cutoff]:
+        del offers[k]  # offres retirées depuis plus de 90 jours : on allège le fichier
+    for o in offers.values():  # score et pays recalculés pour toutes les offres avec le profil actuel
+        o["score"] = profile.score(o["title"], o.get("description", ""))
+        o["country"] = guess_country(o.get("location", "")) or guess_country(o.get("country_hint", ""))
     if previous:  # pas d'alerte au tout premier passage (toutes les offres seraient "nouvelles")
         min_score = settings.get("notify_min_score", 3)
         fresh = [o for oid, o in offers.items()
