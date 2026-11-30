@@ -34,6 +34,12 @@
   a.apply { display:block; text-align:center; text-decoration:none; background:var(--accent); color:#fff; padding:11px; border-radius:10px; font-weight:600; }
   button.letter { padding:11px; border-radius:10px; border:1px solid var(--accent); background:transparent; color:var(--accent); font-weight:600; }
   .toast { position:fixed; left:16px; right:16px; bottom:16px; max-width:560px; margin:0 auto; background:var(--text); color:var(--bg); padding:12px 14px; border-radius:10px; font-size:14px; z-index:10; }
+  button.mail { padding:11px; border-radius:10px; border:1px solid var(--line); background:var(--card); font-weight:600; }
+  .contact { border-top:1px solid var(--line); padding:10px 0; }
+  .contact .row { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .contact .row button { margin:0; }
+  .tools input[type=text], .tools input[type=email] { width:100%; padding:10px; border:1px solid var(--line); border-radius:10px; background:var(--card); margin-bottom:6px; }
+  .two { display:grid; grid-template-columns:1fr; gap:6px; }
   details { margin-top:10px; } summary { cursor:pointer; color:var(--muted); font-size:14px; }
   textarea { min-height:80px; margin-top:8px; }
   .empty { text-align:center; color:var(--muted); padding:32px 12px; background:var(--card); border:1px dashed var(--line); border-radius:12px; }
@@ -73,6 +79,30 @@
       <div class="meta" id="cvMsg"></div>
       <p class="meta">Texte utilisé (modifiable : ajoutez par exemple vos dates de stage souhaitées) :</p>
       <textarea id="profile" style="min-height:180px" placeholder="Le texte de votre CV apparaîtra ici après l'import. Vous pouvez aussi l'écrire ou le compléter à la main."></textarea>
+    </details>
+    <details id="spontBox">
+      <summary>Candidatures par email (spontanées)</summary>
+      <p class="meta">Pour les entreprises qui recrutent par email. « Ouvrir l'email » ouvre votre messagerie avec le destinataire, l'objet et votre message déjà remplis : joignez votre CV et envoyez. « Rédiger avec Claude » écrit un message adapté à l'entreprise, à coller à la place du modèle.</p>
+      <div id="contacts"></div>
+      <p class="meta"><b>Ajouter une entreprise</b></p>
+      <input type="text" id="cName" placeholder="Nom de l'entreprise">
+      <input type="email" id="cMail" placeholder="Email de recrutement">
+      <select id="cLang"><option value="fr">Message en français</option><option value="en">Message en anglais</option></select>
+      <button id="cAdd" style="margin-top:6px">Ajouter</button>
+      <p class="meta"><b>Mes modèles d'email</b> ({entreprise} et {poste} sont remplacés automatiquement ; complétez les [crochets] une fois pour toutes) :</p>
+      <div class="two">
+        <input type="text" id="tplSubjFr" placeholder="Objet (français)">
+        <textarea id="tplBodyFr" style="min-height:200px"></textarea>
+        <input type="text" id="tplSubjEn" placeholder="Subject (English)">
+        <textarea id="tplBodyEn" style="min-height:200px"></textarea>
+      </div>
+      <button id="tplReset">Remettre les modèles par défaut</button>
+    </details>
+    <details id="claudeBox">
+      <summary>Postuler avec Claude sur l'ordinateur</summary>
+      <p class="meta">Passez en « Intéressée » les offres où vous voulez postuler, puis touchez le bouton. La liste (avec votre CV) est copiée : collez-la dans une conversation de l'application Claude sur votre ordinateur. Claude ouvre chaque formulaire dans votre navigateur, le remplit avec votre CV et une lettre adaptée, et s'arrête avant l'envoi pour que vous vérifiiez.</p>
+      <button id="batchBtn">Copier ma liste pour Claude</button>
+      <div class="meta" id="batchMsg"></div>
     </details>
     <details id="xlBox">
       <summary>Mon Excel de candidatures</summary>
@@ -154,11 +184,12 @@ function render() {
       <div class="actions">
         <a class="apply" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Voir l'offre et postuler ↗</a>
         <button class="letter" type="button">Lettre de motivation ✍</button>
+        ${emailIn(tr.notes) ? `<button class="mail offer-mail" type="button">Email à ${esc(emailIn(tr.notes))} ✉</button>` : ""}
         <select class="st">${Object.entries(STATUS).map(([k, v]) => `<option value="${k}" ${k === tr.status ? "selected" : ""}>${v}</option>`).join("")}</select>
       </div>
       <details><summary>Notes${o.description ? " et description" : ""}</summary>
         ${o.description ? `<p class="meta">${esc(o.description.slice(0, 500))}${o.description.length > 500 ? "…" : ""}</p>` : ""}
-        <textarea class="notes" placeholder="Vos notes (contact, date de relance…)">${esc(tr.notes)}</textarea>
+        <textarea class="notes" placeholder="Vos notes (contact, date de relance…). Notez l'email d'un recruteur ici pour faire apparaître le bouton « Email ».">${esc(tr.notes)}</textarea>
       </details></div>`;
   }).join("");
 }
@@ -178,6 +209,11 @@ $("list").addEventListener("input", e => {
   const id = e.target.closest(".offer").dataset.id;
   track[id] = { ...t(id), notes: e.target.value };
   save();
+});
+$("list").addEventListener("focusout", e => {
+  if (!e.target.classList.contains("notes")) return;
+  const card = e.target.closest(".offer");
+  if (!!emailIn(e.target.value) !== !!card.querySelector(".offer-mail")) render();
 });
 ["q", "company", "status", "relevant", "activeOnly"].forEach(id => $(id).addEventListener("input", render));
 
@@ -274,13 +310,147 @@ $("list").addEventListener("click", e => {
   if (!e.target.classList.contains("letter")) return;
   const o = data.offers.find(x => x.id === e.target.closest(".offer").dataset.id);
   if (!o) return;
-  const text = letterPrompt(o);
-  const q = encodeURIComponent(text);
-  // ouverture immédiate (sinon le navigateur bloque la fenêtre), puis copie en secours
-  window.open(q.length < 8000 ? "https://claude.ai/new?q=" + q : "https://claude.ai/new", "_blank", "noopener");
-  const hasProfile = $("profile").value.trim().length > 0;
-  const done = ok => toast((ok ? "Demande copiée. " : "") + (q.length < 8000 ? "Claude s'ouvre avec la demande déjà remplie" : "Claude s'ouvre : collez la demande dans la conversation") + (ok ? " (sinon, collez-la)." : ".") + (hasProfile ? "" : " Pensez à importer votre CV en bas du site (« Mon CV »)."));
+  askClaude(letterPrompt(o), $("profile").value.trim() ? "" : " Pensez à importer votre CV en bas du site (« Mon CV »).");
+});
+
+// ---- Demande à Claude : ouvre Claude avec le texte (ou le copie si trop long)
+function askClaude(text, extra) {
+  const q = encodeURIComponent(text), fits = q.length < 8000;
+  window.open(fits ? "https://claude.ai/new?q=" + q : "https://claude.ai/new", "_blank", "noopener");
+  const done = ok => toast((ok ? "Demande copiée. " : "") + (fits ? "Claude s'ouvre avec la demande déjà remplie" + (ok ? " (sinon, collez-la)." : ".") : "Claude s'ouvre : collez la demande dans la conversation.") + (extra || ""));
   try { navigator.clipboard.writeText(text).then(() => done(true), () => done(false)); } catch (err) { done(false); }
+}
+
+// ---- Emails de candidature
+const EMAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
+function emailIn(txt) { const m = (txt || "").match(EMAIL_RE); return m ? m[0] : ""; }
+const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const load_ = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+
+const DEFAULT_TPL = {
+  subjFr: "Candidature spontanée – Stage ingénieur mécatronique / mécanique",
+  bodyFr: "Madame, Monsieur,\n\nÉtudiant en [année et formation] à [école], je recherche un stage de [durée] à partir de [mois année] en ingénierie mécatronique / mécanique.\n\nL'activité de {entreprise} correspond précisément au domaine dans lequel je souhaite me spécialiser, et je serais très motivé à l'idée de rejoindre vos équipes techniques. [Une phrase sur un projet ou une compétence en lien avec l'entreprise.]\n\nVous trouverez mon CV en pièce jointe. Je serais heureux d'échanger avec vous sur les missions que vous pourriez me confier.\n\nJe vous remercie pour votre attention.\n\nCordialement,\n[Prénom Nom]\n[Téléphone]",
+  subjEn: "Internship application – Mechatronics / Mechanical engineering",
+  bodyEn: "Dear Sir or Madam,\n\nI am a [year] engineering student in [programme] at [school], France, and I am looking for a [duration] internship starting in [month year] in mechatronics / mechanical engineering.\n\n{entreprise}'s work is exactly the field I want to specialise in, and I would be very motivated to join your engineering team. [One sentence about a project or skill relevant to the company.]\n\nPlease find my CV attached. I would be glad to discuss any internship opportunities you may have.\n\nThank you for your time and consideration.\n\nKind regards,\n[First name Last name]\n[Phone]",
+};
+const DEFAULT_CONTACTS = [
+  { name: "Ligier Automotive", email: "recrutement@ligierautomotive.com", lang: "fr" },
+  { name: "Sodikart", email: "recrutement@sodikart.com", lang: "fr" },
+  { name: "Rodin Motorsport", email: "careers@rodinmotorsport.com", lang: "en" },
+  { name: "Virtuosi Racing", email: "careers@virtuosiracing.com", lang: "en" },
+  { name: "Garage 59", email: "info@garage59.co.uk", lang: "en" },
+  { name: "Joe Gibbs Racing", email: "careers@joegibbsracing.com", lang: "en" },
+];
+const TKEY = "stagefinder-email-tpl-v1", CKEY = "stagefinder-contacts-v1";
+let tpl = { ...DEFAULT_TPL, ...load_(TKEY, {}) };
+let contacts = load_(CKEY, DEFAULT_CONTACTS);
+const tplFields = { tplSubjFr: "subjFr", tplBodyFr: "bodyFr", tplSubjEn: "subjEn", tplBodyEn: "bodyEn" };
+const showTpl = () => { for (const [id, k] of Object.entries(tplFields)) $(id).value = tpl[k]; };
+showTpl();
+for (const [id, k] of Object.entries(tplFields)) $(id).addEventListener("input", () => { tpl[k] = $(id).value; store(TKEY, tpl); });
+$("tplReset").addEventListener("click", () => { tpl = { ...DEFAULT_TPL }; store(TKEY, tpl); showTpl(); });
+
+function fill(txt, company, poste, en) {
+  return txt.replace(/\{entreprise\}/g, company).replace(/\{poste\}/g, poste || (en ? "internship" : "stage"));
+}
+function mailUrl(to, company, lang, poste) {
+  const en = lang === "en";
+  const subj = poste ? (en ? "Application – " : "Candidature – ") + poste : fill(en ? tpl.subjEn : tpl.subjFr, company, "", en);
+  const body = fill(en ? tpl.bodyEn : tpl.bodyFr, company, poste, en);
+  return "mailto:" + encodeURIComponent(to).replace(/%40/g, "@") + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body);
+}
+function openMail(to, company, lang, poste) {
+  const url = mailUrl(to, company, lang, poste);
+  if (/\[[^\]]+\]/.test(decodeURIComponent(url))) toast("Pensez à compléter les [crochets] de votre modèle d'email (section « Candidatures par email »).");
+  location.href = url;
+}
+function mailPrompt(company, to, lang, poste) {
+  const lines = [
+    poste ? "Rédige l'email de candidature que j'envoie pour cette offre de stage." : "Rédige l'email de candidature spontanée que j'envoie pour un stage.",
+    "",
+    "DESTINATAIRE",
+    "Entreprise : " + company,
+    "Email : " + to,
+  ];
+  if (poste) lines.push("Offre : " + poste);
+  lines.push("", "MON CV", $("profile").value.trim() || "(non renseigné : demande-moi mon école, mes dates de stage, mes projets et mes compétences avant d'écrire)",
+    "", "CONSIGNES",
+    "- Écris en " + (lang === "en" ? "anglais" : "français") + ".",
+    "- Renseigne-toi sur ce que fait l'entreprise (cherche sur le web si tu peux) et cite un élément précis.",
+    "- Email court (150 à 220 mots), avec un objet, qui donne envie d'ouvrir mon CV joint.",
+    "- Relie 1 ou 2 éléments précis de mon CV à l'activité de l'entreprise.",
+    "- N'invente rien qui ne soit pas dans mon CV. S'il manque une information importante, pose-moi la question.",
+    "- Donne l'objet puis le texte, prêts à copier.");
+  return lines.join("\n");
+}
+function renderContacts() {
+  const sent = load_("stagefinder-spont-sent-v1", {});
+  $("contacts").innerHTML = contacts.length ? contacts.map((c, i) => `<div class="contact" data-i="${i}">
+      <b>${esc(c.name)}</b> <span class="meta">${esc(c.email)} · ${c.lang === "en" ? "anglais" : "français"}${sent[c.email] ? " · envoyée le " + new Date(sent[c.email]).toLocaleDateString("fr-FR") : ""}</span>
+      <div class="row">
+        <button class="c-mail">Ouvrir l'email ✉</button>
+        <button class="c-claude">Rédiger avec Claude ✍</button>
+        <button class="c-sent">${sent[c.email] ? "Annuler « envoyée »" : "Marquer envoyée"}</button>
+        <button class="c-del" aria-label="Retirer">✕</button>
+      </div></div>`).join("")
+    : '<p class="meta">Aucune entreprise : ajoutez-en ci-dessous.</p>';
+}
+renderContacts();
+$("contacts").addEventListener("click", e => {
+  const box = e.target.closest(".contact"); if (!box || e.target.tagName !== "BUTTON") return;
+  const i = +box.dataset.i, c = contacts[i];
+  if (e.target.classList.contains("c-mail")) openMail(c.email, c.name, c.lang);
+  else if (e.target.classList.contains("c-claude")) askClaude(mailPrompt(c.name, c.email, c.lang), $("profile").value.trim() ? "" : " Pensez à importer votre CV (« Mon CV »).");
+  else if (e.target.classList.contains("c-sent")) {
+    const sent = load_("stagefinder-spont-sent-v1", {});
+    if (sent[c.email]) delete sent[c.email]; else sent[c.email] = new Date().toISOString();
+    store("stagefinder-spont-sent-v1", sent); renderContacts();
+  } else if (e.target.classList.contains("c-del")) {
+    if (!confirm("Retirer " + c.name + " de la liste ?")) return;
+    contacts.splice(i, 1); store(CKEY, contacts); renderContacts();
+  }
+});
+$("cAdd").addEventListener("click", () => {
+  const name = $("cName").value.trim(), email = $("cMail").value.trim();
+  if (!name || !EMAIL_RE.test(email)) return toast("Indiquez le nom de l'entreprise et un email valide.");
+  contacts.push({ name, email, lang: $("cLang").value }); store(CKEY, contacts); renderContacts();
+  $("cName").value = ""; $("cMail").value = "";
+});
+$("list").addEventListener("click", e => {
+  if (!e.target.classList.contains("offer-mail")) return;
+  const o = data.offers.find(x => x.id === e.target.closest(".offer").dataset.id);
+  if (!o) return;
+  const lang = /\b(internship|intern|engineer|placement)\b/i.test(o.title) && !/\bstage\b/i.test(o.title) ? "en" : "fr";
+  openMail(emailIn(t(o.id).notes), o.company, lang, o.title);
+});
+
+// ---- Postuler avec Claude : liste des offres « Intéressée » + CV, à coller dans Claude sur l'ordinateur
+$("batchBtn").addEventListener("click", async () => {
+  const picked = data.offers.filter(o => o.active && t(o.id).status === "interessee");
+  if (!picked.length) return $("batchMsg").textContent = "Aucune offre en « Intéressée » pour l'instant : changez le statut des offres qui vous plaisent, puis réessayez.";
+  const text = [
+    "Aide-moi à postuler à ces " + picked.length + " offres de stage, en remplissant les formulaires de candidature dans mon navigateur.",
+    "",
+    "OFFRES",
+    ...picked.map((o, i) => `${i + 1}. ${o.title} (${o.company}${o.location ? ", " + o.location : ""})\n   ${o.url}`),
+    "",
+    "MON CV (texte)",
+    $("profile").value.trim() || "(non renseigné : demande-moi mes informations)",
+    "",
+    "COMMENT FAIRE",
+    "- Une offre à la fois. Ouvre l'annonce, lis-la, puis rédige une lettre de motivation adaptée (une page, langue de l'annonce, rien d'inventé) et montre-la-moi.",
+    "- Remplis le formulaire avec les informations de mon CV. Demande-moi où se trouve mon CV en PDF sur l'ordinateur pour le joindre.",
+    "- Si le site demande de créer un compte ou de me connecter, arrête-toi et laisse-moi le faire.",
+    "- Si une question n'a pas de réponse dans mon CV (dates exactes, permis, mobilité, salaire, convention…), demande-moi au lieu de deviner.",
+    "- Ne clique JAMAIS sur le bouton d'envoi final : arrête-toi juste avant, résume ce que tu as rempli et attends que je vérifie et que je te dise d'envoyer.",
+    "- À la fin, donne-moi la liste des offres envoyées pour que je mette à jour mon suivi.",
+  ].join("\n");
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (err) {}
+  $("batchMsg").textContent = ok
+    ? picked.length + " offre(s) copiée(s). Sur votre ordinateur, ouvrez l'application Claude, démarrez une conversation et collez la liste."
+    : "Copie impossible sur ce navigateur.";
+  if (!$("profile").value.trim()) $("batchMsg").textContent += " Conseil : importez d'abord votre CV (« Mon CV »).";
 });
 
 // ---- Excel de candidatures : complète le fichier de l'utilisateur, sur son appareil
@@ -327,7 +497,7 @@ $("xlMake").addEventListener("click", async () => {
     ws.getRow(1).eachCell((c, n) => {
       const k = key(c.value);
       if (k.startsWith("entreprise")) col.company = n; else if (k.startsWith("intitule")) col.title = n;
-      else if (k === "lien") col.link = n; else if (k === "lieu") col.place = n;
+      else if (k === "lien") col.link = n; else if (k === "lieu") col.place = n; else if (k.startsWith("contact")) col.contact = n;
       else if (k.includes("envoi")) col.sent = n; else if (k.startsWith("commentaire")) col.notes = n;
     });
     if (!col.company || !col.title) return xlMsg("Je ne trouve pas les colonnes « entreprise » et « intitulé de l'offre » en première ligne du dernier onglet.");
@@ -343,17 +513,22 @@ $("xlMake").addEventListener("click", async () => {
       if (href && /^https?:/.test(href)) seen.add(href.split("#")[0]);
       if (a && b) seen.add(a + "|" + b);
     });
-    const applied = data.offers.filter(o => track[o.id] && track[o.id].applied_at)
-      .sort((x, y) => track[x.id].applied_at.localeCompare(track[y.id].applied_at));
+    const sentSpont = load_("stagefinder-spont-sent-v1", {});
+    const spont = contacts.filter(c => sentSpont[c.email]).map(c => ({ id: "spont:" + c.email, company: c.name, title: "Spontanée", url: "mailto:" + c.email, location: "" }));
+    const trk = { ...track };
+    spont.forEach(s => { trk[s.id] = { applied_at: sentSpont[s.url.slice(7)], notes: "", status: "candidature_envoyee" }; });
+    const applied = data.offers.concat(spont).filter(o => trk[o.id] && trk[o.id].applied_at)
+      .sort((x, y) => trk[x.id].applied_at.localeCompare(trk[y.id].applied_at));
     let added = 0;
     for (const o of applied) {
       const k2 = key(o.company) + "|" + key(o.title);
       if (seen.has(o.url.split("#")[0]) || seen.has(k2)) continue;
-      const tr = track[o.id], d = new Date(tr.applied_at), row = ws.getRow(++last);
+      const tr = trk[o.id], d = new Date(tr.applied_at), row = ws.getRow(++last);
       row.getCell(col.company).value = o.company;
       row.getCell(col.title).value = o.title;
-      if (col.link) { const c = row.getCell(col.link); c.value = { text: "Voir l'offre", hyperlink: o.url }; c.font = { color: { argb: "FF0563C1" }, underline: true }; }
+      if (col.link) { const c = row.getCell(col.link); c.value = { text: o.url.startsWith("mailto:") ? o.url.slice(7) : "Voir l'offre", hyperlink: o.url }; c.font = { color: { argb: "FF0563C1" }, underline: true }; }
       if (col.place && o.location) row.getCell(col.place).value = o.location;
+      if (col.contact && o.url.startsWith("mailto:")) row.getCell(col.contact).value = o.url.slice(7);
       if (col.sent) { const c = row.getCell(col.sent); c.value = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); c.numFmt = "mm-dd-yy"; }
       const note = [tr.status === "entretien" ? "Entretien" : tr.status === "refusee" ? "Refusée" : "", tr.notes || ""].filter(Boolean).join(" - ");
       if (col.notes && note) row.getCell(col.notes).value = note;
