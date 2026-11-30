@@ -5,6 +5,8 @@ on:
     - cron: "0 */6 * * *"      # toutes les 6 heures
   workflow_dispatch:            # bouton "Run workflow" manuel
   push:
+    branches-ignore:
+      - suivi       # la branche de synchronisation du site ne lance pas le robot
     paths:
       - companies.yaml
       - config.yaml
@@ -30,7 +32,7 @@ jobs:
           python-version: "3.12"
 
       - name: Installer les dépendances
-        run: pip install requests beautifulsoup4 pyyaml playwright
+        run: pip install requests beautifulsoup4 pyyaml playwright protego
 
       - name: Installer le navigateur (sites JavaScript)
         run: playwright install --with-deps chromium
