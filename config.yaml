@@ -52,6 +52,109 @@ field_keywords:
   - test engineer
   - prototypage
 
+# Mots-clés proches de votre domaine : +2 points s'ils sont dans le titre
+related_keywords:
+  - conception
+  - design
+  - développement produit
+  - product development
+  - essais
+  - essai
+  - banc
+  - test
+  - testing
+  - validation
+  - composite
+  - matériaux
+  - materials
+  - structure
+  - thermique
+  - thermal
+  - calcul
+  - cfd
+  - fea
+  - éléments finis
+  - aérodynamique
+  - aerodynamic
+  - châssis
+  - chassis
+  - suspension
+  - freinage
+  - brake
+  - transmission
+  - powertrain
+  - motopropulseur
+  - moteur
+  - engine
+  - outillage
+  - tooling
+  - industrialisation
+  - fabrication additive
+  - additive manufacturing
+  - prototype
+  - électronique
+  - electronics
+  - électrotechnique
+  - actionneur
+  - actuator
+  - motorsport
+  - sport automobile
+  - aéronautique
+  - aerospace
+  - hydraulique
+  - contrôle non destructif
+  - métrologie
+  - vibration
+  - modélisation
+  - multi-physique
+  - mesures
+  - mechatronik
+  - maschinenbau
+  - konstruktion
+  - entwicklung
+  - versuch
+  - ingeniería mecánica
+  - mecánica
+  - meccanica
+  - progettazione
+
+# Mots qui signalent un autre métier : -4 points s'ils sont dans le titre (l'offre passe alors en « non pertinente »)
+penalty_keywords:
+  - achats
+  - achat
+  - acheteur
+  - purchasing
+  - procurement
+  - buyer
+  - supply chain
+  - logistique
+  - logistics
+  - qualité fournisseur
+  - supplier quality
+  - garantie
+  - warranty
+  - commercial
+  - sales
+  - vente
+  - marketing
+  - communication
+  - finance
+  - financial
+  - contrôle de gestion
+  - controlling
+  - audit
+  - ressources humaines
+  - human resources
+  - rh
+  - hr
+  - recrutement
+  - juridique
+  - legal
+  - paie
+  - payroll
+  - service client
+  - customer service
+
 # Les offres contenant un de ces termes sont écartées
 exclude_terms:
   - "développeur web"
@@ -66,6 +169,10 @@ request_delay_seconds: 2
 
 # Respecter le fichier robots.txt des sites (fortement recommandé)
 respect_robots_txt: true
+
+# Nombre de nouvelles offres ouvertes à chaque passage pour lire leur description et leur lieu
+# (plus il est grand, plus le robot est long ; les autres sont lues aux passages suivants)
+details_per_run: 40
 
 # Alertes sur le téléphone (application ntfy) : score minimum d'une nouvelle offre pour déclencher une alerte.
 # 3 = au moins un mot-clé de votre domaine dans le titre. Mettez 6 pour n'être alerté que des plus pertinentes.
