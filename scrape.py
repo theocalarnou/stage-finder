@@ -267,6 +267,22 @@ def scrape_generic(company, profile, settings):
     return results
 
 
+def _workday_post(api, headers, settings, body, tries=4):
+    """Workday limite le nombre de requêtes (erreur 429) : on ralentit et on réessaie."""
+    for attempt in range(1, tries + 1):
+        time.sleep(max(4, settings.get("request_delay_seconds", 2)))
+        resp = requests.post(api, headers=headers, timeout=TIMEOUT, json=body)
+        if resp.status_code not in (429, 503) or attempt == tries:
+            resp.raise_for_status()
+            return resp
+        try:
+            wait = min(90, int(resp.headers.get("Retry-After", "")))
+        except ValueError:
+            wait = 20 * attempt
+        print(f"    Workday : trop de requêtes, nouvel essai dans {wait} s", file=sys.stderr)
+        time.sleep(wait)
+
+
 def scrape_workday(company, profile, settings):
     """Sites Workday (xxx.wdN.myworkdayjobs.com) : on interroge leur moteur de recherche public
     avec des mots-clés de stage, au lieu de lire la page (100 % JavaScript)."""
@@ -290,10 +306,8 @@ def scrape_workday(company, profile, settings):
     for term in terms:
         offset = 0
         while offset < MAX_OFFERS_PER_COMPANY:
-            time.sleep(settings.get("request_delay_seconds", 2))
-            resp = requests.post(api, headers=headers, timeout=TIMEOUT,
-                                 json={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": term})
-            resp.raise_for_status()
+            resp = _workday_post(api, headers, settings,
+                                 {"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": term})
             data = resp.json()
             posts = data.get("jobPostings") or []
             for p in posts:
@@ -388,6 +402,50 @@ def filter_and_score(raw, profile, trust_internship=False):
     return out
 
 
+def site_url():
+    """Adresse du site GitHub Pages, déduite du dépôt (ex. pseudo/stage-finder)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if "/" not in repo:
+        return ""
+    owner, name = repo.split("/", 1)
+    return f"https://{owner.lower()}.github.io/{name}/"
+
+
+def notify(fresh):
+    """Alerte sur le téléphone via ntfy (application gratuite). Le nom du canal est dans le secret NTFY_TOPIC."""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic or not fresh:
+        if fresh:
+            print(f"{len(fresh)} nouvelle(s) offre(s) pertinente(s), mais pas d'alerte : secret NTFY_TOPIC absent")
+        return
+    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+    site = site_url()
+    msgs = []
+    if len(fresh) <= 3:  # quelques offres : une alerte par offre, qui ouvre directement l'annonce
+        for o in fresh:
+            where = f"\n{o['location']}" if o.get("location") else ""
+            msg = {"title": f"Nouveau stage : {o['company']}"[:120], "message": f"{o['title']}{where}"[:1500],
+                   "click": o["url"], "tags": ["briefcase"], "priority": 4 if o["score"] >= 6 else 3}
+            if site:
+                msg["actions"] = [{"action": "view", "label": "Ouvrir le site", "url": site}]
+            msgs.append(msg)
+    else:  # beaucoup d'offres d'un coup : une seule alerte récapitulative
+        lines = [f"• {o['company']} : {o['title']}" for o in fresh[:10]]
+        if len(fresh) > 10:
+            lines.append(f"… et {len(fresh) - 10} autre(s)")
+        msg = {"title": f"{len(fresh)} nouvelles offres de stage pertinentes", "message": "\n".join(lines)[:3500],
+               "tags": ["briefcase"], "priority": 4}
+        if site:
+            msg["click"] = site
+        msgs.append(msg)
+    for m in msgs:
+        try:
+            requests.post(server, json={"topic": topic, **m}, timeout=15).raise_for_status()
+        except Exception as e:
+            print(f"Alerte non envoyée : {e}", file=sys.stderr)
+    print(f"{len(msgs)} alerte(s) envoyée(s) pour {len(fresh)} nouvelle(s) offre(s)")
+
+
 def offer_id(company, url):
     return hashlib.sha1(f"{company}|{url}".encode()).hexdigest()[:16]
 
@@ -447,6 +505,11 @@ def main(config_path="config.yaml", companies_path="companies.yaml"):
             print(f"ERR {name}: {e}", file=sys.stderr)
 
     close_browser()
+    if previous:  # pas d'alerte au tout premier passage (toutes les offres seraient "nouvelles")
+        min_score = settings.get("notify_min_score", 3)
+        fresh = [o for oid, o in offers.items()
+                 if oid not in previous and o["active"] and o["score"] >= min_score]
+        notify(sorted(fresh, key=lambda o: -o["score"]))
     data = {
         "updated": ts,
         "offers": sorted(offers.values(), key=lambda o: (not o["active"], -o["score"], o["first_seen"])),
