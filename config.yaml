@@ -66,3 +66,7 @@ request_delay_seconds: 2
 
 # Respecter le fichier robots.txt des sites (fortement recommandé)
 respect_robots_txt: true
+
+# Alertes sur le téléphone (application ntfy) : score minimum d'une nouvelle offre pour déclencher une alerte.
+# 3 = au moins un mot-clé de votre domaine dans le titre. Mettez 6 pour n'être alerté que des plus pertinentes.
+notify_min_score: 3
