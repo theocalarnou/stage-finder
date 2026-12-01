@@ -11,6 +11,7 @@ on:
       - companies.yaml
       - config.yaml
       - scrape.py
+      - linkedin.json   # écrit par le script Gmail qui lit vos alertes LinkedIn
 
 permissions:
   contents: write
@@ -35,6 +36,7 @@ jobs:
         run: pip install requests beautifulsoup4 pyyaml playwright protego
 
       - name: Installer le navigateur (sites JavaScript)
+        if: ${{ !contains(github.event.head_commit.message, '[linkedin]') }}
         run: playwright install --with-deps chromium
 
       - name: Chercher les offres
@@ -43,6 +45,8 @@ jobs:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          # nouvelles offres LinkedIn reçues par email : passage rapide, sans relire tous les sites
+          ONLY_TYPES: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[linkedin]') && 'inbox' || '' }}
 
       - name: Enregistrer les résultats
         run: |
