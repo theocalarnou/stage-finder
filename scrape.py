@@ -479,6 +479,19 @@ def scrape_eightfold(company, profile, settings):
     return results
 
 
+def scrape_inbox(company, profile, settings):
+    """Offres déposées dans un fichier du dépôt par un autre outil (ex. linkedin.json, écrit par le script
+    Gmail qui lit vos alertes emploi LinkedIn). Aucune connexion à LinkedIn."""
+    path = company.get("file", "linkedin.json")
+    if not os.path.exists(path):
+        raise SourceSkipped(f"en attente : le fichier {path} n'existe pas encore (installez le script Gmail, voir le guide)")
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    return [{"title": (o.get("title") or "").strip(), "url": o.get("url", ""), "employer": (o.get("company") or "").strip(),
+             "location": o.get("location", ""), "description": o.get("description", "")}
+            for o in data.get("offers", []) if o.get("url")]
+
+
 ADZUNA_API = os.environ.get("ADZUNA_API", "https://api.adzuna.com/v1/api")
 
 
@@ -531,7 +544,7 @@ def scrape_adzuna(company, profile, settings):
 
 SOURCES = {"generic": scrape_generic, "greenhouse": scrape_greenhouse, "lever": scrape_lever,
            "workday": scrape_workday, "adzuna": scrape_adzuna,
-           "capgemini": scrape_capgemini, "eightfold": scrape_eightfold}
+           "capgemini": scrape_capgemini, "eightfold": scrape_eightfold, "inbox": scrape_inbox}
 
 
 def filter_and_score(raw, profile, trust_internship=False):
@@ -552,7 +565,17 @@ COUNTRIES = [  # (pays affiché, mots ou villes qui le signalent) : comparaison 
     ("France", "france paris lyon marseille toulouse nantes bordeaux lille strasbourg grenoble rennes clermont massy velizy "
                "guyancourt creteil bobigny cergy saclay versailles poissy sochaux montbeliard belchamp magny-cours nevers "
                "le mans rouen colombes gennevilliers meaulte blagnac colomiers marignane merignac istres bourges ile-de-france "
-               "saint-nazaire vernon chatellerault villaroche montlucon cernay compiegne roissy elancourt trappes vierzon"),
+               "saint-nazaire vernon chatellerault villaroche montlucon cernay compiegne roissy elancourt trappes vierzon "
+               "mureaux montigny-le-bretonneux saint-quentin-en-yvelines boulogne-billancourt nanterre courbevoie puteaux "
+               "issy-les-moulineaux rueil-malmaison suresnes saint-denis saint-ouen ivry vitry orly rungis evry corbeil melun "
+               "meudon chatillon palaiseau orsay ulis saint-cyr plaisir mantes aubergenville flins carrieres-sous-poissy "
+               "magny-les-hameaux villacoublay argenteuil chatou bezons sartrouville pontoise marne-la-vallee noisy montreuil "
+               "bourget tremblay villepinte aulnay bondy saint-herblain angers tours orleans havre caen cherbourg brest lorient "
+               "vannes quimper laval limoges poitiers niort rochelle angouleme pau tarbes bayonne biarritz montpellier nimes "
+               "perpignan toulon nice cannes sophia antipolis aix-en-provence avignon valence saint-etienne annecy chambery "
+               "besancon belfort mulhouse colmar metz nancy reims troyes dijon macon auxerre amiens beauvais creil "
+               "valenciennes douai dunkerque calais arras maubeuge chartres dreux evreux alencon chateauroux moulins vichy "
+               "rodez albi castres montauban agen perigueux brive figeac villejuif asnieres clichy levallois neuilly"),
     ("Allemagne", "germany deutschland allemagne munich munchen stuttgart berlin hamburg wolfsburg ingolstadt frankfurt "
                   "cologne koln aachen hannover weissach bietigheim friedrichshafen nurnberg nuremberg dusseldorf bremen"),
     ("Royaume-Uni", "united kingdom uk gb royaume-uni england scotland wales london banbury northampton coventry oxford "
@@ -592,6 +615,21 @@ _COUNTRY_RE = [(name, re.compile(r"(?<![a-z])(" + "|".join(re.escape(w) for w in
     for name, words in COUNTRIES]
 
 
+COUNTRY_NAMES = {
+    "France": "france", "Allemagne": "germany deutschland allemagne", "Royaume-Uni": "united kingdom uk england scotland wales royaume-uni",
+    "Italie": "italy italia italie", "Espagne": "spain espana espagne", "Autriche": "austria osterreich autriche",
+    "Suisse": "switzerland suisse schweiz", "Belgique": "belgium belgique belgie", "Pays-Bas": "netherlands nederland pays-bas",
+    "Tchéquie": "czech czechia cesko tchequie", "Slovaquie": "slovakia slovensko slovaquie", "Pologne": "poland polska pologne",
+    "Hongrie": "hungary hongrie", "Roumanie": "romania roumanie", "Portugal": "portugal", "Suède": "sweden sverige suede",
+    "États-Unis": "united states usa etats-unis", "Canada": "canada", "Mexique": "mexico mexique", "Brésil": "brazil brasil bresil",
+    "Inde": "india inde", "Chine": "china chine", "Japon": "japan japon", "Corée du Sud": "korea coree",
+    "Maroc": "morocco maroc", "Tunisie": "tunisia tunisie", "Turquie": "turkey turkiye turquie",
+}
+_COUNTRY_NAME_RE = [(name, re.compile(r"(?<![a-z])(" + "|".join(re.escape(w) for w in
+                     sorted(words.replace("united kingdom", "united_kingdom").replace("united states", "united_states").split(), key=len, reverse=True)
+                     ).replace("_", " ").replace("\\ ", " ") + r")(?![a-z])")) for name, words in COUNTRY_NAMES.items()]
+
+
 def guess_country(location):
     if not location:
         return ""
@@ -601,6 +639,9 @@ def guess_country(location):
     if m and m.group(1) in US_STATES:
         return "États-Unis"
     t = norm(location)
+    for name, rx in _COUNTRY_NAME_RE:  # un nom de pays écrit en toutes lettres passe avant les villes
+        if rx.search(t):
+            return name
     for name, rx in _COUNTRY_RE:
         if rx.search(t):
             return name
@@ -690,18 +731,25 @@ def offer_id(company, url):
 def main(config_path="config.yaml", companies_path="companies.yaml"):
     try:
         settings = load_yaml(config_path)
-        companies = [c for c in load_yaml(companies_path).get("companies", []) if c.get("enabled", True)]
+        all_companies = [c for c in load_yaml(companies_path).get("companies", []) if c.get("enabled", True)]
     except yaml.YAMLError as e:
         mark = getattr(e, "problem_mark", None)
         where = f" (vers la ligne {mark.line + 1})" if mark else ""
         sys.exit(f"ERREUR de mise en forme dans un fichier .yaml{where} : vérifiez les espaces en début de ligne.\n{e}")
     profile = Profile(settings)
 
-    previous = {}
+    only = [t for t in os.environ.get("ONLY_TYPES", "").split(",") if t.strip()]
+    companies = [c for c in all_companies if not only or c.get("type", "generic") in only]
+    if only:
+        print(f"Passage rapide : seulement les sources de type {', '.join(only)} ({len(companies)})")
+
+    previous, previous_runs = {}, {}
     if os.path.exists(OUTPUT):
         try:
             with open(OUTPUT, encoding="utf-8") as f:
-                previous = {o["id"]: o for o in json.load(f).get("offers", [])}
+                prev_data = json.load(f)
+            previous = {o["id"]: o for o in prev_data.get("offers", [])}
+            previous_runs = {r["company"]: r for r in prev_data.get("runs", [])}
         except (ValueError, KeyError):
             previous = {}
 
@@ -748,7 +796,7 @@ def main(config_path="config.yaml", companies_path="companies.yaml"):
             print(f"ERR {name}: {e}", file=sys.stderr)
 
     # offres d'une source retirée ou renommée dans companies.yaml : plus mises à jour, donc marquées retirées
-    names = {c["name"] for c in companies}
+    names = {c["name"] for c in all_companies}
     for o in offers.values():
         if o.get("source", o["company"]) not in names:
             o["active"] = False
@@ -760,10 +808,19 @@ def main(config_path="config.yaml", companies_path="companies.yaml"):
             dups.append(k)
         elif o["active"]:
             by_url[o["url"]] = k
-    for k in dups:
+    # offre LinkedIn déjà trouvée sur le site de l'entreprise (même intitulé) : on garde celle du site
+    inbox_sources = {c["name"] for c in all_companies if c.get("type") == "inbox"}
+    simple = lambda t: re.sub(r"[^a-z0-9]+", " ", norm(t)).strip()
+    direct = {(simple(o["company"]).split(" ")[0] if o["company"] else "", simple(o["title"]))
+              for o in offers.values() if o["active"] and o.get("source") not in inbox_sources}
+    for k, o in offers.items():
+        if o["active"] and o.get("source") in inbox_sources and \
+                ((simple(o["company"]).split(" ")[0] if o["company"] else ""), simple(o["title"])) in direct:
+            dups.append(k)
+    for k in set(dups):
         del offers[k]
     # description et lieu des nouvelles offres (quelques dizaines par passage, pour rester rapide et poli)
-    enrich(offers, companies, settings, int(settings.get("details_per_run", 40)))
+    enrich(offers, all_companies, settings, 0 if only else int(settings.get("details_per_run", 40)))
     close_browser()
     cutoff = (datetime.now(timezone.utc) - timedelta(days=90)).isoformat(timespec="seconds")
     for k in [k for k, o in offers.items() if not o["active"] and o.get("last_seen", "") < cutoff]:
@@ -779,7 +836,9 @@ def main(config_path="config.yaml", companies_path="companies.yaml"):
     data = {
         "updated": ts,
         "offers": sorted(offers.values(), key=lambda o: (not o["active"], -o["score"], o["first_seen"])),
-        "runs": runs,
+        # état des sources : celles non relues lors d'un passage rapide gardent leur dernier résultat
+        "runs": [next((r for r in runs if r["company"] == c["name"]), None) or previous_runs.get(c["name"])
+                 for c in all_companies if any(r["company"] == c["name"] for r in runs) or c["name"] in previous_runs],
     }
     with open(OUTPUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
