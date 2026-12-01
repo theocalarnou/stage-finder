@@ -11,6 +11,7 @@
 #   adzuna     : recherches sur l'agrégateur Adzuna (voir l'entrée en tête de liste)
 #   capgemini  : moteur de recherche du site Capgemini (country_code, contract_type)
 #   eightfold  : sites carrières Eightfold comme Forvia (url, domain, location)
+#   inbox      : offres déposées dans un fichier du dépôt (linkedin.json, écrit par le script Gmail)
 #   lever      : entreprise qui utilise Lever. token = identifiant dans
 #                https://jobs.lever.co/<token>
 #
@@ -27,6 +28,11 @@
 # Les sites changent souvent d'adresse. Ajoutez/supprimez des entreprises à votre guise.
 
 companies:
+  # ---- Vos alertes emploi LinkedIn, lues dans Gmail par le script « gmail-linkedin » (voir le guide)
+  - name: LinkedIn
+    type: inbox
+    file: linkedin.json
+
   # ---- Agrégateur Adzuna (API officielle). Nécessite les clés dans les secrets GitHub, voir le guide.
   # searches : par pays (fr, gb, de, it, es, nl, at, ch...), la liste des recherches à faire.
   - name: Adzuna
