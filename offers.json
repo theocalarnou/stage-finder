@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:37:28+00:00",
+ "updated": "2026-12-04T07:37:38+00:00",
  "offers": [
   {
    "id": "7938abdbb36f78a4",
@@ -31,7 +31,7 @@
    "country_hint": "",
    "score": 11,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -48,7 +48,7 @@
    "country_hint": "",
    "score": 11,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -79,7 +79,7 @@
    "country_hint": "",
    "score": 10,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -96,7 +96,7 @@
    "country_hint": "",
    "score": 10,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -113,7 +113,7 @@
    "country_hint": "",
    "score": 10,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -130,7 +130,7 @@
    "country_hint": "",
    "score": 9,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -147,7 +147,7 @@
    "country_hint": "",
    "score": 9,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -164,7 +164,7 @@
    "country_hint": "",
    "score": 9,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -183,6 +183,23 @@
    "country": "Inde"
   },
   {
+   "id": "b40037edb9199a8b",
+   "source": "Manthey Racing",
+   "company": "Manthey Racing",
+   "title": "Duales Studium Bachelor Maschinenbau - Konstruktion und Entwicklung (m/w/d) Meuspath Vollzeit Ausbildung/Trainee",
+   "url": "https://manthey-racing-gmbh.jobs.personio.de/job/2893153",
+   "location": "Meuspath, DE",
+   "description": "Ihre zukünftigen Aufgaben Während deines dualen Studiums erhältst du bei uns als Praxispartner Einblicke in verschiedene technische Fachbereiche und unterstützt unser Team bei: Konstruktion, Entwicklung und Design von Bauteilen und Fahrzeugkomponenten Erstellung und Anpassung von 3D-CAD-Modellen sowie technischen Zeichnungen Mitarbeit an Entwicklungsprojekten von der ersten Idee an Durchführung von Berechnungen, Analysen und technischen Bewertungen Unterstützung bei der Entwicklung innovativer technischer Lösungen Abstimmung mit den Bereichen Produktion, Einkauf und Qualitätssicherung etc. Dokumentation von Entwicklungs- und Konstruktionsprozessen Das bringen Sie mit Allgemeine Hochschulreife oder Fachhochschulreife mit guten Leistungen in Mathematik und Physik Technisches Verständnis und Begeisterung für Fahrzeuge und innovative Technologien Interesse an Konstruktion, Entwicklung und Design Analytisches Denkvermögen und eine strukturierte Arbeitsweise Teamfähigkeit, Eigeninitiative un",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 8,
+   "first_seen": "2026-11-20T00:27:01+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": "États-Unis"
+  },
+  {
    "id": "4a629d107a16ec7a",
    "source": "Capgemini",
    "company": "Capgemini",
@@ -195,7 +212,7 @@
    "country_hint": "",
    "score": 8,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -212,7 +229,7 @@
    "country_hint": "",
    "score": 7,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -246,23 +263,6 @@
    "last_seen": "2026-12-03T06:37:28+00:00",
    "active": true,
    "country": "États-Unis"
-  },
-  {
-   "id": "e66f86a6c656bc3f",
-   "source": "Akkodis",
-   "company": "Akkodis",
-   "title": "Junior HVAC Design Engineer (Internship) - Automotive",
-   "url": "https://akka-cand.talent-soft.com/job/job-junior-hvac-design-engineer-internship-automotive_35693.aspx",
-   "location": "",
-   "description": "As part of its software suite provided to its clients, Cegid and its partners use cookies on this website to: Provide the basic functions of the website; Obtain audience insights; Allow users to use social media features; For more information you can read our Cookie Policy . You can change your cookie preferences at any time by selecting “Configure your cookies” at the bottom of the page or in the “User information and settings” drop-down menu. View our partners Learn More → Disagree and close Agree and close DE EN FR AKKODIS Careers website: All vacancies Follow us Home Submit spontaneous application Searches, alerts Akkodis site Log in Candidate area I already have a candidate area Create candidate area You don’t have a candidate area. Click here to create one. You are here : Home › Job Opening list › Vacancy details Selection: 0 job opening(s) AKKODIS Careers website: All vacancies Follow us Menu Careers website AKKODIS Home Submit spontaneous application Searches, alerts Akkodis si",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 7,
-   "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
   },
   {
    "id": "7bdd93fff7cf6f74",
@@ -305,23 +305,6 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France"
-  },
-  {
-   "id": "b40037edb9199a8b",
-   "source": "Manthey Racing",
-   "company": "Manthey Racing",
-   "title": "Duales Studium Bachelor Maschinenbau - Konstruktion und Entwicklung (m/w/d) Meuspath Vollzeit Ausbildung/Trainee",
-   "url": "https://manthey-racing-gmbh.jobs.personio.de/job/2893153",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 6,
-   "first_seen": "2026-11-20T00:27:01+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
   },
   {
    "id": "2b03bd83780965ae",
@@ -370,7 +353,7 @@
    "country_hint": "",
    "score": 6,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -387,7 +370,7 @@
    "country_hint": "",
    "score": 6,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -404,7 +387,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -443,13 +426,30 @@
    "title": "Internship in Hardware Development, Validation and Simulation, Wireless Charging 22kW+ (m/f/d)",
    "url": "https://careers.mahle.com/job/Stuttgart-Internship-in-Hardware-Development%2C-Validation-and-Simulation%2C-Wireless-Charging-22kW%2B-%28mfd%29-70376/1439050633/",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "dde22bf7622c4c99",
+   "source": "IAV",
+   "company": "IAV",
+   "title": "Job-ID: 23060 Thesis – Automation of EMC Measurements Students: Limited, Thesis, Full Time - hybrid - Gifhorn",
+   "url": "https://www.iav.com/career/joboffers/thesis-automation-of-emc-measurements/",
+   "location": "Gifhorn, DEU",
+   "description": "This challenge awaits you: The electrification of the powertrain and the increasing digitalization of vehicles are leading to ever more complex challenges in ensuring electromagnetic compatibility (EMC). To address these challenges, extensive EMC measurements are carried out on components, systems, and complete vehicles throughout the development process. A key aspect is the efficient, reproducible, and traceable execution of measurement procedures in the vehicle test hall. In addition to traditional measurement technologies, software-based automation solutions and AI-supported methods for analyzing large volumes of measurement data are becoming increasingly important. For our department, we are looking for students who are eager to develop, implement, and validate innovative approaches for the automation of EMC measurements using Python and artificial intelligence methods, and to test these solutions in a practical laboratory environment. Your Tasks: You analyze and document existing ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 5,
+   "first_seen": "2026-11-18T15:21:13+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -466,7 +466,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -483,7 +483,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -500,7 +500,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -517,7 +517,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -534,7 +534,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -551,7 +551,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -568,7 +568,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -585,7 +585,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -602,7 +602,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -619,7 +619,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -636,9 +636,26 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
+  },
+  {
+   "id": "e7317cf778a473d5",
+   "source": "Stellantis",
+   "company": "Stellantis",
+   "title": "Stage : Modélisation et Simulation d'une batterie 48V",
+   "url": "https://jobs.groupe-psa.com/offre-de-emploi/emploi-stage-modelisation-et-simulation-d-une-batterie-48v_19973.aspx",
+   "location": "",
+   "description": "EN FR IT Suivez nous Accueil Ma recherche, mon alerte Nos engagements Connexion Espace candidat(e) J'ai déjà un espace candidat(e) Je me crée un espace candidat(e) Vous n'avez pas encore votre propre espace candidat(e). Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Suivez nous Menu Site carrière STELLANTIS Accueil Ma recherche, mon alerte Nos engagements Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 5,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
   },
   {
    "id": "abf21db8beb2ee58",
@@ -653,7 +670,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -670,7 +687,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -765,13 +782,13 @@
    "title": "Internship in Product Development - Electrical/Electronics (m/f/d)",
    "url": "https://careers.mahle.com/job/Stuttgart-Internship-in-Product-Development-ElectricalElectronics-%28mfd%29-70469/1449831333/",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-19T15:27:14+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -788,7 +805,7 @@
    "country_hint": "États-Unis d'Amérique",
    "score": 4,
    "first_seen": "2026-11-21T06:13:24+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -805,7 +822,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -839,7 +856,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -856,7 +873,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -873,7 +890,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -890,7 +907,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -907,7 +924,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -924,7 +941,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -941,7 +958,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -958,7 +975,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -975,7 +992,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -992,7 +1009,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1077,9 +1094,43 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
+  },
+  {
+   "id": "d77b80124491aaa6",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Engineering Intern - Product & Design Development",
+   "url": "https://careers.mahle.com/job/Troy-Engineering-Intern-Product-&-Design-Development-MI-48083/1463179633/",
+   "location": "",
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 4,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "4b3debac83389cd6",
+   "source": "Akkodis",
+   "company": "Akkodis",
+   "title": "Verification & Validation Engineer (Internship) - Railway",
+   "url": "https://akka-cand.talent-soft.com/job/job-verification-validation-engineer-internship-railway_35794.aspx",
+   "location": "",
+   "description": "As part of its software suite provided to its clients, Cegid and its partners use cookies on this website to: Provide the basic functions of the website; Obtain audience insights; Allow users to use social media features; For more information you can read our Cookie Policy . You can change your cookie preferences at any time by selecting “Configure your cookies” at the bottom of the page or in the “User information and settings” drop-down menu. View our partners Learn More → Disagree and close Agree and close DE EN FR AKKODIS Careers website: All vacancies Follow us Home Submit spontaneous application Searches, alerts Akkodis site Log in Candidate area I already have a candidate area Create candidate area You don’t have a candidate area. Click here to create one. You are here : Home › Job Opening list › Vacancy details Selection: 0 job opening(s) AKKODIS Careers website: All vacancies Follow us Menu Careers website AKKODIS Home Submit spontaneous application Searches, alerts Akkodis si",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 4,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
   },
   {
    "id": "050074caa40a69cb",
@@ -1094,7 +1145,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1111,7 +1162,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1128,7 +1179,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1145,7 +1196,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1162,7 +1213,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1179,7 +1230,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1294,7 +1345,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1369,23 +1420,6 @@
    "country": "France"
   },
   {
-   "id": "dde22bf7622c4c99",
-   "source": "IAV",
-   "company": "IAV",
-   "title": "Job-ID: 23060 Thesis – Automation of EMC Measurements Students: Limited, Thesis, Full Time - hybrid - Gifhorn",
-   "url": "https://www.iav.com/career/joboffers/thesis-automation-of-emc-measurements/",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 3,
-   "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
    "id": "edb8864d2affea6a",
    "source": "Forvia",
    "company": "Forvia",
@@ -1398,7 +1432,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1415,7 +1449,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1432,7 +1466,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1449,7 +1483,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1466,7 +1500,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1483,7 +1517,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1500,7 +1534,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1517,7 +1551,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1534,7 +1568,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1551,7 +1585,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1568,7 +1602,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1585,7 +1619,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1602,7 +1636,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1619,7 +1653,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1636,7 +1670,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1653,7 +1687,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -1670,7 +1704,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1687,7 +1721,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1704,7 +1738,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1721,7 +1755,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1738,7 +1772,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1755,7 +1789,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1772,7 +1806,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1789,7 +1823,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1806,7 +1840,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1823,7 +1857,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -1954,6 +1988,23 @@
    "country": "États-Unis"
   },
   {
+   "id": "1b47af287205611e",
+   "source": "Rheinmetall",
+   "company": "Rheinmetall",
+   "title": "Job Praktikant / Grafikdesigner (m/w/d)",
+   "url": "https://www.rheinmetall.com/en/job/praktikant___grafikdesigner__m_w_d_/955760",
+   "location": "",
+   "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
+   "score": 2,
+   "first_seen": "2026-11-10T06:36:36+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
    "id": "86ddfa5ae40e68a0",
    "source": "AVL (stages et thèses)",
    "company": "AVL (stages et thèses)",
@@ -1966,24 +2017,24 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-10T19:28:12+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
   {
-   "id": "64032d75c14e0ecf",
-   "source": "MAHLE (stages)",
-   "company": "MAHLE (stages)",
-   "title": "Computer Aided Engineering Intern",
-   "url": "https://careers.mahle.com/job/Troy-Computer-Aided-Engineering-Intern-MI-48083/1447347733/",
+   "id": "7e88d27b80b06b2a",
+   "source": "Rheinmetall",
+   "company": "Rheinmetall",
+   "title": "Job Praktikant Data-Analyst / NLP-Engineer (m/w/d)",
+   "url": "https://www.rheinmetall.com/en/job/praktikant_data_analyst___nlp_engineer__m_w_d_/957209",
    "location": "",
    "description": "",
    "details": false,
    "details_tries": 0,
    "country_hint": "",
    "score": 2,
-   "first_seen": "2026-11-11T05:21:21+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "first_seen": "2026-11-11T13:48:39+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2000,7 +2051,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2296,7 +2347,8 @@
    "first_seen": "2026-11-13T14:12:52+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "États-Unis"
+   "country": "États-Unis",
+   "details_tries": 1
   },
   {
    "id": "18976dd0166f5bff",
@@ -2310,7 +2362,8 @@
    "first_seen": "2026-11-13T14:12:52+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "90aa78fd91ee1529",
@@ -2324,7 +2377,8 @@
    "first_seen": "2026-11-13T14:12:52+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "a7e8d1bce9372cba",
@@ -2338,7 +2392,8 @@
    "first_seen": "2026-11-13T14:12:52+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "cd50047b2a361102",
@@ -2352,7 +2407,8 @@
    "first_seen": "2026-11-13T23:23:25+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "États-Unis"
+   "country": "États-Unis",
+   "details_tries": 1
   },
   {
    "id": "4ed28302a83350cf",
@@ -2360,16 +2416,16 @@
    "company": "HORSE Powertrain",
    "title": "Internship Beca Procesos de Electrónica de Powertrain",
    "url": "https://jobs.horse-powertrain.com/es/jobs/8747492-internship-beca-procesos-de-electronica-de-powertrain",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "location": "Valladolid, ES",
+   "description": "Sobre Nosotros HORSE es un líder global en la industria automotriz, dedicado a ser pionero en soluciones de energía de bajas emisiones y combustibles alternativos. Con presencia en siete países, nuestra misión es impulsar la transición hacia un futuro sostenible desarrollando sistemas de propulsión de última generación, híbridos, sintéticos y alimentados por hidrógeno. Creemos en un enfoque pragmático para la descarbonización, reconociendo que no existe una solución única para la movilidad sostenible. En el corazón de nuestro éxito están nuestras personas. Fomentamos una cultura de innovación, colaboración e inclusión, asegurando que cada miembro del equipo se sienta valorado y empoderado. Nuestra presencia global no solo impulsa el avance tecnológico, sino que también genera oportunidades de crecimiento personal y profesional. Únete a nosotros en HORSE y forma parte de un equipo que está transformando el futuro de la movilidad, mientras construyes una carrera que importa. Lo que harás",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
-   "country": ""
+   "country": "Espagne"
   },
   {
    "id": "5cbe9591895abedf",
@@ -2378,13 +2434,47 @@
    "title": "Internship Machine Learning for Energy-Efficient Vehicle Control and Thermal Management (m/f/d)",
    "url": "https://careers.mahle.com/job/Stuttgart-Internship-Machine-Learning-for-Energy-Efficient-Vehicle-Control-and-Thermal-Management-%28mfd%29-70469/1448932733/",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-17T15:42:05+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "4b1204c92db0a89f",
+   "source": "AVL (stages et thèses)",
+   "company": "AVL (stages et thèses)",
+   "title": "Werkstudent Bewerbermanagement (m/w/d)",
+   "url": "https://jobs.avl.com/job/Stuttgart-Werkstudent-Bewerbermanagement-%28mwd%29/1454556233/",
+   "location": "",
+   "description": "Wir verwenden Cookies, um Ihre Erfahrung mit unserer Website zu verbessern. Sie helfen uns, besser zu verstehen, wie unsere Website genutzt wird, damit wir Ihnen auf Ihre Interessen zugeschnittene Inhalte anbieten können. Sie können Ihre Cookie-Einstellungen jederzeit ändern. Weitere Informationen finden Sie in unserer AVL Online Privacy Notice . Cookie-Einstellungen ändern Alle Cookies ablehnen Alle Cookies akzeptieren Zum Hauptinhalt Alle offenen Positionen Interessensgebiete Automatisierte und vernetzte Mobilität Data Intelligence und Big Data E-Mobilität Fahrzeugintegration Funktionsentwicklung Inbetriebnahme und Kundenservice IT und Software Kalibrierung Maschinenbau SCM, Produktion und Qualität Vertrieb und Business Development Zukünftige ICE Lösungen Job Level Lehre Student:in/Praktikant:in/Thesis Berufseinsteiger:in Young Professional (<3 Jahre) Professional (> 3 Jahre) Management AVL als Arbeitgeber Unsere Werte Employee Stories Karriereentwicklung Sprache Ceština (Ceská repub",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 2,
+   "first_seen": "2026-11-18T15:21:13+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "43b4695aa985b8a4",
+   "source": "IAV",
+   "company": "IAV",
+   "title": "Job-ID: 23058 Thesis – Model-Based Quantitative Assessment of Integration Risks in Mechatronic Systems Students: Thesis, Full Time - hybrid - Gifhorn",
+   "url": "https://www.iav.com/career/joboffers/thesis-model-based-quantitative-assessment-of-integration-risks-in-mechatronic-systems/",
+   "location": "Gifhorn, DEU",
+   "description": "This challenge awaits you: The increasing complexity of mechatronic vehicle systems presents vehicle development with particular challenges, especially in system integration. Interfaces between mechanical, electrical and software-based subsystems are among the most common sources of integration risks in the development process. As part of this thesis, a quantitative method for assessing and predicting such integration risks is to be developed. The method will be based on model-based approaches that can be used to systematically identify, evaluate and make risks visible at an early stage of the development process. To further develop this future-oriented topic, we are looking for an engaged student for a thesis in the field of modern vehicle development and model-based system integration. Your Tasks: You research the current state of science on integration risks, interface complexity and quantitative risk assessment methods in product development You analyze typical failure mechanisms a",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 2,
+   "first_seen": "2026-11-19T15:27:14+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2401,7 +2491,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-26T07:30:23+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2418,7 +2508,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-26T21:07:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -2435,7 +2525,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -2452,7 +2542,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2469,7 +2559,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2486,7 +2576,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2554,7 +2644,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2571,7 +2661,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2588,7 +2678,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2605,7 +2695,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2622,7 +2712,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2639,7 +2729,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2656,7 +2746,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2673,7 +2763,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2690,7 +2780,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2707,7 +2797,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2724,7 +2814,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2741,7 +2831,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2758,7 +2848,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2775,7 +2865,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2792,7 +2882,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2809,7 +2899,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2826,7 +2916,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2843,7 +2933,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2860,24 +2950,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "8584d71d49dacfda",
-   "source": "Stellantis",
-   "company": "Stellantis",
-   "title": "Stage : Développement d'outils d'amélioration de la performance du métier de validation",
-   "url": "https://jobs.groupe-psa.com/offre-de-emploi/emploi-stage-developpement-d-outils-d-amelioration-de-la-performance-du-metier-de-validation_19762.aspx",
-   "location": "",
-   "description": "EN FR IT Suivez nous Accueil Ma recherche, mon alerte Nos engagements Connexion Espace candidat(e) J'ai déjà un espace candidat(e) Je me crée un espace candidat(e) Vous n'avez pas encore votre propre espace candidat(e). Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Suivez nous Menu Site carrière STELLANTIS Accueil Ma recherche, mon alerte Nos engagements Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 2,
-   "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -2894,7 +2967,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -2928,7 +3001,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -2945,7 +3018,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -2962,7 +3035,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -2979,7 +3052,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -2996,7 +3069,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3013,7 +3086,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3030,7 +3103,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3047,7 +3120,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3064,7 +3137,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3081,7 +3154,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3098,7 +3171,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3115,7 +3188,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3132,7 +3205,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3149,7 +3222,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3166,7 +3239,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3183,7 +3256,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3200,7 +3273,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3217,7 +3290,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3234,7 +3307,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3251,7 +3324,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3268,7 +3341,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3285,7 +3358,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3302,7 +3375,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3319,7 +3392,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3336,7 +3409,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3353,7 +3426,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3370,7 +3443,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3387,7 +3460,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3404,7 +3477,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3421,7 +3494,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3438,7 +3511,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3455,7 +3528,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3472,7 +3545,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3489,7 +3562,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3506,7 +3579,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3523,7 +3596,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3540,7 +3613,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3557,7 +3630,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3574,7 +3647,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3591,7 +3664,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3608,7 +3681,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3625,7 +3698,58 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "00d02eeb8d63d1c8",
+   "source": "Syensqo",
+   "company": "Syensqo",
+   "title": "Internship (6 months) - Chemical Process Engineer",
+   "url": "https://careers.syensqo.com/job/France-Saint-Fons-Internship-%286-months%29-Chemical-Process-Engineer/1379493055/",
+   "location": "",
+   "description": "Skip to main content Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Select how often (in days) to receive an alert: Create Alert Apply now » ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 2,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "87d4419eeb3f122d",
+   "source": "Akkodis",
+   "company": "Akkodis",
+   "title": "Safety Engineer Engineer (Internship) - Railway",
+   "url": "https://akka-cand.talent-soft.com/job/job-safety-engineer-engineer-internship-railway_35793.aspx",
+   "location": "",
+   "description": "As part of its software suite provided to its clients, Cegid and its partners use cookies on this website to: Provide the basic functions of the website; Obtain audience insights; Allow users to use social media features; For more information you can read our Cookie Policy . You can change your cookie preferences at any time by selecting “Configure your cookies” at the bottom of the page or in the “User information and settings” drop-down menu. View our partners Learn More → Disagree and close Agree and close DE EN FR AKKODIS Careers website: All vacancies Follow us Home Submit spontaneous application Searches, alerts Akkodis site Log in Candidate area I already have a candidate area Create candidate area You don’t have a candidate area. Click here to create one. You are here : Home › Job Opening list › Vacancy details Selection: 0 job opening(s) AKKODIS Careers website: All vacancies Follow us Menu Careers website AKKODIS Home Submit spontaneous application Searches, alerts Akkodis si",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 2,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "b9d840cc2e64589b",
+   "source": "HORSE Powertrain",
+   "company": "HORSE Powertrain",
+   "title": "Internship Beca Business Strategy",
+   "url": "https://jobs.horse-powertrain.com/es/jobs/8747453-internship-beca-business-strategy",
+   "location": "Alcobendas, ES",
+   "description": "About us HORSE is a global leader in the automotive industry, committed to pioneering low-emission powertrain solutions and alternative fuels. With operations across seven countries, our mission is to drive the transition toward a sustainable future by developing next-generation propulsion systems powered by hybrid, synthetic, and hydrogen-based technologies. We embrace a pragmatic approach to decarbonization, recognizing that there is no one-size-fits-all solution for sustainable mobility. At the core of our success are our people. We foster a culture of innovation, collaboration, and inclusion, ensuring that every team member feels valued and empowered. Our global presence not only drives technological advancement but also creates opportunities for personal and professional growth. Join us at HORSE and become part of a team that is shaping the future of mobility while building a career that truly makes a difference. What you'll do Business Development and Market research: Conduct ind",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 1,
+   "first_seen": "2026-11-16T15:12:31+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3642,7 +3766,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3676,7 +3800,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3693,7 +3817,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3710,7 +3834,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3727,7 +3851,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3744,7 +3868,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3761,7 +3885,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3778,7 +3902,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3795,7 +3919,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3812,7 +3936,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3829,7 +3953,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3846,7 +3970,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3863,7 +3987,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3880,7 +4004,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3897,7 +4021,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3914,7 +4038,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3931,7 +4055,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3948,7 +4072,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3965,7 +4089,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -3982,7 +4106,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -3999,7 +4123,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4016,7 +4140,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4033,7 +4157,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4050,7 +4174,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4067,7 +4191,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4084,7 +4208,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4101,7 +4225,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4118,7 +4242,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4135,7 +4259,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4152,7 +4276,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4169,7 +4293,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4186,7 +4310,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4203,7 +4327,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4220,7 +4344,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -4237,7 +4361,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4254,7 +4378,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4288,7 +4412,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4305,9 +4429,26 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
+  },
+  {
+   "id": "eb879223419037c2",
+   "source": "UTAC",
+   "company": "UTAC",
+   "title": "Stage UTAC Event & Formation",
+   "url": "https://www.utac.com/fr-fr/carriere/poste-vacant/744000164982516",
+   "location": "",
+   "description": "Back to overview Linas - France Project Management Full-time Stage UTAC Event & Formation Description de l'entreprise UTAC, groupe leader dans les domaines de la mobilité digitale et durable, des protocoles et systèmes d’essais sur mesure, de l’homologation, la certification, le conseil et expertise règlementaire, l’ingénierie véhicule, la formation, les évènements corporate et festivals pour voitures anciennes et sportives, propose des solutions, systèmes et services aux acteurs des secteurs de la mobilité, des transports, des pneumatiques, de l’agriculture, de la pétrochimie et de la défense. Description du poste Dans le cadre du développement de ses activités, le pôle événementiel est à la recherche d'un stagiaire. Support privilégié du Chef de projet, vous serez amenés à effectuer différentes missions organisationnelles à ses côtés et le soutenir sur le terrain lors des événements du week-end. Vous participez à toutes les étapes de la vie d’un projet : prise de briefing, réflexion ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 1,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
   },
   {
    "id": "f1194fdef26c605e",
@@ -4322,7 +4463,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4339,7 +4480,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4356,7 +4497,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4373,7 +4514,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4390,7 +4531,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4407,7 +4548,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4424,7 +4565,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4441,7 +4582,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4458,7 +4599,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4475,7 +4616,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4492,7 +4633,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4509,7 +4650,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4526,7 +4667,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4543,7 +4684,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4560,7 +4701,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4577,7 +4718,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4594,7 +4735,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4611,7 +4752,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4628,7 +4769,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4645,7 +4786,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4662,7 +4803,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4679,7 +4820,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4696,24 +4837,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "efb4ba0266e94097",
-   "source": "FEV",
-   "company": "FEV",
-   "title": "Mandatory Intern (m/f/d) Knowledge and data management in battery system development",
-   "url": "https://career.fev.com/en/jobs/90725/mandatory-intern-mfd-knowledge-and-data-management-in-battery-system-development",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4730,7 +4854,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4747,7 +4871,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4764,7 +4888,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4781,7 +4905,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4798,7 +4922,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4815,7 +4939,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4832,7 +4956,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4849,7 +4973,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4866,7 +4990,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4883,7 +5007,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4900,7 +5024,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4917,7 +5041,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4934,7 +5058,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4951,7 +5075,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4968,7 +5092,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -4985,7 +5109,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5002,7 +5126,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5019,7 +5143,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5036,7 +5160,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5053,7 +5177,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5070,7 +5194,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5087,41 +5211,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "2819064216c263ab",
-   "source": "HORSE Powertrain",
-   "company": "HORSE Powertrain",
-   "title": "Internship Beca Ciberseguridad Automotriz e Ingeniería de Producto",
-   "url": "https://jobs.horse-powertrain.com/es/jobs/7959904-internship-beca-ciberseguridad-automotriz-e-ingenieria-de-producto",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "1233689b8a56c0dd",
-   "source": "HORSE Powertrain",
-   "company": "HORSE Powertrain",
-   "title": "Internship Beca Apoyo entregables homologación y automatización cartografías de calibración",
-   "url": "https://jobs.horse-powertrain.com/es/jobs/7959501-internship-beca-apoyo-entregables-homologacion-y-automatizacion-cartografias-de-calibracion",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5138,7 +5228,24 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "ce5cf4b8bcbcf7c9",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Internship Business Development Industrial & Special Solutions (non-automotive) (m/f/d)",
+   "url": "https://careers.mahle.com/job/Kornwestheim-Internship-Business-Development-Industrial-&-Special-Solutions-%28non-automotive%29-%28mfd%29-70806/1454612533/",
+   "location": "",
+   "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-09T13:53:47+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -5717,40 +5824,6 @@
    "country": "France"
   },
   {
-   "id": "b08e0def36fa4eb3",
-   "source": "MAHLE (stages)",
-   "company": "MAHLE (stages)",
-   "title": "Material and Chemical Laboratory Intern - Spring 2027",
-   "url": "https://careers.mahle.com/job/Lockport-Material-and-Chemical-Laboratory-Intern-Spring-2027-NY-14094/1446687933/",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-11T05:21:21+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "90279eed18000182",
-   "source": "MAHLE (stages)",
-   "company": "MAHLE (stages)",
-   "title": "Talent Management Intern",
-   "url": "https://careers.mahle.com/job/Farmington-Hills-Talent-Management-Intern-MI-48335/1456507833/",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
    "id": "ce61217a17e582a9",
    "source": "Ducati",
    "company": "Ducati",
@@ -5763,7 +5836,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6466,7 +6539,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6483,7 +6556,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6500,7 +6573,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6517,7 +6590,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6576,7 +6649,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6593,7 +6666,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6610,7 +6683,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6682,7 +6755,8 @@
    "first_seen": "2026-11-13T14:12:52+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "497a1b6c610aca12",
@@ -6696,7 +6770,8 @@
    "first_seen": "2026-11-13T14:12:52+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "baea2be551f1d1bc",
@@ -6705,12 +6780,15 @@
    "title": "STAGE 2027 - Optimisation des plans d'approvisionnement (h/f)",
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Optimisation-des-plans-d-approvisionnement--h-f-_JR10445130",
    "location": "Toulouse Area",
-   "description": "",
+   "description": "Description de l'emploi : Envie de déployer vos ailes ? Et si votre aventure commençait avec nous ? Quel que soit le métier de vos rêves, nous avons peut-être le stage qu’il vous faut ! Vous êtes étudiant(e) et à la recherche d'un stage ou d'une année de césure vous permettant de valider votre diplôme et qui fera décoller votre carrière ? Imaginez-vous au cœur d’une entreprise reconnue à l’international, implantée sur tous les continents du monde et riche d’une diversité de parcours, d’expertise et de culture. Tournée vers le digital, à la pointe de la recherche et de l’innovation, vous avez l’opportunité de faire partie de cette aventure passionnante. Votre mission, si vous l'acceptez : Une offre de stage intitulée « Stage en Optimisation des plans d'approvisionnement (h/f) » vient de s'ouvrir au sein de Airbus Operations sur son site de Toulouse. Vous rejoindrez le département « PICO » en charge de l’approvisionnement des équipements cabines pour l’ensemble des familles d’avions comm",
    "score": 0,
    "first_seen": "2026-11-13T14:12:52+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1,
+   "details": true,
+   "country_hint": "France"
   },
   {
    "id": "0061a82c744531cd",
@@ -6873,13 +6951,13 @@
    "title": "TIROCINIO CURRICULARE APPAREL",
    "url": "https://careers.ducati.com/job/view-job.php?id=623-tirocinio-curriculare-apparel-bologna&language=fr",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Ducati Motor Holding S.p.A TIROCINIO CURRICULARE APPAREL Envoyer Vous avez postulé à cette offre Italie, Émilie-Romagne, Bologna Via Cavalieri Ducati 3, , Graphisme Lieu de travail: Italie , Émilie-Romagne , Bologna Via Cavalieri Ducati 3 Poste: Graphisme Date de la dernière mise à jour: 13/11/2026 2027-02-13 activités Imprimez Dites-le à un ami Signaler Description de l'emploi Vérifiez votre compatibilité avec cette offre d'emploi ? % Postuler L'abbigliamento Ducati ricopre una funzione di business importante per l'Azienda così come rappresenta una componente importante nella diffusione e posizionamento della marca. Siamo alla ricerca di una risorsa che supporterà i due Apparel Product Manager che si occupano rispettivamente dello sviluppo del prodotto dell'abbigliamento tecnico motociclistico e lifestyle. La risorsa all'interno dell'Apparel Developmet Department di Ducati dovrà supportare i due Apparel Product Manager nelle seguenti attività: ricerche online sulle principali tendenze",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-13T15:43:58+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6895,7 +6973,8 @@
    "first_seen": "2026-11-13T15:43:58+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "e47f0df3a3feaad5",
@@ -6909,7 +6988,8 @@
    "first_seen": "2026-11-13T15:43:58+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "23233ca16e1c5bbf",
@@ -6923,7 +7003,8 @@
    "first_seen": "2026-11-13T15:43:58+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "1be63e7f54a2f238",
@@ -6937,7 +7018,8 @@
    "first_seen": "2026-11-13T15:43:58+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "130355300b0626a8",
@@ -6951,24 +7033,8 @@
    "first_seen": "2026-11-13T15:43:58+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
-  },
-  {
-   "id": "b9d840cc2e64589b",
-   "source": "HORSE Powertrain",
-   "company": "HORSE Powertrain",
-   "title": "Internship Beca Business Strategy",
-   "url": "https://jobs.horse-powertrain.com/es/jobs/8747453-internship-beca-business-strategy",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "f21d309689e0c854",
@@ -6977,13 +7043,13 @@
    "title": "Internship Global Talent & Leadership Development (m/f/d)",
    "url": "https://careers.mahle.com/job/Stuttgart-Internship-Global-Talent-&-Leadership-Development-%28mfd%29-70376/1439051233/",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -6994,30 +7060,13 @@
    "title": "Internship Engagement & Belonging (m/f/d)",
    "url": "https://careers.mahle.com/job/Stuttgart-Internship-Engagement-&-Belonging-%28mfd%29-70376/1439068433/",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "4b1204c92db0a89f",
-   "source": "AVL (stages et thèses)",
-   "company": "AVL (stages et thèses)",
-   "title": "Werkstudent Bewerbermanagement (m/w/d)",
-   "url": "https://jobs.avl.com/job/Stuttgart-Werkstudent-Bewerbermanagement-%28mwd%29/1454556233/",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7028,30 +7077,13 @@
    "title": "Schülerpraktikum (m/w/d) Wolfsburg",
    "url": "https://bertrandt.jobs.hr.cloud.sap/job/Sch%C3%BClerpraktikum-%28mwd%29-Wolfsburg/5289-de_DE",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung mit der Website bieten zu können. Ihre Cookie-Einstellungen werden im lokalen Speicher Ihres Browsers gespeichert. Dazu gehören Cookies, die für die Website technisch notwendig sind. Darüber hinaus können Sie frei entscheiden, ob Sie Cookies akzeptieren, und dies jederzeit ändern. Sie können auch Cookies zur Verbesserung der Website-Leistung sowie Cookies zum Anzeigen von Inhalten, die auf Ihre Interessen zugeschnitten sind, ablehnen. Wenn Sie nicht alle Cookies akzeptieren, kann dies Auswirkungen auf Ihre Erfahrung auf der Site und die von uns angebotenen Services haben. Cookie-Einstellungen ändern Alle Cookies akzeptieren Zum Hauptinhalt SPRACHE Deutsch (Deutschland) English (United States) Français (France) BEWERBER-LOGIN MITARBEITER-ANMELDUNG SPRACHE Deutsch (Deutschland) English (United States) Français (France) BEWERBER-LOGIN MITARBEITER-ANMELDUNG SPRACHE Deutsch (Deutschland) English (United States) Français (France) BEW",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "43b4695aa985b8a4",
-   "source": "IAV",
-   "company": "IAV",
-   "title": "Job-ID: 23058 Thesis – Model-Based Quantitative Assessment of Integration Risks in Mechatronic Systems Students: Thesis, Full Time - hybrid - Gifhorn",
-   "url": "https://www.iav.com/career/joboffers/thesis-model-based-quantitative-assessment-of-integration-risks-in-mechatronic-systems/",
-   "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-19T15:27:14+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7068,7 +7100,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7085,7 +7117,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7102,7 +7134,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-25T07:40:16+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7119,7 +7151,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-25T21:20:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7136,7 +7168,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-26T07:30:23+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7153,7 +7185,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -7170,7 +7202,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7187,7 +7219,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7204,7 +7236,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7221,7 +7253,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7238,7 +7270,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7255,7 +7287,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7272,7 +7304,7 @@
    "country_hint": "Canada",
    "score": 0,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "Canada"
   },
@@ -7289,7 +7321,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7323,7 +7355,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7340,7 +7372,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7357,7 +7389,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7374,7 +7406,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7391,7 +7423,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7408,24 +7440,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "4045b195a2a74203",
-   "source": "Syensqo",
-   "company": "Syensqo",
-   "title": "Accounting Intern",
-   "url": "https://careers.syensqo.com/job/Portugal-Lisbon-Accounting-Intern/1376312655/",
-   "location": "",
-   "description": "Skip to main content Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Select how often (in days) to receive an alert: Create Alert Apply now » ",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7442,7 +7457,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7459,7 +7474,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7476,7 +7491,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7493,7 +7508,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7510,7 +7525,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7527,24 +7542,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "8d16e1bbb23adb48",
-   "source": "Akkodis",
-   "company": "Akkodis",
-   "title": "Stagiaire Ingénieur d'Affaires H/F",
-   "url": "https://akka-cand.talent-soft.com/job/job-stagiaire-ingenieur-d-affaires-h-f_35663.aspx",
-   "location": "",
-   "description": "As part of its software suite provided to its clients, Cegid and its partners use cookies on this website to: Provide the basic functions of the website; Obtain audience insights; Allow users to use social media features; For more information you can read our Cookie Policy . You can change your cookie preferences at any time by selecting “Configure your cookies” at the bottom of the page or in the “User information and settings” drop-down menu. View our partners Learn More → Disagree and close Agree and close DE EN FR AKKODIS Careers website: All vacancies Follow us Home Submit spontaneous application Searches, alerts Akkodis site Log in Candidate area I already have a candidate area Create candidate area You don’t have a candidate area. Click here to create one. You are here : Home › Job Opening list › Vacancy details Selection: 0 job opening(s) AKKODIS Careers website: All vacancies Follow us Menu Careers website AKKODIS Home Submit spontaneous application Searches, alerts Akkodis si",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7561,7 +7559,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7578,7 +7576,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7595,7 +7593,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7612,7 +7610,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7629,7 +7627,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7646,7 +7644,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7663,7 +7661,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7680,7 +7678,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7697,7 +7695,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7714,7 +7712,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7731,7 +7729,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7748,7 +7746,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7765,7 +7763,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7782,7 +7780,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7799,7 +7797,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7816,7 +7814,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7833,7 +7831,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7850,7 +7848,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7867,7 +7865,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7884,7 +7882,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7901,7 +7899,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7918,7 +7916,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7935,7 +7933,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7952,7 +7950,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7969,7 +7967,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -7986,7 +7984,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8003,7 +8001,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8020,7 +8018,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8037,7 +8035,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8054,7 +8052,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8071,7 +8069,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8088,7 +8086,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8105,7 +8103,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8122,7 +8120,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8139,7 +8137,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8156,7 +8154,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8173,7 +8171,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8190,7 +8188,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8207,7 +8205,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8224,7 +8222,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8241,7 +8239,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8258,7 +8256,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8275,7 +8273,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8292,7 +8290,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8309,7 +8307,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8326,7 +8324,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8343,7 +8341,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8360,7 +8358,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8377,7 +8375,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8394,7 +8392,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8411,7 +8409,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8428,7 +8426,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8445,7 +8443,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8462,7 +8460,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8479,7 +8477,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8496,7 +8494,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8513,7 +8511,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8530,7 +8528,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8547,7 +8545,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8564,7 +8562,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8581,7 +8579,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8598,7 +8596,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8615,7 +8613,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8632,7 +8630,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8649,7 +8647,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8666,7 +8664,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8683,7 +8681,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8700,7 +8698,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8717,7 +8715,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8734,7 +8732,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8751,7 +8749,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8768,7 +8766,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8785,7 +8783,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8802,7 +8800,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8819,7 +8817,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8836,7 +8834,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8853,7 +8851,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8870,7 +8868,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8887,7 +8885,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8904,7 +8902,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -8921,9 +8919,26 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
+  },
+  {
+   "id": "37b48a84658e2197",
+   "source": "KNDS",
+   "company": "KNDS",
+   "title": "STAGE - Pilotage projet / Amélioration continue des outils & méthodes F/H",
+   "url": "https://knds-recrutement.profils.org/offre-de-emploi/emploi-stage-pilotage-projet-amelioration-continue-des-outils-methodes-f-h_11197.aspx",
+   "location": "",
+   "description": "FR IT Nous rejoindre KNDS France : toutes nos offres d'emploi Suivez nous Accueil Déposer une candidature spontanée Ma recherche, mon alerte Connexion Espace candidat J'ai déjà un espace candidat Je me crée un espace candidat Vous n'avez pas encore votre propre espace candidat. Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Nous rejoindre KNDS France : toutes nos offres d'emploi Menu Nous rejoindre KNDS France Accueil Déposer une candidature spontanée Ma recherche, mon alerte Site Groupe Site Carrière Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-30T21:04:40+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
   },
   {
    "id": "da6ff2d9bdd366c1",
@@ -8938,7 +8953,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8955,7 +8970,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -8972,24 +8987,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "0a007d3219fc9ad0",
-   "source": "KNDS",
-   "company": "KNDS",
-   "title": "STAGE - Blindages réactifs : méthodes d'optimisation F/H",
-   "url": "https://knds-recrutement.profils.org/offre-de-emploi/emploi-stage-blindages-reactifs-methodes-d-optimisation-f-h_11462.aspx",
-   "location": "",
-   "description": "FR IT Nous rejoindre KNDS France : toutes nos offres d'emploi Suivez nous Accueil Déposer une candidature spontanée Ma recherche, mon alerte Connexion Espace candidat J'ai déjà un espace candidat Je me crée un espace candidat Vous n'avez pas encore votre propre espace candidat. Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Nous rejoindre KNDS France : toutes nos offres d'emploi Menu Nous rejoindre KNDS France Accueil Déposer une candidature spontanée Ma recherche, mon alerte Site Groupe Site Carrière Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9006,43 +9004,9 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
-  },
-  {
-   "id": "7f7e10d2af2dde59",
-   "source": "BorgWarner",
-   "company": "BorgWarner",
-   "title": "Curricular Internship Global Business Processes",
-   "url": "https://www.borgwarner.com/careers/job-search?id=R2026-4658",
-   "location": "",
-   "description": "Consent Details [#IABV2SETTINGS#] About This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. We work with 15 third parties who may receive and process your information. Show more [#GPC_BANNER_ICON#] [#GPC_TOAST_TEXT#] Consent Selection Necessary Preferences Statistics Marketing Show details Details Necessary 7 Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. Google 1 Learn more about this provider Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The p",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "5e055f7c34b42717",
-   "source": "BorgWarner",
-   "company": "BorgWarner",
-   "title": "Facilities Intern - Corporate Facilities (Year Round)",
-   "url": "https://www.borgwarner.com/careers/job-search?id=R2026-4694",
-   "location": "",
-   "description": "Consent Details [#IABV2SETTINGS#] About This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. We work with 15 third parties who may receive and process your information. Show more [#GPC_BANNER_ICON#] [#GPC_TOAST_TEXT#] Consent Selection Necessary Preferences Statistics Marketing Show details Details Necessary 7 Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. Google 1 Learn more about this provider Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The p",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
   },
   {
    "id": "481e2a4cb918f15a",
@@ -9057,7 +9021,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9074,7 +9038,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9091,7 +9055,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9108,7 +9072,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9125,7 +9089,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9142,7 +9106,75 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "7cc80f2ba1c24428",
+   "source": "HORSE Powertrain",
+   "company": "HORSE Powertrain",
+   "title": "Internship Beca Comunicación corporativa",
+   "url": "https://jobs.horse-powertrain.com/es/jobs/8436216-internship-beca-comunicacion-corporativa",
+   "location": "Valladolid, ES",
+   "description": "Sobre Nosotros HORSE es un líder global en la industria automotriz, dedicado a ser pionero en soluciones de energía de bajas emisiones y combustibles alternativos. Con presencia en siete países, nuestra misión es impulsar la transición hacia un futuro sostenible desarrollando sistemas de propulsión de última generación, híbridos, sintéticos y alimentados por hidrógeno. Creemos en un enfoque pragmático para la descarbonización, reconociendo que no existe una solución única para la movilidad sostenible. En el corazón de nuestro éxito están nuestras personas. Fomentamos una cultura de innovación, colaboración e inclusión, asegurando que cada miembro del equipo se sienta valorado y empoderado. Nuestra presencia global no solo impulsa el avance tecnológico, sino que también genera oportunidades de crecimiento personal y profesional. Únete a nosotros en HORSE y forma parte de un equipo que está transformando el futuro de la movilidad, mientras construyes una carrera que importa. Lo que harás",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": "Espagne"
+  },
+  {
+   "id": "43f3c8f4c72effde",
+   "source": "Schaeffler (Praktikum)",
+   "company": "Schaeffler (Praktikum)",
+   "title": "Praktikum - Apprenticeship Development mit Schwerpunkt Digitale Prozesse und Data Science (d/m/w)",
+   "url": "https://jobs.schaeffler.com/job/Herzogenaurach-Praktikum-Apprenticeship-Development-mit-Schwerpunkt-Digitale-Prozesse-und-Data-Science-%28dmw%29-91074/1463097733/",
+   "location": "",
+   "description": "Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung mit der Website bieten zu können. Ihre Cookie-Einstellungen werden im lokalen Speicher Ihres Browsers gespeichert. Dazu gehören Cookies, die für die Website technisch notwendig sind. Darüber hinaus können Sie frei entscheiden, ob Sie Cookies akzeptieren, und dies jederzeit ändern. Sie können auch Cookies zur Verbesserung der Website-Leistung sowie Cookies zum Anzeigen von Inhalten, die auf Ihre Interessen zugeschnitten sind, ablehnen. Wenn Sie nicht alle Cookies akzeptieren, kann dies Auswirkungen auf Ihre Erfahrung auf der Site und die von uns angebotenen Services haben. Cookie-Einstellungen ändern Alle Cookies ablehnen Alle Cookies akzeptieren Zum Hauptinhalt Sprache Čeština (Česká republika) Deutsch (Deutschland) English (United States) Español (España) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 한국어 (대한민국) Polski (Polska) Português (Brasil) Limba Română (România) Русский язык (Россия) Slovenči",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "d91549e354c91b04",
+   "source": "Schaeffler (Internship)",
+   "company": "Schaeffler (Internship)",
+   "title": "Governance and Compliance Intern (All Genders)",
+   "url": "https://jobs.schaeffler.com/job/Wroclaw-Governance-and-Compliance-Intern-%28All-Genders%29-50-086/1462994333/",
+   "location": "",
+   "description": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies. Modify Cookie Preferences Reject All Cookies Accept All Cookies Skip to main content Language Čeština (Česká republika) Deutsch (Deutschland) English (United States) Español (España) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 한국어 (대한민국) Polski (Polska) Português (Brasil) Limba Română (România) Русский язык (Россия) Slovenčina (Slovensko) Tiếng Việt (Việt Nam) 简体中文 (中国大陆) View Profile Employee Login Home/Jobs About Us Language Češ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
+   "active": true,
+   "country": ""
+  },
+  {
+   "id": "816208f5f2f3556e",
+   "source": "Stellantis",
+   "company": "Stellantis",
+   "title": "Stage : Expériences immersives avec casque ou lunettes de réalité augmentée à bord d'un véhicule",
+   "url": "https://jobs.groupe-psa.com/offre-de-emploi/emploi-stage-experiences-immersives-avec-casque-ou-lunettes-de-realite-augmentee-a-bord-d-un-vehicule_20143.aspx",
+   "location": "",
+   "description": "EN FR IT Suivez nous Accueil Ma recherche, mon alerte Nos engagements Connexion Espace candidat(e) J'ai déjà un espace candidat(e) Je me crée un espace candidat(e) Vous n'avez pas encore votre propre espace candidat(e). Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Suivez nous Menu Site carrière STELLANTIS Accueil Ma recherche, mon alerte Nos engagements Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9159,7 +9191,7 @@
    "country_hint": "",
    "score": -1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -9176,7 +9208,7 @@
    "country_hint": "",
    "score": -1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -9263,7 +9295,7 @@
    "country_hint": "",
    "score": -2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -9280,7 +9312,7 @@
    "country_hint": "",
    "score": -2,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9297,7 +9329,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9314,7 +9346,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -9331,7 +9363,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -9348,7 +9380,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": "France"
   },
@@ -9365,7 +9397,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9382,7 +9414,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9832,7 +9864,8 @@
    "first_seen": "2026-11-13T23:23:25+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "États-Unis"
+   "country": "États-Unis",
+   "details_tries": 1
   },
   {
    "id": "aa3e738b52bb1c6f",
@@ -9846,7 +9879,8 @@
    "first_seen": "2026-11-13T23:23:25+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "f9256d1e76bb6ab8",
@@ -9855,13 +9889,13 @@
    "title": "TIROCINIO IN PRODUCT MARKETING",
    "url": "https://careers.ducati.com/job/view-job.php?id=628-tirocinio-in-product-marketing-bologna&language=fr",
    "location": "",
-   "description": "",
-   "details": false,
-   "details_tries": 0,
+   "description": "Ducati Motor Holding S.p.A TIROCINIO IN PRODUCT MARKETING Envoyer Vous avez postulé à cette offre Italie, Émilie-Romagne, Bologna Via Cavalieri Ducati 3, , Gestion de projet et de programme Lieu de travail: Italie , Émilie-Romagne , Bologna Via Cavalieri Ducati 3 Poste: Gestion de projet et de programme Date de la dernière mise à jour: 16/11/2026 2027-02-16 activités Imprimez Dites-le à un ami Signaler Description de l'emploi Vérifiez votre compatibilité avec cette offre d'emploi ? % Postuler All'interno del dipartimento Strategy & Centro Stile e, in particolare, dell'area Product Marketing, siamo alla ricerca di un/a tirocinante da inserire a supporto del team. La risorsa avrà l'opportunità di contribuire alle principali attività legate allo sviluppo, al lancio e alla gestione dei prodotti, con particolare riferimento a: supporto nella preparazione e nell'aggiornamento della documentazione relativa ai nuovi prodotti; collaborazione alle attività di Dealer Training in occasione del lan",
+   "details": true,
+   "details_tries": 1,
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9878,7 +9912,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-24T09:02:32+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9895,7 +9929,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-26T21:07:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9912,7 +9946,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9929,7 +9963,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-28T06:57:30+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9946,7 +9980,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9963,7 +9997,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9980,7 +10014,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -9997,7 +10031,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10014,7 +10048,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10031,7 +10065,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10048,7 +10082,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10065,7 +10099,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10082,7 +10116,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10099,7 +10133,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10116,7 +10150,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10133,7 +10167,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10150,7 +10184,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10167,7 +10201,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10184,7 +10218,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10201,24 +10235,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "c39b161b36cb8401",
-   "source": "Stellantis",
-   "company": "Stellantis",
-   "title": "Stage : Chargé(e) de mission RH - Employabilité & Mobilité",
-   "url": "https://jobs.groupe-psa.com/offre-de-emploi/emploi-stage-charge-e-de-mission-rh-employabilite-mobilite_19669.aspx",
-   "location": "",
-   "description": "EN FR IT Suivez nous Accueil Ma recherche, mon alerte Nos engagements Connexion Espace candidat(e) J'ai déjà un espace candidat(e) Je me crée un espace candidat(e) Vous n'avez pas encore votre propre espace candidat(e). Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Suivez nous Menu Site carrière STELLANTIS Accueil Ma recherche, mon alerte Nos engagements Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": -4,
-   "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10235,24 +10252,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
-   "id": "2a9e59f3bb5deca1",
-   "source": "BorgWarner",
-   "company": "BorgWarner",
-   "title": "Curricular Internship Global Supply Chain",
-   "url": "https://www.borgwarner.com/careers/job-search?id=R2026-4654",
-   "location": "",
-   "description": "Consent Details [#IABV2SETTINGS#] About This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. We work with 15 third parties who may receive and process your information. Show more [#GPC_BANNER_ICON#] [#GPC_TOAST_TEXT#] Consent Selection Necessary Preferences Statistics Marketing Show details Details Necessary 7 Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. Google 1 Learn more about this provider Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The p",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": -4,
-   "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10297,7 +10297,7 @@
    "country_hint": "",
    "score": -8,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10316,19 +10316,19 @@
    "country": "France"
   },
   {
-   "id": "e64a4061f544d0e6",
+   "id": "ff4e649b3ab9650b",
    "source": "Škoda Auto",
    "company": "Škoda Auto",
    "title": "Business trainee program EN Economics and Corporate Finance, Procurement, Product Management, Sales and Marketing Mladá Boleslav View",
-   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=0be194fc-70d5-4ad8-bb31-5d0083179a3c",
+   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=3d998977-3bd9-4b13-9661-5b10ed342904",
    "location": "",
    "description": "Back to search Business trainee program EN Economics and Corporate Finance Procurement Product Management Sales and Marketing Mladá Boleslav Find out what it is like in business departments in one of the largest and most stable companies in the Czech Republic. It will bring you not only experience but also financial. During the one year you will try working in different business areas such as sales, finance, strategy or purchasing and get involved in many interesting projects. Meet the experts and other trainees from all over the world. Top professionals will guide you through the program. There are plenty of opportunities to continuously push your skills! What will you be doing with us? Our mentors will be happy to pass on their experience across all areas of business at Škoda Auto Together, we will discuss the options and help you select and arrange suitable projects that you will participate in throughout the year. We will offer you a range of training activities, from workshops to ",
    "details": true,
    "details_tries": 1,
    "country_hint": "",
    "score": -16,
-   "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-03T06:37:28+00:00",
+   "first_seen": "2026-12-04T07:37:38+00:00",
+   "last_seen": "2026-12-04T07:37:38+00:00",
    "active": true,
    "country": ""
   },
@@ -10371,6 +10371,23 @@
    "score": 7,
    "first_seen": "2026-11-09T13:53:47+00:00",
    "last_seen": "2026-11-12T00:15:51+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "e66f86a6c656bc3f",
+   "source": "Akkodis",
+   "company": "Akkodis",
+   "title": "Junior HVAC Design Engineer (Internship) - Automotive",
+   "url": "https://akka-cand.talent-soft.com/job/job-junior-hvac-design-engineer-internship-automotive_35693.aspx",
+   "location": "",
+   "description": "As part of its software suite provided to its clients, Cegid and its partners use cookies on this website to: Provide the basic functions of the website; Obtain audience insights; Allow users to use social media features; For more information you can read our Cookie Policy . You can change your cookie preferences at any time by selecting “Configure your cookies” at the bottom of the page or in the “User information and settings” drop-down menu. View our partners Learn More → Disagree and close Agree and close DE EN FR AKKODIS Careers website: All vacancies Follow us Home Submit spontaneous application Searches, alerts Akkodis site Log in Candidate area I already have a candidate area Create candidate area You don’t have a candidate area. Click here to create one. You are here : Home › Job Opening list › Vacancy details Selection: 0 job opening(s) AKKODIS Careers website: All vacancies Follow us Menu Careers website AKKODIS Home Submit spontaneous application Searches, alerts Akkodis si",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 7,
+   "first_seen": "2026-11-30T21:04:40+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
    "active": false,
    "country": ""
   },
@@ -11011,20 +11028,6 @@
    "country": "États-Unis"
   },
   {
-   "id": "1b47af287205611e",
-   "source": "Rheinmetall",
-   "company": "Rheinmetall",
-   "title": "Job Praktikant / Grafikdesigner (m/w/d)",
-   "url": "https://www.rheinmetall.com/en/job/praktikant___grafikdesigner__m_w_d_/955760",
-   "location": "",
-   "description": "",
-   "score": 2,
-   "first_seen": "2026-11-10T06:36:36+00:00",
-   "last_seen": "2026-11-24T22:04:55+00:00",
-   "active": false,
-   "country": ""
-  },
-  {
    "id": "94a5dab64b196d25",
    "source": "HORSE Powertrain",
    "company": "HORSE Powertrain",
@@ -11053,16 +11056,19 @@
    "country": ""
   },
   {
-   "id": "7e88d27b80b06b2a",
-   "source": "Rheinmetall",
-   "company": "Rheinmetall",
-   "title": "Job Praktikant Data-Analyst / NLP-Engineer (m/w/d)",
-   "url": "https://www.rheinmetall.com/en/job/praktikant_data_analyst___nlp_engineer__m_w_d_/957209",
+   "id": "64032d75c14e0ecf",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Computer Aided Engineering Intern",
+   "url": "https://careers.mahle.com/job/Troy-Computer-Aided-Engineering-Intern-MI-48083/1447347733/",
    "location": "",
    "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
    "score": 2,
-   "first_seen": "2026-11-11T13:48:39+00:00",
-   "last_seen": "2026-11-21T18:51:57+00:00",
+   "first_seen": "2026-11-11T05:21:21+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
    "active": false,
    "country": ""
   },
@@ -11448,6 +11454,23 @@
    "country": ""
   },
   {
+   "id": "8584d71d49dacfda",
+   "source": "Stellantis",
+   "company": "Stellantis",
+   "title": "Stage : Développement d'outils d'amélioration de la performance du métier de validation",
+   "url": "https://jobs.groupe-psa.com/offre-de-emploi/emploi-stage-developpement-d-outils-d-amelioration-de-la-performance-du-metier-de-validation_19762.aspx",
+   "location": "",
+   "description": "EN FR IT Suivez nous Accueil Ma recherche, mon alerte Nos engagements Connexion Espace candidat(e) J'ai déjà un espace candidat(e) Je me crée un espace candidat(e) Vous n'avez pas encore votre propre espace candidat(e). Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Suivez nous Menu Site carrière STELLANTIS Accueil Ma recherche, mon alerte Nos engagements Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 2,
+   "first_seen": "2026-11-30T21:04:40+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
    "id": "cb9dd44d970e3f06",
    "source": "Stellantis",
    "company": "Stellantis",
@@ -11582,6 +11605,57 @@
    "last_seen": "2026-12-01T01:27:35+00:00",
    "active": false,
    "country": "France"
+  },
+  {
+   "id": "efb4ba0266e94097",
+   "source": "FEV",
+   "company": "FEV",
+   "title": "Mandatory Intern (m/f/d) Knowledge and data management in battery system development",
+   "url": "https://career.fev.com/en/jobs/90725/mandatory-intern-mfd-knowledge-and-data-management-in-battery-system-development",
+   "location": "",
+   "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-09T13:53:47+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "2819064216c263ab",
+   "source": "HORSE Powertrain",
+   "company": "HORSE Powertrain",
+   "title": "Internship Beca Ciberseguridad Automotriz e Ingeniería de Producto",
+   "url": "https://jobs.horse-powertrain.com/es/jobs/7959904-internship-beca-ciberseguridad-automotriz-e-ingenieria-de-producto",
+   "location": "",
+   "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-09T13:53:47+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "1233689b8a56c0dd",
+   "source": "HORSE Powertrain",
+   "company": "HORSE Powertrain",
+   "title": "Internship Beca Apoyo entregables homologación y automatización cartografías de calibración",
+   "url": "https://jobs.horse-powertrain.com/es/jobs/7959501-internship-beca-apoyo-entregables-homologacion-y-automatizacion-cartografias-de-calibracion",
+   "location": "",
+   "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-09T13:53:47+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
   },
   {
    "id": "6eb9c54effe0fc49",
@@ -11771,20 +11845,6 @@
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
    "last_seen": "2026-11-19T00:02:34+00:00",
-   "active": false,
-   "country": ""
-  },
-  {
-   "id": "ce5cf4b8bcbcf7c9",
-   "source": "MAHLE (stages)",
-   "company": "MAHLE (stages)",
-   "title": "Internship Business Development Industrial & Special Solutions (non-automotive) (m/f/d)",
-   "url": "https://careers.mahle.com/job/Kornwestheim-Internship-Business-Development-Industrial-&-Special-Solutions-%28non-automotive%29-%28mfd%29-70806/1454612533/",
-   "location": "",
-   "description": "",
-   "score": 0,
-   "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-11-17T15:42:05+00:00",
    "active": false,
    "country": ""
   },
@@ -12098,6 +12158,23 @@
    "country": ""
   },
   {
+   "id": "b08e0def36fa4eb3",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Material and Chemical Laboratory Intern - Spring 2027",
+   "url": "https://careers.mahle.com/job/Lockport-Material-and-Chemical-Laboratory-Intern-Spring-2027-NY-14094/1446687933/",
+   "location": "",
+   "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-11T05:21:21+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
    "id": "2bc5ade48a4fc233",
    "source": "MAHLE (stages)",
    "company": "MAHLE (stages)",
@@ -12108,6 +12185,23 @@
    "score": 0,
    "first_seen": "2026-11-11T05:21:21+00:00",
    "last_seen": "2026-11-24T22:04:55+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "90279eed18000182",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Talent Management Intern",
+   "url": "https://careers.mahle.com/job/Farmington-Hills-Talent-Management-Intern-MI-48335/1456507833/",
+   "location": "",
+   "description": "",
+   "details": false,
+   "details_tries": 0,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-11T21:58:30+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
    "active": false,
    "country": ""
   },
@@ -13224,6 +13318,40 @@
    "country": ""
   },
   {
+   "id": "4045b195a2a74203",
+   "source": "Syensqo",
+   "company": "Syensqo",
+   "title": "Accounting Intern",
+   "url": "https://careers.syensqo.com/job/Portugal-Lisbon-Accounting-Intern/1376312655/",
+   "location": "",
+   "description": "Skip to main content Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Language Deutsch (Deutschland) English (United Kingdom) English (United States) English (Debug) Español (España) Français (France) Italiano (Italia) 日本語 (日本) 한국어 (대한민국) Nederlands (Nederland) Polski Português (Portugal) Русский язык (Россия) ภาษาไทย (ประเทศไทย) 简体中文 (中国大陆) View Profile Employee Login Select how often (in days) to receive an alert: Create Alert Apply now » ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-30T21:04:40+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "8d16e1bbb23adb48",
+   "source": "Akkodis",
+   "company": "Akkodis",
+   "title": "Stagiaire Ingénieur d'Affaires H/F",
+   "url": "https://akka-cand.talent-soft.com/job/job-stagiaire-ingenieur-d-affaires-h-f_35663.aspx",
+   "location": "",
+   "description": "As part of its software suite provided to its clients, Cegid and its partners use cookies on this website to: Provide the basic functions of the website; Obtain audience insights; Allow users to use social media features; For more information you can read our Cookie Policy . You can change your cookie preferences at any time by selecting “Configure your cookies” at the bottom of the page or in the “User information and settings” drop-down menu. View our partners Learn More → Disagree and close Agree and close DE EN FR AKKODIS Careers website: All vacancies Follow us Home Submit spontaneous application Searches, alerts Akkodis site Log in Candidate area I already have a candidate area Create candidate area You don’t have a candidate area. Click here to create one. You are here : Home › Job Opening list › Vacancy details Selection: 0 job opening(s) AKKODIS Careers website: All vacancies Follow us Menu Careers website AKKODIS Home Submit spontaneous application Searches, alerts Akkodis si",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-30T21:04:40+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
    "id": "c8dde66890855bc2",
    "source": "Syensqo",
    "company": "Syensqo",
@@ -13297,23 +13425,6 @@
    "company": "KNDS",
    "title": "STAGE - Administrateur SIRH F/H",
    "url": "https://knds-recrutement.profils.org/offre-de-emploi/emploi-stage-administrateur-sirh-f-h_11000.aspx",
-   "location": "",
-   "description": "FR IT Nous rejoindre KNDS France : toutes nos offres d'emploi Suivez nous Accueil Déposer une candidature spontanée Ma recherche, mon alerte Connexion Espace candidat J'ai déjà un espace candidat Je me crée un espace candidat Vous n'avez pas encore votre propre espace candidat. Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Nous rejoindre KNDS France : toutes nos offres d'emploi Menu Nous rejoindre KNDS France Accueil Déposer une candidature spontanée Ma recherche, mon alerte Site Groupe Site Carrière Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-02T01:42:59+00:00",
-   "active": false,
-   "country": ""
-  },
-  {
-   "id": "37b48a84658e2197",
-   "source": "KNDS",
-   "company": "KNDS",
-   "title": "STAGE - Pilotage projet / Amélioration continue des outils & méthodes F/H",
-   "url": "https://knds-recrutement.profils.org/offre-de-emploi/emploi-stage-pilotage-projet-amelioration-continue-des-outils-methodes-f-h_11197.aspx",
    "location": "",
    "description": "FR IT Nous rejoindre KNDS France : toutes nos offres d'emploi Suivez nous Accueil Déposer une candidature spontanée Ma recherche, mon alerte Connexion Espace candidat J'ai déjà un espace candidat Je me crée un espace candidat Vous n'avez pas encore votre propre espace candidat. Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Nous rejoindre KNDS France : toutes nos offres d'emploi Menu Nous rejoindre KNDS France Accueil Déposer une candidature spontanée Ma recherche, mon alerte Site Groupe Site Carrière Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
    "details": true,
@@ -13424,6 +13535,57 @@
    "score": 0,
    "first_seen": "2026-12-01T10:18:25+00:00",
    "last_seen": "2026-12-02T01:42:59+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "0a007d3219fc9ad0",
+   "source": "KNDS",
+   "company": "KNDS",
+   "title": "STAGE - Blindages réactifs : méthodes d'optimisation F/H",
+   "url": "https://knds-recrutement.profils.org/offre-de-emploi/emploi-stage-blindages-reactifs-methodes-d-optimisation-f-h_11462.aspx",
+   "location": "",
+   "description": "FR IT Nous rejoindre KNDS France : toutes nos offres d'emploi Suivez nous Accueil Déposer une candidature spontanée Ma recherche, mon alerte Connexion Espace candidat J'ai déjà un espace candidat Je me crée un espace candidat Vous n'avez pas encore votre propre espace candidat. Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Nous rejoindre KNDS France : toutes nos offres d'emploi Menu Nous rejoindre KNDS France Accueil Déposer une candidature spontanée Ma recherche, mon alerte Site Groupe Site Carrière Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-12-02T01:42:59+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "7f7e10d2af2dde59",
+   "source": "BorgWarner",
+   "company": "BorgWarner",
+   "title": "Curricular Internship Global Business Processes",
+   "url": "https://www.borgwarner.com/careers/job-search?id=R2026-4658",
+   "location": "",
+   "description": "Consent Details [#IABV2SETTINGS#] About This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. We work with 15 third parties who may receive and process your information. Show more [#GPC_BANNER_ICON#] [#GPC_TOAST_TEXT#] Consent Selection Necessary Preferences Statistics Marketing Show details Details Necessary 7 Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. Google 1 Learn more about this provider Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The p",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "5e055f7c34b42717",
+   "source": "BorgWarner",
+   "company": "BorgWarner",
+   "title": "Facilities Intern - Corporate Facilities (Year Round)",
+   "url": "https://www.borgwarner.com/careers/job-search?id=R2026-4694",
+   "location": "",
+   "description": "Consent Details [#IABV2SETTINGS#] About This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. We work with 15 third parties who may receive and process your information. Show more [#GPC_BANNER_ICON#] [#GPC_TOAST_TEXT#] Consent Selection Necessary Preferences Statistics Marketing Show details Details Necessary 7 Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. Google 1 Learn more about this provider Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The p",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
    "active": false,
    "country": ""
   },
@@ -13894,6 +14056,23 @@
    "country": ""
   },
   {
+   "id": "c39b161b36cb8401",
+   "source": "Stellantis",
+   "company": "Stellantis",
+   "title": "Stage : Chargé(e) de mission RH - Employabilité & Mobilité",
+   "url": "https://jobs.groupe-psa.com/offre-de-emploi/emploi-stage-charge-e-de-mission-rh-employabilite-mobilite_19669.aspx",
+   "location": "",
+   "description": "EN FR IT Suivez nous Accueil Ma recherche, mon alerte Nos engagements Connexion Espace candidat(e) J'ai déjà un espace candidat(e) Je me crée un espace candidat(e) Vous n'avez pas encore votre propre espace candidat(e). Créez-le en cliquant ici. Vous êtes ici : Accueil › Liste des offres › Détail de l'offre Ma sélection : 0 offre(s) Suivez nous Menu Site carrière STELLANTIS Accueil Ma recherche, mon alerte Nos engagements Mentions légales Cookies Paramétrer vos cookies Accessibilité : partiellement conforme Plan du site Aller en haut",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": -4,
+   "first_seen": "2026-11-30T21:04:40+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
    "id": "affad440366b15bb",
    "source": "Schaeffler (Internship)",
    "company": "Schaeffler (Internship)",
@@ -13907,6 +14086,23 @@
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
    "last_seen": "2026-12-02T01:42:59+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "2a9e59f3bb5deca1",
+   "source": "BorgWarner",
+   "company": "BorgWarner",
+   "title": "Curricular Internship Global Supply Chain",
+   "url": "https://www.borgwarner.com/careers/job-search?id=R2026-4654",
+   "location": "",
+   "description": "Consent Details [#IABV2SETTINGS#] About This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. We work with 15 third parties who may receive and process your information. Show more [#GPC_BANNER_ICON#] [#GPC_TOAST_TEXT#] Consent Selection Necessary Preferences Statistics Marketing Show details Details Necessary 7 Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. Google 1 Learn more about this provider Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The p",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": -4,
+   "first_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
    "active": false,
    "country": ""
   },
@@ -14773,6 +14969,23 @@
    "last_seen": "2026-12-02T01:42:59+00:00",
    "active": false,
    "country": ""
+  },
+  {
+   "id": "e64a4061f544d0e6",
+   "source": "Škoda Auto",
+   "company": "Škoda Auto",
+   "title": "Business trainee program EN Economics and Corporate Finance, Procurement, Product Management, Sales and Marketing Mladá Boleslav View",
+   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=0be194fc-70d5-4ad8-bb31-5d0083179a3c",
+   "location": "",
+   "description": "Back to search Business trainee program EN Economics and Corporate Finance Procurement Product Management Sales and Marketing Mladá Boleslav Find out what it is like in business departments in one of the largest and most stable companies in the Czech Republic. It will bring you not only experience but also financial. During the one year you will try working in different business areas such as sales, finance, strategy or purchasing and get involved in many interesting projects. Meet the experts and other trainees from all over the world. Top professionals will guide you through the program. There are plenty of opportunities to continuously push your skills! What will you be doing with us? Our mentors will be happy to pass on their experience across all areas of business at Škoda Auto Together, we will discuss the options and help you select and arrange suitable projects that you will participate in throughout the year. We will offer you a range of training activities, from workshops to ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": -16,
+   "first_seen": "2026-12-03T06:37:28+00:00",
+   "last_seen": "2026-12-03T06:37:28+00:00",
+   "active": false,
+   "country": ""
   }
  ],
  "runs": [
@@ -14782,7 +14995,7 @@
    "skipped": true,
    "message": "en attente : le fichier linkedin.json n'existe pas encore (installez le script Gmail, voir le guide)",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Adzuna",
@@ -14790,399 +15003,399 @@
    "skipped": true,
    "message": "non configuré : ajoutez les clés Adzuna dans les secrets GitHub (ADZUNA_APP_ID et ADZUNA_APP_KEY)",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "AP Racing",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Team WRT",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Pankl Racing (Allemagne)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Pankl Racing (Autriche)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Prodrive",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "X-raid",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Manthey Racing",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "KW automotive",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "HORSE Powertrain",
    "ok": true,
-   "message": "11 annonces lues",
-   "found": 11,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "10 annonces lues",
+   "found": 10,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Cosworth",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Hankook (Europe)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Toyota Gazoo Racing Europe",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Alpine Racing (Workday)",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://alliancewd.wd3.myworkdayjobs.com/wday/cxs/alliancewd/alpine-racing-careers/jobs",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Hendrick Motorsports",
-   "ok": true,
-   "message": "34 annonces lues",
-   "found": 10,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "ok": false,
+   "message": "429 Client Error: Too Many Requests for url: https://hendrick.wd5.myworkdayjobs.com/wday/cxs/hendrick/HMSCareers/jobs",
+   "found": 0,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Multimatic (Workday)",
    "ok": true,
-   "message": "48 annonces lues",
+   "message": "49 annonces lues",
    "found": 2,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Dana (étudiants)",
    "ok": true,
    "message": "15 annonces lues",
    "found": 15,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "KTM (stages)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Ducati",
    "ok": true,
    "message": "7 annonces lues",
    "found": 7,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Ferrari",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Škoda Auto",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "AVL (stages et thèses)",
    "ok": true,
    "message": "9 annonces lues",
    "found": 9,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "MAHLE (stages)",
    "ok": true,
-   "message": "25 annonces lues",
-   "found": 25,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "24 annonces lues",
+   "found": 24,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Garrett Motion",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Marelli",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "BorgWarner",
    "ok": true,
-   "message": "3 annonces lues",
-   "found": 3,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "0 annonces lues",
+   "found": 0,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Stratasys",
    "ok": true,
    "message": "2 annonces lues",
    "found": 2,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Sandvik",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Syensqo",
    "ok": true,
    "message": "11 annonces lues",
    "found": 11,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Applus+ IDIADA",
    "ok": true,
    "message": "7 annonces lues",
    "found": 7,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "HORIBA",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "FEV",
    "ok": true,
-   "message": "11 annonces lues",
-   "found": 11,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "10 annonces lues",
+   "found": 10,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Akkodis",
    "ok": true,
    "message": "12 annonces lues",
    "found": 12,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Bertrandt",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "ALTEN",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Rheinmetall",
    "ok": true,
-   "message": "0 annonces lues",
-   "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "2 annonces lues",
+   "found": 2,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Schaeffler (Praktikum)",
    "ok": true,
-   "message": "38 annonces lues",
-   "found": 38,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "39 annonces lues",
+   "found": 39,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Schaeffler (Internship)",
    "ok": true,
-   "message": "24 annonces lues",
-   "found": 24,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "25 annonces lues",
+   "found": 25,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Valeo",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Airbus",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "ATR",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Michelin",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Safran",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Dassault Aviation",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Stellantis",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Forvia",
    "ok": true,
    "message": "13 annonces lues",
    "found": 12,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "MBDA",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "MBDA (stages mécanique)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "MBDA (stages automatique)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "KNDS",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Hexcel",
-   "ok": true,
-   "message": "57 annonces lues",
-   "found": 6,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "ok": false,
+   "message": "429 Client Error: Too Many Requests for url: https://hexcel.wd5.myworkdayjobs.com/wday/cxs/hexcel/HexcelCareers/jobs",
+   "found": 0,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "UTAC",
    "ok": true,
-   "message": "48 annonces lues",
-   "found": 6,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "message": "55 annonces lues",
+   "found": 7,
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "SEGULA Technologies",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Capgemini",
    "ok": true,
    "message": "155 annonces lues",
    "found": 151,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "IAV",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "BWI Group",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   },
   {
    "company": "Bombardier (ingénierie)",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-12-03T06:37:28+00:00"
+   "last_run": "2026-12-04T07:37:38+00:00"
   }
  ]
 }
