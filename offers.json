@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:45:52+00:00",
+ "updated": "2026-12-05T20:04:34+00:00",
  "offers": [
   {
    "id": "c4bd82488e4df753",
@@ -14,7 +14,7 @@
    "country_hint": "",
    "score": 13,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -48,7 +48,7 @@
    "country_hint": "",
    "score": 11,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -65,7 +65,7 @@
    "country_hint": "",
    "score": 11,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -96,7 +96,7 @@
    "country_hint": "",
    "score": 10,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -113,7 +113,7 @@
    "country_hint": "",
    "score": 10,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -130,7 +130,7 @@
    "country_hint": "",
    "score": 10,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -147,7 +147,7 @@
    "country_hint": "",
    "score": 9,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -164,7 +164,7 @@
    "country_hint": "",
    "score": 9,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -195,7 +195,7 @@
    "country_hint": "",
    "score": 8,
    "first_seen": "2026-11-20T00:27:01+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -212,7 +212,7 @@
    "country_hint": "",
    "score": 8,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -229,7 +229,7 @@
    "country_hint": "",
    "score": 7,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -246,7 +246,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "6f4556fc0fcbb2d5",
@@ -306,7 +306,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "2b03bd83780965ae",
@@ -355,7 +355,7 @@
    "country_hint": "",
    "score": 6,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -372,7 +372,7 @@
    "country_hint": "",
    "score": 6,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -389,7 +389,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -406,7 +406,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "39c008046573e307",
@@ -415,13 +415,32 @@
    "title": "Stagiaire Ingénieur Conception Optomécanique",
    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Bobigny/Stagiaire-Ingnieur-Conception-Optomcanique_REQ2026082521",
    "location": "Bobigny",
-   "description": "",
+   "description": "Valeo est une entreprise mondiale de haute technologie qui conçoit des solutions révolutionnaires pour réinventer la mobilité. Nous sommes un équipementier partenaire des constructeurs automobiles et des acteurs de la nouvelle mobilité dans le monde entier. Notre vision ? Inventer une mobilité plus verte et plus sûre, grâce à des solutions axées sur la conduite intuitive et la réduction des émissions de CO2. Nous sommes leaders dans nos domaines d'activité et reconnus comme l'une des plus grandes entreprises innovantes au monde. Construisez l’Éclairage et la Visibilité Augmentée, rejoignez Valeo ! Valeo est une entreprise mondiale de haute technologie qui conçoit des solutions révolutionnaires pour réinventer la mobilité. Partenaire des plus grands constructeurs automobiles, nous innovons chaque jour pour inventer une mobilité plus verte et plus sûre, en développant des technologies axées sur la conduite intuitive et la réduction des émissions de CO₂. La division Light conçoit des syst",
    "score": 5,
    "first_seen": "2026-11-12T23:21:12+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2,
+   "details": true,
+   "country_hint": "France"
+  },
+  {
+   "id": "f9c7cb1500260ee5",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Internship in Hardware Development, Validation and Simulation, Wireless Charging 22kW+ (m/f/d)",
+   "url": "https://careers.mahle.com/job/Stuttgart-Internship-in-Hardware-Development%2C-Validation-and-Simulation%2C-Wireless-Charging-22kW%2B-%28mfd%29-70376/1439050633/",
+   "location": "",
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 5,
+   "first_seen": "2026-11-16T15:12:31+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
+   "active": true,
+   "country": ""
   },
   {
    "id": "dde22bf7622c4c99",
@@ -436,7 +455,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -453,7 +472,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -470,7 +489,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -487,7 +506,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -504,7 +523,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -521,7 +540,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -538,7 +557,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -555,7 +574,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -572,7 +591,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -589,7 +608,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -606,7 +625,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -623,7 +642,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -640,7 +659,7 @@
    "country_hint": "",
    "score": 5,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -657,7 +676,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -674,7 +693,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -705,7 +724,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "bf7aa05d2249e6a7",
@@ -720,7 +739,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "5b89ca673bb494ed",
@@ -735,7 +754,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "9ea8fd953c5ce999",
@@ -744,13 +763,15 @@
    "title": "ATR – Internship 2027 - Aircraft Structures In-Service Occurrences Investigation & Design Improvements",
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---Aircraft-Structures-In-Service-Occurrences-Investigation---Design-Improvements_JR10451154",
    "location": "Toulouse Area",
-   "description": "",
+   "description": "Description de l'emploi : Envie de rejoindre l'aventure ATR ? Une offre de stage vient de s'ouvrir sur notre site à Blagnac ! En 2025, ATR est labellisée Happy Trainees. 94.3% des étudiants recommandent notre entreprise à l’issue de leur alternance ou de leur stage. Ce que nous allons faire ensemble : Être stagiaire chez ATR, c’est être intégré(e) au sein d’une équipe comme un membre à part entière avec un véritable périmètre d’intervention et des responsabilités. Votre mission consistera à analyser les occurrences en service sur des éléments de la structure avion ou des installations spécifiques, à en identifier les causes racines, puis à proposer des pistes d’améliorations du design afin de prévenir leur récurrence. Pour cela, vous serez en charges des activités suivantes : Analyser et caractériser les occurrences identifiées en service ; Comprendre et analyser le design actuel des zones concernées : architecture, interfaces, contraintes et environnement ; Mener une analyse des cause",
    "score": 4,
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2,
+   "details": true,
+   "country_hint": "France"
   },
   {
    "id": "786fe402949e3fcc",
@@ -765,7 +786,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "0afe053212a22004",
@@ -780,7 +801,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-19T15:27:14+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -797,7 +818,7 @@
    "country_hint": "États-Unis d'Amérique",
    "score": 4,
    "first_seen": "2026-11-21T06:13:24+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -814,7 +835,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -848,7 +869,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -865,7 +886,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -882,7 +903,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -899,7 +920,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -916,7 +937,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -933,7 +954,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -950,7 +971,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -967,7 +988,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -984,7 +1005,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1001,7 +1022,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1086,7 +1107,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1103,7 +1124,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1120,7 +1141,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1137,7 +1158,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1154,7 +1175,7 @@
    "country_hint": "",
    "score": 4,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1171,7 +1192,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1188,7 +1209,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1205,7 +1226,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1222,7 +1243,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1239,7 +1260,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1256,7 +1277,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1371,7 +1392,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1388,7 +1409,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "21acd6e89f6d3ac2",
@@ -1403,7 +1424,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "902d62c353fbfb79",
@@ -1418,7 +1439,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "bce0202083336c4e",
@@ -1433,7 +1454,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "ecfd3e0eb16790e8",
@@ -1448,7 +1469,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "edb8864d2affea6a",
@@ -1463,7 +1484,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1480,7 +1501,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1497,7 +1518,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1514,7 +1535,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1531,7 +1552,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1548,7 +1569,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1565,7 +1586,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1582,7 +1603,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1599,7 +1620,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1616,7 +1637,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1633,7 +1654,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1650,7 +1671,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1667,7 +1688,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1684,7 +1705,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1701,7 +1722,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1718,7 +1739,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -1735,7 +1756,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1752,7 +1773,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1769,7 +1790,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1786,7 +1807,7 @@
    "country_hint": "",
    "score": 3,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1803,7 +1824,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1820,7 +1841,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1837,7 +1858,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1854,7 +1875,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1871,7 +1892,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -1888,7 +1909,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2031,7 +2052,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-10T06:36:36+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2048,7 +2069,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-10T19:28:12+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2065,7 +2086,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-11T13:48:39+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2082,7 +2103,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2099,7 +2120,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "7def920f4bde4dc2",
@@ -2114,7 +2135,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "59f4339e3dad8cab",
@@ -2129,7 +2150,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "ae8667a9c53301ae",
@@ -2144,7 +2165,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "429dc77ee09aa253",
@@ -2159,7 +2180,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "678ecab63cd8aea9",
@@ -2174,7 +2195,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "b0402c3ae4dcd825",
@@ -2188,7 +2209,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": ""
+   "country": "",
+   "details_tries": 1
   },
   {
    "id": "950386ec2bc9e343",
@@ -2202,7 +2224,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "f727fefa7b7e82ce",
@@ -2216,7 +2239,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": ""
+   "country": "",
+   "details_tries": 1
   },
   {
    "id": "20ae12d2cd744f68",
@@ -2230,7 +2254,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "24caa9759b4acc49",
@@ -2244,7 +2269,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "2cd35783c7659a5a",
@@ -2258,7 +2284,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "5bf62e0233ed116f",
@@ -2272,7 +2299,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "091741ba7b6e49d6",
@@ -2286,7 +2314,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "d232d2055f54e883",
@@ -2300,7 +2329,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "c3d8d2f3e5246977",
@@ -2314,7 +2344,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "eb870c32b171416e",
@@ -2328,7 +2359,8 @@
    "first_seen": "2026-11-12T11:20:56+00:00",
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
-   "country": "France"
+   "country": "France",
+   "details_tries": 1
   },
   {
    "id": "467af10ee906a669",
@@ -2460,7 +2492,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "Espagne"
   },
@@ -2477,7 +2509,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-17T15:42:05+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2494,7 +2526,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2511,7 +2543,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-19T15:27:14+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2528,7 +2560,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-26T07:30:23+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2545,7 +2577,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-26T21:07:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -2562,7 +2594,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -2579,7 +2611,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2596,7 +2628,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2613,7 +2645,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2681,7 +2713,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2698,7 +2730,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2715,7 +2747,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2732,7 +2764,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2749,7 +2781,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2766,7 +2798,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2783,7 +2815,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2800,7 +2832,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2817,7 +2849,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2834,7 +2866,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2851,7 +2883,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2868,7 +2900,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2885,7 +2917,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2902,7 +2934,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2919,7 +2951,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2936,7 +2968,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2953,7 +2985,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2970,7 +3002,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -2987,7 +3019,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3004,7 +3036,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3038,7 +3070,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3055,7 +3087,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3072,7 +3104,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3089,7 +3121,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3106,7 +3138,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3123,7 +3155,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3140,7 +3172,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3157,7 +3189,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3174,7 +3206,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3191,7 +3223,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3208,7 +3240,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3225,7 +3257,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3242,7 +3274,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3259,7 +3291,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3276,7 +3308,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3293,7 +3325,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3310,7 +3342,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3327,7 +3359,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3344,7 +3376,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3361,7 +3393,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3378,7 +3410,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3395,7 +3427,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3412,7 +3444,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3429,7 +3461,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3446,7 +3478,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3463,7 +3495,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3480,7 +3512,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3497,7 +3529,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3514,7 +3546,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3531,7 +3563,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3548,7 +3580,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3565,7 +3597,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3582,7 +3614,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3599,7 +3631,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3616,7 +3648,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3633,7 +3665,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3650,7 +3682,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3667,7 +3699,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3684,7 +3716,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3701,7 +3733,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3718,7 +3750,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3735,7 +3767,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3752,7 +3784,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3769,7 +3801,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3786,7 +3818,7 @@
    "country_hint": "",
    "score": 2,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3803,7 +3835,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3820,7 +3852,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3854,7 +3886,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3871,7 +3903,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3888,7 +3920,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3905,7 +3937,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3922,7 +3954,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3939,7 +3971,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -3956,7 +3988,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3973,7 +4005,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -3990,7 +4022,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4007,7 +4039,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4024,7 +4056,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4041,7 +4073,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4058,7 +4090,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4075,7 +4107,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4092,7 +4124,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4109,7 +4141,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4126,7 +4158,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4143,7 +4175,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4160,7 +4192,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4177,7 +4209,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4194,7 +4226,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4211,7 +4243,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4228,7 +4260,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4245,7 +4277,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4262,7 +4294,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4279,7 +4311,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4296,7 +4328,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4313,7 +4345,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4330,7 +4362,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4347,7 +4379,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4364,7 +4396,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4381,7 +4413,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4398,7 +4430,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4415,7 +4447,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4432,7 +4464,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4466,7 +4498,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4483,7 +4515,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -4500,7 +4532,7 @@
    "country_hint": "",
    "score": 1,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4517,7 +4549,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4534,7 +4566,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4551,7 +4583,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4568,7 +4600,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4585,7 +4617,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4602,7 +4634,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4619,7 +4651,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4636,7 +4668,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4653,7 +4685,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4670,7 +4702,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4687,7 +4719,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4704,7 +4736,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4721,7 +4753,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4738,7 +4770,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4755,7 +4787,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4772,7 +4804,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4789,7 +4821,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4806,7 +4838,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4823,7 +4855,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4840,7 +4872,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4857,7 +4889,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4874,7 +4906,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4891,7 +4923,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4908,7 +4940,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4925,7 +4957,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4942,7 +4974,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4959,7 +4991,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4976,7 +5008,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -4993,7 +5025,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5010,7 +5042,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5027,7 +5059,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5044,7 +5076,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5061,7 +5093,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5078,7 +5110,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5095,7 +5127,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5112,7 +5144,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5129,7 +5161,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5146,7 +5178,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5163,7 +5195,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5180,7 +5212,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5197,7 +5229,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5214,7 +5246,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5231,7 +5263,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5248,7 +5280,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5265,7 +5297,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5282,7 +5314,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5299,7 +5331,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5890,7 +5922,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -5907,7 +5939,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-11T21:58:30+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6610,7 +6642,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6627,7 +6659,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6644,7 +6676,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6661,7 +6693,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6720,7 +6752,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6737,7 +6769,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6754,7 +6786,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-12T11:20:56+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -6771,7 +6803,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "cff7f578a9f932ab",
@@ -6786,7 +6818,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "439a401ca8f813bf",
@@ -6801,7 +6833,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "2dd36317fc66203d",
@@ -6816,7 +6848,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "93b0888f15f89c63",
@@ -7028,7 +7060,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "e3b5d2a2bf0e8014",
@@ -7043,7 +7075,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-13T15:43:58+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7123,23 +7155,6 @@
    "details_tries": 2
   },
   {
-   "id": "f21d309689e0c854",
-   "source": "MAHLE (stages)",
-   "company": "MAHLE (stages)",
-   "title": "Internship Global Talent & Leadership Development (m/f/d)",
-   "url": "https://careers.mahle.com/job/Stuttgart-Internship-Global-Talent-&-Leadership-Development-%28mfd%29-70376/1439051233/",
-   "location": "",
-   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 0,
-   "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
-   "active": true,
-   "country": ""
-  },
-  {
    "id": "f8205b7b20b055fa",
    "source": "MAHLE (stages)",
    "company": "MAHLE (stages)",
@@ -7152,7 +7167,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7169,7 +7184,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-18T15:21:13+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7186,7 +7201,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7203,7 +7218,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-20T15:04:34+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7220,7 +7235,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-25T07:40:16+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7237,7 +7252,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-25T21:20:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7254,7 +7269,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-26T07:30:23+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7271,7 +7286,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "États-Unis"
   },
@@ -7288,7 +7303,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7305,7 +7320,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7322,7 +7337,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7339,7 +7354,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7356,7 +7371,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7373,7 +7388,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T07:02:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7390,7 +7405,7 @@
    "country_hint": "Canada",
    "score": 0,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "Canada"
   },
@@ -7407,7 +7422,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7441,7 +7456,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7458,7 +7473,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7475,7 +7490,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7492,7 +7507,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7509,7 +7524,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7526,7 +7541,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7543,7 +7558,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7560,7 +7575,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7577,7 +7592,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7594,7 +7609,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7611,7 +7626,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7628,7 +7643,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7645,7 +7660,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7662,7 +7677,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7679,7 +7694,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7696,7 +7711,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7713,7 +7728,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7730,7 +7745,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7747,7 +7762,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7764,7 +7779,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7781,7 +7796,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7798,7 +7813,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7815,7 +7830,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7832,7 +7847,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7849,7 +7864,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7866,7 +7881,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7883,7 +7898,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7900,7 +7915,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7917,7 +7932,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7934,7 +7949,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7951,7 +7966,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7968,7 +7983,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -7985,7 +8000,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8002,7 +8017,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8019,7 +8034,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8036,7 +8051,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8053,7 +8068,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8070,7 +8085,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8087,7 +8102,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8104,7 +8119,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8121,7 +8136,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8138,7 +8153,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8155,7 +8170,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8172,7 +8187,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8189,7 +8204,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8206,7 +8221,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8223,7 +8238,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8240,7 +8255,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8257,7 +8272,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8274,7 +8289,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8291,7 +8306,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8308,7 +8323,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8325,7 +8340,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8342,7 +8357,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8359,7 +8374,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8376,7 +8391,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8393,7 +8408,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8410,7 +8425,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8427,7 +8442,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8444,7 +8459,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8461,7 +8476,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8478,7 +8493,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8495,7 +8510,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8512,7 +8527,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8529,7 +8544,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8546,7 +8561,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8563,7 +8578,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8580,7 +8595,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8597,7 +8612,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8614,7 +8629,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8631,7 +8646,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8648,7 +8663,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8665,7 +8680,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8682,7 +8697,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8699,7 +8714,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8716,7 +8731,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8733,7 +8748,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8750,7 +8765,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8767,7 +8782,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8784,7 +8799,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8801,7 +8816,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8818,7 +8833,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8835,7 +8850,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8852,7 +8867,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8869,7 +8884,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8886,7 +8901,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8903,7 +8918,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8920,7 +8935,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8937,7 +8952,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8954,7 +8969,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -8971,7 +8986,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -8988,7 +9003,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9005,7 +9020,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9022,7 +9037,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9039,7 +9054,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9056,7 +9071,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9073,7 +9088,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-03T06:37:28+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9090,7 +9105,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "Espagne"
   },
@@ -9107,7 +9122,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9124,7 +9139,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9141,7 +9156,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T07:37:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9158,7 +9173,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9175,7 +9190,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9192,7 +9207,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9209,7 +9224,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9226,7 +9241,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9243,7 +9258,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9260,7 +9275,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9277,7 +9292,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9294,7 +9309,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -9311,7 +9326,7 @@
    "country_hint": "",
    "score": 0,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9328,7 +9343,7 @@
    "country_hint": "",
    "score": -1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -9345,7 +9360,7 @@
    "country_hint": "",
    "score": -1,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -9432,7 +9447,7 @@
    "country_hint": "",
    "score": -2,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -9449,7 +9464,7 @@
    "country_hint": "",
    "score": -2,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9483,7 +9498,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T20:15:49+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9500,7 +9515,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -9517,7 +9532,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -9534,7 +9549,7 @@
    "country_hint": "",
    "score": -3,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": "France"
   },
@@ -9551,7 +9566,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9568,7 +9583,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-09T13:53:47+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -9977,7 +9992,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "85bc771976183a38",
@@ -9992,7 +10007,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "France",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "d374fda24ab57f37",
@@ -10007,7 +10022,7 @@
    "last_seen": "2026-11-16T05:31:45+00:00",
    "active": true,
    "country": "",
-   "details_tries": 1
+   "details_tries": 2
   },
   {
    "id": "aa3e738b52bb1c6f",
@@ -10037,7 +10052,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10054,7 +10069,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-17T01:44:38+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10071,7 +10086,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-24T09:02:32+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10088,7 +10103,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-26T21:07:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10105,7 +10120,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-27T20:52:20+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10122,7 +10137,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-28T06:57:30+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10139,7 +10154,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10156,7 +10171,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10173,7 +10188,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10190,7 +10205,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10207,7 +10222,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10224,7 +10239,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10241,7 +10256,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10258,7 +10273,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10275,7 +10290,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10292,7 +10307,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10309,7 +10324,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10326,7 +10341,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10343,7 +10358,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10360,7 +10375,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10377,7 +10392,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10394,7 +10409,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-11-30T21:04:40+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10411,7 +10426,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-12-01T10:18:25+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10428,7 +10443,7 @@
    "country_hint": "",
    "score": -4,
    "first_seen": "2026-12-04T20:30:06+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10473,7 +10488,7 @@
    "country_hint": "",
    "score": -8,
    "first_seen": "2026-12-02T01:42:59+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10492,19 +10507,19 @@
    "country": "France"
   },
   {
-   "id": "aa17a45e29614cb9",
+   "id": "7067dea38d2786c0",
    "source": "Škoda Auto",
    "company": "Škoda Auto",
    "title": "Business trainee program EN Economics and Corporate Finance, Procurement, Product Management, Sales and Marketing Mladá Boleslav View",
-   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=5a9ff98b-912d-4776-a251-0c5b36da04bc",
+   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=94c4d718-75c7-4ab3-83c6-be2bbbff7e79",
    "location": "",
    "description": "Back to search Business trainee program EN Economics and Corporate Finance Procurement Product Management Sales and Marketing Mladá Boleslav Find out what it is like in business departments in one of the largest and most stable companies in the Czech Republic. It will bring you not only experience but also financial. During the one year you will try working in different business areas such as sales, finance, strategy or purchasing and get involved in many interesting projects. Meet the experts and other trainees from all over the world. Top professionals will guide you through the program. There are plenty of opportunities to continuously push your skills! What will you be doing with us? Our mentors will be happy to pass on their experience across all areas of business at Škoda Auto Together, we will discuss the options and help you select and arrange suitable projects that you will participate in throughout the year. We will offer you a range of training activities, from workshops to ",
    "details": true,
    "details_tries": 1,
    "country_hint": "",
    "score": -16,
-   "first_seen": "2026-12-05T06:45:52+00:00",
-   "last_seen": "2026-12-05T06:45:52+00:00",
+   "first_seen": "2026-12-05T20:04:34+00:00",
+   "last_seen": "2026-12-05T20:04:34+00:00",
    "active": true,
    "country": ""
   },
@@ -10670,23 +10685,6 @@
    "score": 5,
    "first_seen": "2026-11-13T23:23:25+00:00",
    "last_seen": "2026-11-13T23:23:25+00:00",
-   "active": false,
-   "country": ""
-  },
-  {
-   "id": "f9c7cb1500260ee5",
-   "source": "MAHLE (stages)",
-   "company": "MAHLE (stages)",
-   "title": "Internship in Hardware Development, Validation and Simulation, Wireless Charging 22kW+ (m/f/d)",
-   "url": "https://careers.mahle.com/job/Stuttgart-Internship-in-Hardware-Development%2C-Validation-and-Simulation%2C-Wireless-Charging-22kW%2B-%28mfd%29-70376/1439050633/",
-   "location": "",
-   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
-   "details": true,
-   "details_tries": 1,
-   "country_hint": "",
-   "score": 5,
-   "first_seen": "2026-11-16T15:12:31+00:00",
-   "last_seen": "2026-12-04T20:30:06+00:00",
    "active": false,
    "country": ""
   },
@@ -12973,6 +12971,23 @@
    "score": 0,
    "first_seen": "2026-11-14T05:35:26+00:00",
    "last_seen": "2026-11-17T01:44:38+00:00",
+   "active": false,
+   "country": ""
+  },
+  {
+   "id": "f21d309689e0c854",
+   "source": "MAHLE (stages)",
+   "company": "MAHLE (stages)",
+   "title": "Internship Global Talent & Leadership Development (m/f/d)",
+   "url": "https://careers.mahle.com/job/Stuttgart-Internship-Global-Talent-&-Leadership-Development-%28mfd%29-70376/1439051233/",
+   "location": "",
+   "description": "Skip to main content Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba Română (România) Slovencina (Slovensko) Slovenščina (Slovenija) српски (Republika Srbija) ภาษาไทย (ประเทศไทย) Türkçe (Türkiye) 简体中文 (中国大陆) View Profile Employee Login Job Search Career at MAHLE Language Ceština (Ceská republika) Deutsch (Deutschland) English (United States) Español (México) Français (France) Magyar (Magyarország) Italiano (Italia) 日本語 (日本) Polski Português (Brasil) Limba ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": 0,
+   "first_seen": "2026-11-16T15:12:31+00:00",
+   "last_seen": "2026-12-05T06:45:52+00:00",
    "active": false,
    "country": ""
   },
@@ -15372,6 +15387,23 @@
    "last_seen": "2026-12-04T20:30:06+00:00",
    "active": false,
    "country": ""
+  },
+  {
+   "id": "aa17a45e29614cb9",
+   "source": "Škoda Auto",
+   "company": "Škoda Auto",
+   "title": "Business trainee program EN Economics and Corporate Finance, Procurement, Product Management, Sales and Marketing Mladá Boleslav View",
+   "url": "https://skoda-auto.jobs.cz/position-detail?r=detail&id=2001513798&impressionId=5a9ff98b-912d-4776-a251-0c5b36da04bc",
+   "location": "",
+   "description": "Back to search Business trainee program EN Economics and Corporate Finance Procurement Product Management Sales and Marketing Mladá Boleslav Find out what it is like in business departments in one of the largest and most stable companies in the Czech Republic. It will bring you not only experience but also financial. During the one year you will try working in different business areas such as sales, finance, strategy or purchasing and get involved in many interesting projects. Meet the experts and other trainees from all over the world. Top professionals will guide you through the program. There are plenty of opportunities to continuously push your skills! What will you be doing with us? Our mentors will be happy to pass on their experience across all areas of business at Škoda Auto Together, we will discuss the options and help you select and arrange suitable projects that you will participate in throughout the year. We will offer you a range of training activities, from workshops to ",
+   "details": true,
+   "details_tries": 1,
+   "country_hint": "",
+   "score": -16,
+   "first_seen": "2026-12-05T06:45:52+00:00",
+   "last_seen": "2026-12-05T06:45:52+00:00",
+   "active": false,
+   "country": ""
   }
  ],
  "runs": [
@@ -15381,7 +15413,7 @@
    "skipped": true,
    "message": "en attente : le fichier linkedin.json n'existe pas encore (installez le script Gmail, voir le guide)",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Adzuna",
@@ -15389,399 +15421,399 @@
    "skipped": true,
    "message": "non configuré : ajoutez les clés Adzuna dans les secrets GitHub (ADZUNA_APP_ID et ADZUNA_APP_KEY)",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "AP Racing",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Team WRT",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Pankl Racing (Allemagne)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Pankl Racing (Autriche)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Prodrive",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "X-raid",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Manthey Racing",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "KW automotive",
    "ok": true,
    "message": "5 annonces lues",
    "found": 5,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "HORSE Powertrain",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Cosworth",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Hankook (Europe)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Toyota Gazoo Racing Europe",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Alpine Racing (Workday)",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://alliancewd.wd3.myworkdayjobs.com/wday/cxs/alliancewd/alpine-racing-careers/jobs",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Hendrick Motorsports",
-   "ok": true,
-   "message": "33 annonces lues",
-   "found": 10,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "ok": false,
+   "message": "429 Client Error: Too Many Requests for url: https://hendrick.wd5.myworkdayjobs.com/wday/cxs/hendrick/HMSCareers/jobs",
+   "found": 0,
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Multimatic (Workday)",
    "ok": true,
    "message": "50 annonces lues",
    "found": 2,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Dana (étudiants)",
    "ok": true,
    "message": "15 annonces lues",
    "found": 15,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "KTM (stages)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Ducati",
    "ok": true,
    "message": "7 annonces lues",
    "found": 7,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Ferrari",
    "ok": true,
    "message": "7 annonces lues",
    "found": 7,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Škoda Auto",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "AVL (stages et thèses)",
    "ok": true,
    "message": "9 annonces lues",
    "found": 9,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "MAHLE (stages)",
    "ok": true,
    "message": "24 annonces lues",
    "found": 24,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Garrett Motion",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Marelli",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "BorgWarner",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Stratasys",
    "ok": true,
    "message": "2 annonces lues",
    "found": 2,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Sandvik",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Syensqo",
    "ok": true,
    "message": "11 annonces lues",
    "found": 11,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Applus+ IDIADA",
    "ok": true,
    "message": "7 annonces lues",
    "found": 7,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "HORIBA",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "FEV",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Akkodis",
    "ok": true,
    "message": "12 annonces lues",
    "found": 12,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Bertrandt",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "ALTEN",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Rheinmetall",
    "ok": true,
    "message": "2 annonces lues",
    "found": 2,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Schaeffler (Praktikum)",
    "ok": true,
    "message": "42 annonces lues",
    "found": 42,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Schaeffler (Internship)",
    "ok": true,
    "message": "28 annonces lues",
    "found": 28,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Valeo",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Airbus",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "ATR",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Michelin",
    "ok": false,
    "message": "429 Client Error: Too Many Requests for url: https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Safran",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Dassault Aviation",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Stellantis",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Forvia",
    "ok": true,
    "message": "14 annonces lues",
    "found": 13,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "MBDA",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "MBDA (stages mécanique)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "MBDA (stages automatique)",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "KNDS",
    "ok": true,
    "message": "10 annonces lues",
    "found": 10,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Hexcel",
    "ok": false,
-   "message": "HTTPSConnectionPool(host='hexcel.wd5.myworkdayjobs.com', port=443): Read timed out. (read timeout=25)",
+   "message": "429 Client Error: Too Many Requests for url: https://hexcel.wd5.myworkdayjobs.com/wday/cxs/hexcel/HexcelCareers/jobs",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "UTAC",
    "ok": true,
    "message": "54 annonces lues",
    "found": 7,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "SEGULA Technologies",
    "ok": true,
    "message": "0 annonces lues",
    "found": 0,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Capgemini",
    "ok": true,
    "message": "151 annonces lues",
    "found": 147,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "IAV",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "BWI Group",
    "ok": true,
    "message": "3 annonces lues",
    "found": 3,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   },
   {
    "company": "Bombardier (ingénierie)",
    "ok": true,
    "message": "1 annonces lues",
    "found": 1,
-   "last_run": "2026-12-05T06:45:52+00:00"
+   "last_run": "2026-12-05T20:04:34+00:00"
   }
  ]
 }
